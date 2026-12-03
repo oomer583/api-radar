@@ -1,0 +1,472 @@
+[
+ {
+  "url_key": "scanmalware.com",
+  "probe_url": "https://scanmalware.com/api/v1/health",
+  "note": "api-docs"
+ },
+ {
+  "url_key": "cleartracedata.com/docs",
+  "probe_url": "https://cleartracedata.com/api/v1/gas",
+  "note": "docs"
+ },
+ {
+  "url_key": "hailtrades.com/for-agents",
+  "probe_url": "https://hailtrades.com/api/v1/providers/search?trade=plumber&location=Etobicoke&emergency=true",
+  "note": "docs; robots may deny /api/"
+ },
+ {
+  "url_key": "caldays.com/api",
+  "probe_url": "https://caldays.com/api/holidays/us",
+  "note": "docs"
+ },
+ {
+  "url_key": "deed.page/docs",
+  "probe_url": "https://deed.page/api/v1/health",
+  "note": "docs"
+ },
+ {
+  "url_key": "checkvatnumber.co.uk/vat-api",
+  "probe_url": "https://checkvatnumber.co.uk/api/v1/format/GB123456789",
+  "note": "docs; free format check"
+ },
+ {
+  "url_key": "open-meteo.com",
+  "probe_url": "https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&current=temperature_2m",
+  "note": "docs; api subdomain"
+ },
+ {
+  "url_key": "needaticket.co.uk/developers",
+  "probe_url": "https://needaticket.co.uk/prices.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "globalsolo.global/data/banking-access-index",
+  "probe_url": "https://www.globalsolo.global/data/banking-access-index.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "ipasis.com/docs",
+  "probe_url": "https://api.ipasis.com/v1/lookup?ip=8.8.8.8",
+  "note": "docs; apiKey: expect 401; api subdomain"
+ },
+ {
+  "url_key": "babydata.co.uk/api",
+  "probe_url": "https://babydata.co.uk/api/due-date?method=lmp&date=2026-01-15",
+  "note": "docs"
+ },
+ {
+  "url_key": "aidevboard.com/openapi.yaml",
+  "probe_url": "https://aidevboard.com/api/v1/jobs?limit=1",
+  "note": "openapi"
+ },
+ {
+  "url_key": "piszczek.pl/tools/api",
+  "probe_url": "https://piszczek.pl/tools/api/token-cost?in=200&out=20&cache=40",
+  "note": "docs example"
+ },
+ {
+  "url_key": "auregistre.fr/api",
+  "probe_url": "https://auregistre.fr/api/insolvencies",
+  "note": "docs"
+ },
+ {
+  "url_key": "evilinsult.com/api",
+  "probe_url": "https://evilinsult.com/generate_insult.php?lang=en&type=json",
+  "note": "docs"
+ },
+ {
+  "url_key": "areacodecheck.com/phone-api",
+  "probe_url": "https://areacodecheck.com/api/phone/2025550123",
+  "note": "docs"
+ },
+ {
+  "url_key": "astroletra.com/datos/api",
+  "probe_url": "https://api.astroletra.com/api/v1/cielo?tz=America/Mexico_City",
+  "note": "docs; api subdomain"
+ },
+ {
+  "url_key": "profitvana.com/developers",
+  "probe_url": "https://www.profitvana.com/api/v1/fee-index",
+  "note": "docs"
+ },
+ {
+  "url_key": "balldontlie.io",
+  "probe_url": "https://api.balldontlie.io/nba/v1/teams",
+  "note": "guess: expect 401; api subdomain"
+ },
+ {
+  "url_key": "addressmock.com/api",
+  "probe_url": "https://addressmock.com/api/addresses?count=1",
+  "note": "docs"
+ },
+ {
+  "url_key": "problemsbyvin.com/data",
+  "probe_url": "https://problemsbyvin.com/data/recall-gap-index.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "http.cat",
+  "probe_url": "https://http.cat/200.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "blocklottos.com/openapi.json",
+  "probe_url": "https://blocklottos.com/api/jackpot.php",
+  "note": "openapi"
+ },
+ {
+  "url_key": "agify.io",
+  "probe_url": "https://api.agify.io/?name=michael",
+  "note": "documented public endpoint; api subdomain"
+ },
+ {
+  "url_key": "cleverutils.com/api",
+  "probe_url": "https://cleverutils.com/api/v1/health",
+  "note": "docs"
+ },
+ {
+  "url_key": "billionairetracker.us/developers",
+  "probe_url": "https://billionairetracker.us/api/v1/status",
+  "note": "docs"
+ },
+ {
+  "url_key": "openmercantil.es/api/documentacion",
+  "probe_url": "https://openmercantil.es/api/v1/sources/status",
+  "note": "docs"
+ },
+ {
+  "url_key": "checkwaitingtimes.co.uk/developers",
+  "probe_url": "https://checkwaitingtimes.co.uk/api/ambulance.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "airatecard.com/docs",
+  "probe_url": "https://airatecard.com/v1/meta",
+  "note": "docs"
+ },
+ {
+  "url_key": "isgenai.com/api",
+  "probe_url": "https://isgenai.com/health",
+  "note": "docs"
+ },
+ {
+  "url_key": "botlero.com/api/robots",
+  "probe_url": "https://botlero.com/api/robots",
+  "note": "docs"
+ },
+ {
+  "url_key": "arcreport.ai/developers",
+  "probe_url": "https://www.arcreport.ai/api/protocols",
+  "note": "docs"
+ },
+ {
+  "url_key": "discgolfapi.com/docs",
+  "probe_url": "https://io.discgolfapi.com/v1/countries",
+  "note": "docs; api subdomain"
+ },
+ {
+  "url_key": "ipwhois.net/blacklist/docs",
+  "probe_url": "https://bl.ipwhois.net/api/check?ip=1.2.3.4",
+  "note": "docs; api subdomain"
+ },
+ {
+  "url_key": "colorid.org/api",
+  "probe_url": "https://colorid.org/api/v1/brands",
+  "note": "docs"
+ },
+ {
+  "url_key": "heyresearch.xyz/developers",
+  "probe_url": "https://heyresearch.xyz/api/status",
+  "note": "docs"
+ },
+ {
+  "url_key": "legal.ge/api/openapi.json",
+  "probe_url": "https://legal.ge/api/ask/classify?q=LLC%20registration&locale=en",
+  "note": "openapi"
+ },
+ {
+  "url_key": "the-calendar.net/api",
+  "probe_url": "https://the-calendar.net/api/holidays/us-federal/2026.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "calendrier-tempo.fr/api-tempo",
+  "probe_url": "https://www.calendrier-tempo.fr/api/today",
+  "note": "docs"
+ },
+ {
+  "url_key": "thingstodoapi.com/docs",
+  "probe_url": "https://api.thingstodoapi.com/v1/search?q=jazz",
+  "note": "docs; key required: expect 401; api subdomain"
+ },
+ {
+  "url_key": "bluerate.ai/developers",
+  "probe_url": "https://api.bluerate.ai/v1/loan-officers?state=CA&limit=1&client=apiradar",
+  "note": "docs; api subdomain"
+ },
+ {
+  "url_key": "dailyfoodrecalls.com/api",
+  "probe_url": "https://dailyfoodrecalls.com/api/recalls-latest.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "geojs.io",
+  "probe_url": "https://get.geojs.io/v1/ip/country.json",
+  "note": "docs; get subdomain"
+ },
+ {
+  "url_key": "ayesandnoes.co.uk/developers",
+  "probe_url": "https://ayesandnoes.co.uk/api/v1/parties",
+  "note": "docs"
+ },
+ {
+  "url_key": "microlink.io",
+  "probe_url": "https://api.microlink.io/?url=https%3A%2F%2Fwww.apple.com",
+  "note": "docs; api subdomain"
+ },
+ {
+  "url_key": "cazimi.live/methodology",
+  "probe_url": "https://cazimi.live/api/v1/status?planet=mars&date=2027-02-20",
+  "note": "docs"
+ },
+ {
+  "url_key": "csr.plus/docs/api",
+  "probe_url": "https://csr.plus/api/caa?domain=example.com",
+  "note": "docs"
+ },
+ {
+  "url_key": "birkinbagstock.com/.well-known/openapi.json",
+  "probe_url": "https://birkinbagstock.com/api/v1/freshness",
+  "note": "openapi"
+ },
+ {
+  "url_key": "scorebat.com/video-api",
+  "probe_url": "https://www.scorebat.com/video-api/v3/featured-feed/",
+  "note": "docs; may need key"
+ },
+ {
+  "url_key": "arcnautical.com/developers",
+  "probe_url": "https://arcnautical.com/api/v1/ports?query=rotterdam",
+  "note": "docs"
+ },
+ {
+  "url_key": "dummyimg.in",
+  "probe_url": "https://www.dummyimg.in/placeholder?width=100&height=100",
+  "note": "docs"
+ },
+ {
+  "url_key": "logoapi.sh/docs",
+  "probe_url": "https://logoapi.sh/stripe.com.svg",
+  "note": "docs"
+ },
+ {
+  "url_key": "buddy.works/docs/api/getting-started/overview",
+  "probe_url": "https://api.buddy.works/workspaces",
+  "note": "docs; OAuth: expect 401; api subdomain"
+ },
+ {
+  "url_key": "wordsohard.com/api",
+  "probe_url": "https://wordsohard.com/api/v1/define/serendipity",
+  "note": "docs"
+ },
+ {
+  "url_key": "kaijuconverter.com/api-docs",
+  "probe_url": "https://kaijuconverter.com/api/v1/formats",
+  "note": "docs; key likely: expect 200 or 401"
+ },
+ {
+  "url_key": "lineupatlas.com/en/data-partners",
+  "probe_url": "https://lineupatlas.com/api/v1/cities",
+  "note": "docs"
+ },
+ {
+  "url_key": "artificialintelligencejobs.co/developers",
+  "probe_url": "https://artificialintelligencejobs.co/api/jobs?limit=1",
+  "note": "docs"
+ },
+ {
+  "url_key": "inferindex.dev/en/api",
+  "probe_url": "https://api.inferindex.dev/provider-ranking",
+  "note": "docs; api subdomain"
+ },
+ {
+  "url_key": "openguitarchords.com/data",
+  "probe_url": "https://openguitarchords.com/data/scales.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "paycrunch.co/api.html",
+  "probe_url": "https://paycrunch.co/api/v1/index.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "sellerscalc.com/data",
+  "probe_url": "https://www.sellerscalc.com/data/index.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "ballranks.com/developers",
+  "probe_url": "https://ballranks.com/api/v1/rankings/season?sport=football&scoring_format=ppr",
+  "note": "docs"
+ },
+ {
+  "url_key": "himaxym.com/developers",
+  "probe_url": "https://himaxym.com/api/v1/data/ping",
+  "note": "docs"
+ },
+ {
+  "url_key": "signops.dev/docs",
+  "probe_url": "https://api.signops.dev/v1/health",
+  "note": "docs; no key; api subdomain"
+ },
+ {
+  "url_key": "pickanagency.com/developers",
+  "probe_url": "https://www.pickanagency.com/api/v1/openapi.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "countdownshq.com/developers",
+  "probe_url": "https://countdownshq.com/api/v1/countries",
+  "note": "docs"
+ },
+ {
+  "url_key": "quip.com/dev/automation/documentation",
+  "probe_url": "https://platform.quip.com/1/users/",
+  "note": "docs; OAuth: expect 401; platform subdomain"
+ },
+ {
+  "url_key": "getdaleelak.com/en/api",
+  "probe_url": "https://getdaleelak.com/api/v1/feed.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "bettip.co.za/fair-draw/api",
+  "probe_url": "https://bettip.co.za/api/v1/fair-draw/round",
+  "note": "docs"
+ },
+ {
+  "url_key": "eva.pingutil.com",
+  "probe_url": "https://pingutil.com/openapi.json",
+  "note": "moved from eva.pingutil.com; spec file"
+ },
+ {
+  "url_key": "findlocal.community/docs",
+  "probe_url": "https://findlocal.community/api/events?city=boston",
+  "note": "docs; key needed beyond playground: expect 401"
+ },
+ {
+  "url_key": "cardbincheck.com/bin-lookup-api",
+  "probe_url": "https://cardbincheck.com/api/bin/424242",
+  "note": "docs"
+ },
+ {
+  "url_key": "fiberup.app/data",
+  "probe_url": "https://fiberup.app/api/v1/foods/lentils.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "geoplugin.com",
+  "probe_url": "https://api.geoplugin.com/?ip=8.8.8.8",
+  "note": "docs; key now required?; api subdomain"
+ },
+ {
+  "url_key": "personality.fyi/api",
+  "probe_url": "https://personality.fyi/api/v1/types",
+  "note": "docs; robots may deny /api"
+ },
+ {
+  "url_key": "cyclecalcs.com/api.html",
+  "probe_url": "https://www.cyclecalcs.com/v2/conventions",
+  "note": "docs"
+ },
+ {
+  "url_key": "defencelevel.com/index/api",
+  "probe_url": "https://defencelevel.com/api/status?lang=en",
+  "note": "docs"
+ },
+ {
+  "url_key": "egctracker.com/docs",
+  "probe_url": "https://egctracker.com/api/v1/markets",
+  "note": "docs; key optional"
+ },
+ {
+  "url_key": "loremfile.dev/docs/manifest",
+  "probe_url": "https://loremfile.dev/manifest.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "whereparcel.com/docs",
+  "probe_url": "https://api.whereparcel.com/v2/carriers",
+  "note": "docs; key required: expect 401; api subdomain"
+ },
+ {
+  "url_key": "fillerlists.com/data",
+  "probe_url": "https://fillerlists.com/data/shows.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "holidayexplore.com/api-docs",
+  "probe_url": "https://holidayexplore.com/api/v1/countries.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "smarty.com/docs/cloud/us-autocomplete-pro-api",
+  "probe_url": "https://us-autocomplete-pro.api.smarty.com/lookup",
+  "note": "docs; key needed: expect 401; api subdomain"
+ },
+ {
+  "url_key": "genderize.io",
+  "probe_url": "https://api.genderize.io/?name=peter",
+  "note": "documented public endpoint; api subdomain"
+ },
+ {
+  "url_key": "hackmyip.com/api",
+  "probe_url": "https://hackmyip.com/api/ip",
+  "note": "docs"
+ },
+ {
+  "url_key": "staticradio.app/developers",
+  "probe_url": "https://data.staticradio.app/schedule-wear.json",
+  "note": "docs; data subdomain"
+ },
+ {
+  "url_key": "datacubeai.space/en/tools/ai-news-api",
+  "probe_url": "https://api-production-3ee5.up.railway.app/api/weeks",
+  "note": "docs; third-party host (railway)"
+ },
+ {
+  "url_key": "mcp.10ml.com/openapi.json",
+  "probe_url": "https://mcp.10ml.com/api/v1/houses",
+  "note": "openapi"
+ },
+ {
+  "url_key": "onefindme.com/mcp",
+  "probe_url": "https://onefindme.com/openapi.json",
+  "note": "docs; spec file"
+ },
+ {
+  "url_key": "canienter.com",
+  "probe_url": "https://api.canienter.com/transparency",
+  "note": "docs; api subdomain"
+ },
+ {
+  "url_key": "oilandmiles.com/developers",
+  "probe_url": "https://oilandmiles.com/api/v1/codes/P0420.json",
+  "note": "docs"
+ },
+ {
+  "url_key": "open-meteo.com/en/docs/ensemble-api",
+  "probe_url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=52.52&longitude=13.41&hourly=temperature_2m&models=dwd_icon_seamless_eps",
+  "note": "docs; api subdomain"
+ },
+ {
+  "url_key": "bewary.app/docs",
+  "probe_url": "https://api.bewary.app/v1/datasets",
+  "note": "docs; may need key; api subdomain"
+ },
+ {
+  "url_key": "verifyum.com/agents",
+  "probe_url": "https://verifyum.com/openapi.json",
+  "note": "docs; spec file"
+ }
+]

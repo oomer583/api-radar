@@ -108,16 +108,17 @@ const deps: Deps = {
 
 // ---------- data (dry run) ----------
 const excluded = new Set<string>();
-const decisions = fs.readFileSync('data/decisions.csv', 'utf8').split(/\r?\n/).slice(1).filter(Boolean);
-const goHosts = new Set<string>();
-for (const line of decisions) {
+for (const line of fs.readFileSync('data/decisions.csv', 'utf8').split(/\r?\n/).slice(1).filter(Boolean)) {
   const [host, decision] = line.split(',');
-  if (decision === 'GO' || decision === 'GO_COND') goHosts.add(host);
   if (decision === 'EXCLUDE') excluded.add(host);
 }
-type Cand = { host: string; url: string; url_key: string };
-const apis: Cand[] = (JSON.parse(fs.readFileSync('data/candidates.json', 'utf8')) as Cand[]).filter((c) => goHosts.has(c.host));
-
+// Every API is probed at its own real endpoint (probe_url), not at its docs page.
+type Cand = { url_key: string; url: string; host: string };
+const apis: Cand[] = (JSON.parse(fs.readFileSync('data/probe_urls.json', 'utf8')) as { url_key: string; probe_url: string }[]).map((r) => ({
+  url_key: r.url_key,
+  url: r.probe_url,
+  host: new URL(r.probe_url).hostname,
+}));
 const byHost = new Map<string, Cand[]>();
 for (const a of apis) byHost.set(a.host, [...(byHost.get(a.host) ?? []), a]);
 

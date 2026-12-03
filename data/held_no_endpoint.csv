@@ -1,0 +1,19 @@
+url_key,host,reason
+hearthis.at/api,hearthis.at,"RapidAPI-only, no keyless GET"
+uspto.gov/learning-and-resources/open-data-and-mobility,uspto.gov,"catalog page moved, no endpoint"
+jumio.com/developer,jumio.com,"enterprise docs only, no public endpoint"
+patentref.io/docs,patentref.io,endpoint path not documented
+astro-agent.dev/llms.txt,astro-agent.dev,x402 POST-only
+veriphone.io,veriphone.io,host not documented
+boltpatternhq.com/mcp,boltpatternhq.com,"npm stdio MCP, no HTTP endpoint"
+screenshot-studio.com/docs,screenshot-studio.com,POST-only
+onlinecompiler.io/docs,onlinecompiler.io,POST-only with key
+eidosspeech.xyz,eidosspeech.xyz,POST-only with key
+developer.whatpulse.org,developer.whatpulse.org,"OAuth only, no public endpoint"
+docs.scanii.com,docs.scanii.com,endpoint not documented
+openbookrank.com/en/open-data,openbookrank.com,endpoint not documented
+teamsort.world/developers,teamsort.world,GET triggers AI generation; no safe endpoint
+docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview,docs.cloudbees.com,product end-of-life (CloudBees CodeShip)
+contix.es/api,contix.es,"auth only, no public endpoint"
+hackerearth.com/docs/wiki/developers/v4,hackerearth.com,POST + client secret
+otp.dev/en/docs,otp.dev,POST + basic auth

@@ -1,0 +1,95 @@
+url_key,probe_url,note
+scanmalware.com,https://scanmalware.com/api/v1/health,api-docs
+cleartracedata.com/docs,https://cleartracedata.com/api/v1/gas,docs
+hailtrades.com/for-agents,https://hailtrades.com/api/v1/providers/search?trade=plumber&location=Etobicoke&emergency=true,docs; robots may deny /api/
+caldays.com/api,https://caldays.com/api/holidays/us,docs
+deed.page/docs,https://deed.page/api/v1/health,docs
+checkvatnumber.co.uk/vat-api,https://checkvatnumber.co.uk/api/v1/format/GB123456789,docs; free format check
+open-meteo.com,https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&current=temperature_2m,docs; api subdomain
+needaticket.co.uk/developers,https://needaticket.co.uk/prices.json,docs
+globalsolo.global/data/banking-access-index,https://www.globalsolo.global/data/banking-access-index.json,docs
+ipasis.com/docs,https://api.ipasis.com/v1/lookup?ip=8.8.8.8,docs; apiKey: expect 401; api subdomain
+babydata.co.uk/api,https://babydata.co.uk/api/due-date?method=lmp&date=2026-01-15,docs
+aidevboard.com/openapi.yaml,https://aidevboard.com/api/v1/jobs?limit=1,openapi
+piszczek.pl/tools/api,https://piszczek.pl/tools/api/token-cost?in=200&out=20&cache=40,docs example
+auregistre.fr/api,https://auregistre.fr/api/insolvencies,docs
+evilinsult.com/api,https://evilinsult.com/generate_insult.php?lang=en&type=json,docs
+areacodecheck.com/phone-api,https://areacodecheck.com/api/phone/2025550123,docs
+astroletra.com/datos/api,https://api.astroletra.com/api/v1/cielo?tz=America/Mexico_City,docs; api subdomain
+profitvana.com/developers,https://www.profitvana.com/api/v1/fee-index,docs
+balldontlie.io,https://api.balldontlie.io/nba/v1/teams,guess: expect 401; api subdomain
+addressmock.com/api,https://addressmock.com/api/addresses?count=1,docs
+problemsbyvin.com/data,https://problemsbyvin.com/data/recall-gap-index.json,docs
+http.cat,https://http.cat/200.json,docs
+blocklottos.com/openapi.json,https://blocklottos.com/api/jackpot.php,openapi
+agify.io,https://api.agify.io/?name=michael,documented public endpoint; api subdomain
+cleverutils.com/api,https://cleverutils.com/api/v1/health,docs
+billionairetracker.us/developers,https://billionairetracker.us/api/v1/status,docs
+openmercantil.es/api/documentacion,https://openmercantil.es/api/v1/sources/status,docs
+checkwaitingtimes.co.uk/developers,https://checkwaitingtimes.co.uk/api/ambulance.json,docs
+airatecard.com/docs,https://airatecard.com/v1/meta,docs
+isgenai.com/api,https://isgenai.com/health,docs
+botlero.com/api/robots,https://botlero.com/api/robots,docs
+arcreport.ai/developers,https://www.arcreport.ai/api/protocols,docs
+discgolfapi.com/docs,https://io.discgolfapi.com/v1/countries,docs; api subdomain
+ipwhois.net/blacklist/docs,https://bl.ipwhois.net/api/check?ip=1.2.3.4,docs; api subdomain
+colorid.org/api,https://colorid.org/api/v1/brands,docs
+heyresearch.xyz/developers,https://heyresearch.xyz/api/status,docs
+legal.ge/api/openapi.json,https://legal.ge/api/ask/classify?q=LLC%20registration&locale=en,openapi
+the-calendar.net/api,https://the-calendar.net/api/holidays/us-federal/2026.json,docs
+calendrier-tempo.fr/api-tempo,https://www.calendrier-tempo.fr/api/today,docs
+thingstodoapi.com/docs,https://api.thingstodoapi.com/v1/search?q=jazz,docs; key required: expect 401; api subdomain
+bluerate.ai/developers,https://api.bluerate.ai/v1/loan-officers?state=CA&limit=1&client=apiradar,docs; api subdomain
+dailyfoodrecalls.com/api,https://dailyfoodrecalls.com/api/recalls-latest.json,docs
+geojs.io,https://get.geojs.io/v1/ip/country.json,docs; get subdomain
+ayesandnoes.co.uk/developers,https://ayesandnoes.co.uk/api/v1/parties,docs
+microlink.io,https://api.microlink.io/?url=https%3A%2F%2Fwww.apple.com,docs; api subdomain
+cazimi.live/methodology,https://cazimi.live/api/v1/status?planet=mars&date=2027-02-20,docs
+csr.plus/docs/api,https://csr.plus/api/caa?domain=example.com,docs
+birkinbagstock.com/.well-known/openapi.json,https://birkinbagstock.com/api/v1/freshness,openapi
+scorebat.com/video-api,https://www.scorebat.com/video-api/v3/featured-feed/,docs; may need key
+arcnautical.com/developers,https://arcnautical.com/api/v1/ports?query=rotterdam,docs
+dummyimg.in,https://www.dummyimg.in/placeholder?width=100&height=100,docs
+logoapi.sh/docs,https://logoapi.sh/stripe.com.svg,docs
+buddy.works/docs/api/getting-started/overview,https://api.buddy.works/workspaces,docs; OAuth: expect 401; api subdomain
+wordsohard.com/api,https://wordsohard.com/api/v1/define/serendipity,docs
+kaijuconverter.com/api-docs,https://kaijuconverter.com/api/v1/formats,docs; key likely: expect 200 or 401
+lineupatlas.com/en/data-partners,https://lineupatlas.com/api/v1/cities,docs
+artificialintelligencejobs.co/developers,https://artificialintelligencejobs.co/api/jobs?limit=1,docs
+inferindex.dev/en/api,https://api.inferindex.dev/provider-ranking,docs; api subdomain
+openguitarchords.com/data,https://openguitarchords.com/data/scales.json,docs
+paycrunch.co/api.html,https://paycrunch.co/api/v1/index.json,docs
+sellerscalc.com/data,https://www.sellerscalc.com/data/index.json,docs
+ballranks.com/developers,https://ballranks.com/api/v1/rankings/season?sport=football&scoring_format=ppr,docs
+himaxym.com/developers,https://himaxym.com/api/v1/data/ping,docs
+signops.dev/docs,https://api.signops.dev/v1/health,docs; no key; api subdomain
+pickanagency.com/developers,https://www.pickanagency.com/api/v1/openapi.json,docs
+countdownshq.com/developers,https://countdownshq.com/api/v1/countries,docs
+quip.com/dev/automation/documentation,https://platform.quip.com/1/users/,docs; OAuth: expect 401; platform subdomain
+getdaleelak.com/en/api,https://getdaleelak.com/api/v1/feed.json,docs
+bettip.co.za/fair-draw/api,https://bettip.co.za/api/v1/fair-draw/round,docs
+eva.pingutil.com,https://pingutil.com/openapi.json,moved from eva.pingutil.com; spec file
+findlocal.community/docs,https://findlocal.community/api/events?city=boston,docs; key needed beyond playground: expect 401
+cardbincheck.com/bin-lookup-api,https://cardbincheck.com/api/bin/424242,docs
+fiberup.app/data,https://fiberup.app/api/v1/foods/lentils.json,docs
+geoplugin.com,https://api.geoplugin.com/?ip=8.8.8.8,docs; key now required?; api subdomain
+personality.fyi/api,https://personality.fyi/api/v1/types,docs; robots may deny /api
+cyclecalcs.com/api.html,https://www.cyclecalcs.com/v2/conventions,docs
+defencelevel.com/index/api,https://defencelevel.com/api/status?lang=en,docs
+egctracker.com/docs,https://egctracker.com/api/v1/markets,docs; key optional
+loremfile.dev/docs/manifest,https://loremfile.dev/manifest.json,docs
+whereparcel.com/docs,https://api.whereparcel.com/v2/carriers,docs; key required: expect 401; api subdomain
+fillerlists.com/data,https://fillerlists.com/data/shows.json,docs
+holidayexplore.com/api-docs,https://holidayexplore.com/api/v1/countries.json,docs
+smarty.com/docs/cloud/us-autocomplete-pro-api,https://us-autocomplete-pro.api.smarty.com/lookup,docs; key needed: expect 401; api subdomain
+genderize.io,https://api.genderize.io/?name=peter,documented public endpoint; api subdomain
+hackmyip.com/api,https://hackmyip.com/api/ip,docs
+staticradio.app/developers,https://data.staticradio.app/schedule-wear.json,docs; data subdomain
+datacubeai.space/en/tools/ai-news-api,https://api-production-3ee5.up.railway.app/api/weeks,docs; third-party host (railway)
+mcp.10ml.com/openapi.json,https://mcp.10ml.com/api/v1/houses,openapi
+onefindme.com/mcp,https://onefindme.com/openapi.json,docs; spec file
+canienter.com,https://api.canienter.com/transparency,docs; api subdomain
+oilandmiles.com/developers,https://oilandmiles.com/api/v1/codes/P0420.json,docs
+open-meteo.com/en/docs/ensemble-api,https://ensemble-api.open-meteo.com/v1/ensemble?latitude=52.52&longitude=13.41&hourly=temperature_2m&models=dwd_icon_seamless_eps,docs; api subdomain
+bewary.app/docs,https://api.bewary.app/v1/datasets,docs; may need key; api subdomain
+verifyum.com/agents,https://verifyum.com/openapi.json,docs; spec file

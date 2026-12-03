@@ -26,6 +26,7 @@ CREATE TABLE IF NOT EXISTS apis (
   description          TEXT NOT NULL CHECK (length(description) <= 280), -- plain text only
   url                  TEXT NOT NULL,             -- https only, validated by the door
   url_key              TEXT NOT NULL UNIQUE,      -- normalized host+path, used for dedupe
+  probe_url            TEXT CHECK (probe_url IS NULL OR probe_url LIKE 'https://%'), -- real endpoint the prober calls (url is often a docs page)
   host                 TEXT NOT NULL,
   category             TEXT NOT NULL REFERENCES categories(slug),
   auth_type            TEXT NOT NULL DEFAULT 'unknown'
