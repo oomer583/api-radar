@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { parseRobots, robotsAllows } from '../src/robots';
-import { extractTosLink, scanTerms, triageHost, PRODUCT } from '../src/triage';
+import { extractTosLink, extractPolicyLinks, scanTerms, triageHost, PRODUCT } from '../src/triage';
 import type { Deps } from '../src/guard';
 
 const allows = (txt: string, path: string, ua = PRODUCT) => robotsAllows(parseRobots(txt), ua, path);
@@ -76,6 +76,13 @@ const fakeDeps = (site: Site): { deps: Deps; hits: string[] } => {
 };
 const noSleep = { sleep: async () => {}, gapMs: 0 };
 
+describe('policy links on a docs page', () => {
+  it('finds usage and rate-limit links on the same host, skips privacy and other hosts', () => {
+    const html = '<a href="/privacy">Privacy</a><a href="/usage-policy">Usage policy</a><a href="https://x.com/terms">Terms</a><a href="/docs/rate-limits">Rate limits</a>';
+    expect(extractPolicyLinks(html, 'https://api.io/docs')).toEqual(['https://api.io/usage-policy', 'https://api.io/docs/rate-limits']);
+  });
+});
+
 describe('triageHost', () => {
   it('no_flags when robots allow and terms are harmless', async () => {
     const { deps } = fakeDeps({
@@ -116,7 +123,20 @@ describe('triageHost', () => {
     });
     const r = await triageHost('a.io', 'https://a.io/api', deps, noSleep);
     expect(r.verdict).toBe('no_terms');
-    expect(hits.length).toBeLessThanOrEqual(9); // robots + homepage + 7 fallback paths
+    expect(hits.length).toBeLessThanOrEqual(17); // robots + homepage + 14 fallback paths + docs page
+  });
+
+  it('follows a usage policy link found on the docs page when homepage and paths have none', async () => {
+    const long = 'Usage policy. ' + 'Please be kind to our servers. '.repeat(60);
+    const { deps } = fakeDeps({
+      'https://a.io/robots.txt': { status: 404 },
+      'https://a.io/': { status: 200, body: '<a href="/blog">Blog</a>' },
+      'https://a.io/api': { status: 200, body: '<a href="/fair-use">Fair use</a>' },
+      'https://a.io/fair-use': { status: 200, body: long },
+    });
+    const r = await triageHost('a.io', 'https://a.io/api', deps, noSleep);
+    expect(r.verdict).toBe('no_flags');
+    expect(r.tosUrl).toBe('https://a.io/fair-use');
   });
 
   it('finds terms at a common path when the homepage has no link, and still scans them', async () => {

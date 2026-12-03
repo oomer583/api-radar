@@ -19,7 +19,29 @@ export interface TriageResult {
   note: string;
 }
 
-export const TOS_FALLBACK_PATHS = ['/terms', '/tos', '/terms-of-service', '/terms-of-use', '/terms.html', '/legal', '/terms-and-conditions'];
+export const TOS_FALLBACK_PATHS = ['/terms', '/tos', '/terms-of-service', '/terms-of-use', '/terms.html', '/legal', '/terms-and-conditions', '/developers/terms-of-use', '/developers/terms', '/docs/terms', '/api/terms', '/policies/terms', '/usage-policy', '/api-terms'];
+// wider than TOS_LINK: also usage / fair-use / rate-limit / policy pages found on the API docs page
+const POLICY_LINK = /terms|\btos\b|legal|acceptable[- ]use|usage|fair[- ]use|policy|policies|licen[sc]e|conditions|rate[- ]?limit/i;
+export function extractPolicyLinks(html: string, base: string, max = 4): string[] {
+  const re = /<a\s[^>]*href=["']([^"'#][^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  const out: string[] = [];
+  const baseUrl = new URL(base);
+  for (const m of html.matchAll(re)) {
+    const label = m[2].replace(/<[^>]*>/g, ' ');
+    if (!POLICY_LINK.test(m[1] + ' ' + label) || /privacy|cookie/i.test(m[1] + ' ' + label)) continue;
+    let u: URL;
+    try {
+      u = new URL(m[1], baseUrl);
+    } catch {
+      continue;
+    }
+    if (u.protocol !== 'https:' || u.hostname !== baseUrl.hostname) continue;
+    const link = u.origin + u.pathname;
+    if (!out.includes(link)) out.push(link);
+    if (out.length >= max) break;
+  }
+  return out;
+}
 const TOS_LINK = /terms|\btos\b|legal|acceptable[- ]use|api[- ]?(policy|license|terms)|conditions/i;
 
 export function extractTosLink(html: string, base: string): string | null {
@@ -134,9 +156,25 @@ export async function triageHost(host: string, apiUrl: string, deps: Deps, opts:
           break;
         }
       }
+      // still nothing: look for a terms / usage / fair-use link on the API docs page itself
+      if (!tos && new URL(apiUrl).pathname !== '/') {
+        await sleep(gap);
+        const docs = await guardedRequest(apiUrl, 'GET', depsWithRobots);
+        if (docs.kind !== 'refused' && docs.status === 200 && docs.body !== undefined) {
+          for (const link of extractPolicyLinks(docs.body, docs.finalUrl)) {
+            await sleep(gap);
+            const c = await guardedRequest(link, 'GET', depsWithRobots);
+            if (c.kind !== 'refused' && c.status === 200 && c.body !== undefined && c.body.length > 800) {
+              tos = link;
+              t = c;
+              break;
+            }
+          }
+        }
+      }
       if (!tos || !t) {
         out.verdict = 'no_terms';
-        out.note = 'no terms page found (homepage link and common paths)';
+        out.note = 'no terms page found (homepage, common paths and the docs page)';
         return out;
       }
     }
