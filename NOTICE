@@ -1,0 +1,10 @@
+API Radar builds on open-source API lists. Entries are only loaded from a source after
+its license has been verified and recorded in the `sources` table (license_verified = 1).
+
+1. public-apis/public-apis — https://github.com/public-apis/public-apis
+   License: MIT. Verified from its LICENSE file.
+   Copyright (c) 2022 public-apis
+
+2. public-api-lists/public-api-lists — https://github.com/public-api-lists/public-api-lists
+   License: reported as MIT, NOT YET VERIFIED from its LICENSE file.
+   Not ingested until verified; the copyright line will be added here when it is.
