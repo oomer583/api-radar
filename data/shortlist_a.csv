@@ -1,0 +1,260 @@
+host,name,category,api_url,tos_url,keep
+airportmiles.com,AirportMiles,Transportation,https://airportmiles.com/api,https://airportmiles.com/sources,check
+api.first.org,EPSS,Security,https://api.first.org/epss/,https://api.first.org/,check
+apitoolcalls.com,API Tool Calls,Development,https://apitoolcalls.com/api/,https://apitoolcalls.com/ratio-calculator/,check
+bigdataexplained.com,Big Data Explained,Open Data,https://bigdataexplained.com/data,https://bigdataexplained.com/methodology,check
+cbu.uz,Central Bank of Uzbekistan,Currency Exchange,https://cbu.uz/uz/arkhiv-kursov-valyut/,https://cbu.uz/uz/about/vacancies/personnel-policy/,check
+chain.link,Chainlink,Blockchain,https://chain.link/developer-resources,https://chain.link/terms,check
+circleci.com,CircleCI,Continuous Integration,https://circleci.com/docs/api/,https://circleci.com/terms-of-service,check
+cosmyday.com,CosmyDay Astrology,Entertainment,https://cosmyday.com/api-docs,https://cosmyday.com/editorial-policy,check
+data.overheid.nl,"Open Government, Netherlands",Government,https://data.overheid.nl/en/ondersteuning/data-publiceren/api,https://data.overheid.nl/datasets?facet_theme%5B0%5D=http%3A//standaarden.overheid.nl/owms/terms/Bestuur,check
+datahelpdesk.worldbank.org,World Bank,Science & Math,https://datahelpdesk.worldbank.org/knowledgebase/topics/125589,https://datahelpdesk.worldbank.org/knowledgebase/articles/114945-why-are-some-series-shown-in-purchasing-power-pari,check
+db.ygoprodeck.com,Yu-Gi-Oh!,Games & Comics,https://db.ygoprodeck.com/api-guide/,https://ygoprodeck.com/master-duel/card-usage/,check
+docs.microsoft.com,Azure DevOps Health,Continuous Integration,https://docs.microsoft.com/en-us/rest/api/resourcehealth,https://docs.microsoft.com/legal,check
+dudelytics.com,Dudelytics,Cryptocurrency,https://dudelytics.com/en/dpmi/data/,https://dudelytics.com/en/licenses/,check
+findsaunaplunge.com,FindSaunaPlunge,Health,https://findsaunaplunge.com/api/,https://findsaunaplunge.com/editorial-policy/,check
+fundbiz.co.uk,FundBiz,Finance,https://fundbiz.co.uk/data/api/,https://fundbiz.co.uk/research/uk-specialty-finance-terms-index/,check
+futuresclock.com,Futures Clock,Finance,https://futuresclock.com/en/data-methodology/#open-data,https://futuresclock.com/en/data-methodology/,check
+geo.api.gouv.fr,French Address Search,Open Data,https://geo.api.gouv.fr/adresse,https://adresse.data.gouv.fr/communaute/usages,check
+github.blog,Git.io,URL Shorteners,https://github.blog/2011-11-10-git-io-github-url-shortener/,https://blog.github.com/news-insights/policy-news-and-insights/,check
+gitlab.com,NHL Records and Stats,Sports & Fitness,https://gitlab.com/dword4/nhlapi,https://about.gitlab.com/terms/,check
+go.dev,Go Module Proxy,Development,https://go.dev/ref/mod#goproxy-protocol,https://go.dev/tos,check
+hostdealradar.com,HostDealRadar,Development,https://hostdealradar.com/ai/,https://hostdealradar.com/compare/,check
+iconify.design,Iconify,Art & Design,https://iconify.design/docs/api/,https://iconify.design/docs/usage/,check
+info.arxiv.org,arXiv,Science & Math,https://info.arxiv.org/help/api/user-manual.html,https://info.arxiv.org/help/license/index.html,check
+joint-research-centre.ec.europa.eu,PVGIS,Environment,https://joint-research-centre.ec.europa.eu/pvgis-photovoltaic-geographical-information-system/getting-started-pvgis/api-non-interactive-service,https://joint-research-centre.ec.europa.eu/what-we-do/policy-spotlights/jrc-science-energy-resilience_en,check
+learn.microsoft.com,NuGet,Development,https://learn.microsoft.com/en-us/nuget/api/overview,https://learn.microsoft.com/legal,check
+lhncbc.nlm.nih.gov,RxNorm,Health,https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html,https://lhncbc.nlm.nih.gov/RxNav/APIs/RxTermsAPIs.html,check
+lucyd.trade,Lucyd,Cryptocurrency,https://lucyd.trade/api-docs,https://lucyd.trade/policy,check
+manual.obis.org,OBIS,Science & Math,https://manual.obis.org/access,https://manual.obis.org/policy.html,check
+medlineplus.gov,MedlinePlus Genetics,Health,https://medlineplus.gov/about/developers/geneticsdatafilesapi/,https://medlineplus.gov/healthtopics.html,check
+msrc.microsoft.com,Microsoft Security Response Center (MSRC),Security,https://msrc.microsoft.com/report/developer,https://www.microsoft.com/en-us/legal/compliance/recycling,check
+musicbrainz.org,MusicBrainz,Music,https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2,https://musicbrainz.org/doc/How_To,check
+neuronto.com,Neuronto ARD Registry,Open Source Projects,https://neuronto.com/api-docs,https://neuronto.com/what-is-ard,check
+openaxia.com,OpenAxia,Shopping,https://openaxia.com/agent,https://openaxia.com/glossary,check
+oyyi.xyz,oyyi,Development,https://oyyi.xyz/docs/1.0,https://oyyi.xyz/contact?subject=Sales,check
+pinballmap.com,Pinball Map,Geocoding,https://pinballmap.com/api/v1/docs,https://pinballmap.com/api/v1/docs/1.0/machine_conditions.html,check
+quelllm.fr,QuelLLM,Machine Learning,https://quelllm.fr/api/,https://quelllm.fr/meilleur-llm,check
+rapidapi.com,Rwanda Locations,Geocoding,https://rapidapi.com/victorkarangwa4/api/rwanda,https://rapidapi.com/terms,check
+razorpay.com,Razorpay IFSC,Finance,https://razorpay.com/docs/,https://razorpay.com/terms,check
+terrabrasilis.dpi.inpe.br,Queimadas INPE,Geocoding,https://terrabrasilis.dpi.inpe.br/queimadas/portal/,https://terrabrasilis.dpi.inpe.br/app/map/deforestation?hl=pt-br,check
+tronorb.com,TronOrb,Cryptocurrency,https://tronorb.com/developers/api,https://tronorb.com/network/energy-usage,check
+uk-legal-changes.pages.dev,UK Legislation Changes,Government,https://uk-legal-changes.pages.dev/docs,https://uk-legal-changes.pages.dev/.well-known/mcp-server-card,check
+vaultx.llc,VaultX,Cryptocurrency,https://vaultx.llc/api,https://vaultx.llc/learn/,check
+www.cnb.cz,Czech National Bank,Currency Exchange,https://www.cnb.cz/cs/financni_trhy/devizovy_trh/kurzy_devizoveho_trhu/denni_kurz.xml,https://www.cnb.cz/cs/dohled-financni-trh/legislativni-zakladna/legalizace-vynosu-z-trestne-cinnosti/,check
+www.cryptocompare.com,CryptoCompare,Cryptocurrency,https://www.cryptocompare.com/api#,https://www.cryptocompare.com/terms-conditions/,check
+www.cyclecalcs.com,CycleCalcs,Science & Math,https://www.cyclecalcs.com/api.html,https://www.cyclecalcs.com/terms-of-sale.html,check
+www.epa.gov,EPA,Government,https://www.epa.gov/developers/data-data-products#apis,https://www.epa.gov/newsreleases/epa-advances-comprehensive-pfas-strategy-legally-defensible-practical-scientifically,check
+www.fishwatch.gov,FishWatch,Animals,https://www.fishwatch.gov/developers,https://www.fisheries.noaa.gov/topic/international-affairs/iuu-fishing,check
+www.itis.gov,ITIS,Science & Math,https://www.itis.gov/ws_description.html,https://www.itis.gov/ws_searchApiDescription.html,check
+www.marinespecies.org,WoRMS,Science & Math,https://www.marinespecies.org/rest/,https://www.marinespecies.org/about.php#terms,check
+www.mediawiki.org,Wikipedia,Open Data,https://www.mediawiki.org/wiki/API:Main_page,https://www.mediawiki.org/wiki/API:Restricting_API_usage,check
+www.opendata.dk,"Open Government, Denmark",Government,https://www.opendata.dk/,https://www.opendata.dk/collections/population-and-social-conditions,check
+www.sellerscalc.com,Marketplace Fee Data,Shopping,https://www.sellerscalc.com/data,https://www.sellerscalc.com/break-even-revenue-calculator,check
+www.sudoku100.com,Sudoku100,Games & Comics,https://www.sudoku100.com/api,https://www.sudoku100.com/blog/free-sudoku-print,check
+www.uspto.gov,USPTO,Patent,https://www.uspto.gov/learning-and-resources/open-data-and-mobility,https://www.uspto.gov/learning-and-resources/glossary,check
+221.orvlabs.com,221,Open Data,https://221.orvlabs.com/documentation,https://221.orvlabs.com/mentions-legales,yes
+adresse.data.gouv.fr,adresse.data.gouv.fr,Geocoding,https://adresse.data.gouv.fr,https://adresse.data.gouv.fr/mentions-legales,yes
+aitrainer.work,AI Trainer Work,Jobs,https://aitrainer.work/open-data#api,https://aitrainer.work/terms,yes
+allratestoday.com,AllRatesToday,Currency Exchange,https://allratestoday.com/central-bank-rates-api/,https://allratestoday.com/terms,yes
+alquran.cloud,Quran Cloud,Books,https://alquran.cloud/api,https://alquran.cloud/terms-and-conditions,yes
+amlichvietnam.vn,AmLichVietNam,Calendar,https://amlichvietnam.vn/developers,https://amlichvietnam.vn/terms,yes
+any-api.com,NBA Stats,Sports & Fitness,https://any-api.com/nba_com/nba_com/docs/API_Description,https://any-api.com/terms,yes
+api.181649.com,49 Gallery Historical Data,Open Data,https://api.181649.com/docs,https://api.181649.com/terms,yes
+api.coinpaprika.com,Coinpaprika,Cryptocurrency,https://api.coinpaprika.com,https://api.coinpaprika.com/docs/terms,yes
+api.gouv.fr,GeoApi,Geocoding,https://api.gouv.fr/api/geoapi.html,https://www.data.gouv.fr/pages/legal/licences,yes
+api.semanticscholar.org,Semantic Scholar,Science & Math,https://api.semanticscholar.org/,https://www.semanticscholar.org/product/api/license,yes
+api.ucitsfinder.com,EU ETF Check,Finance,https://api.ucitsfinder.com/,https://api.ucitsfinder.com/legal,yes
+app.theriver.markets,The River,Cryptocurrency,https://app.theriver.markets/docs?s=public-apis,https://app.theriver.markets/terms,yes
+avatars.dicebear.com,Dicebear Avatars,Test Data,https://avatars.dicebear.com/,https://www.dicebear.com/legal/legal-notice/,yes
+baconipsum.com,Bacon Ipsum,Test Data,https://baconipsum.com/json-api/,https://baconipsum.com/api/terms,yes
+beeceptor.com,Beeceptor,Development,https://beeceptor.com/,https://beeceptor.com/pages/terms-of-service/,yes
+betbetter.world,Bet Better,Sports & Fitness,https://betbetter.world/api/,https://betbetter.world/terms,yes
+breedhealthscore.com,Breed Health Score,Animals,https://breedhealthscore.com/developers/,https://breedhealthscore.com/terms/,yes
+bucketlist.nl,Bucketlist Dream of the Day,Entertainment,https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag,https://bucketlist.nl/terms,yes
+caliberapi.com,Caliber,Open Data,https://caliberapi.com/data/,https://caliberapi.com/terms/,yes
+coinxview.com,CoinXview,Cryptocurrency,https://coinxview.com/en/api-mien-phi,https://coinxview.com/dieu-khoan,yes
+computecomparison.com,Compute Comparison,Development,https://computecomparison.com/api-docs,https://computecomparison.com/terms,yes
+covid19api.com,Covid-19,Health,https://covid19api.com/,https://covid19api.com/terms,yes
+covidtracking.com,Covid Tracking Project,Health,https://covidtracking.com/data/api/version-2,https://covidtracking.com/terms-and-conditions,yes
+cryptocurrency.cv,Crypto Vision,Cryptocurrency,https://cryptocurrency.cv/developers,https://cryptocurrency.cv/terms,yes
+cryptokeyhole.com,CryptoKeyhole,Cryptocurrency,https://cryptokeyhole.com/data-access/,https://cryptokeyhole.com/terms/,yes
+cuttingtoolsai.eu,CuttingToolsAI,Open Data,https://cuttingtoolsai.eu/api,https://cuttingtoolsai.eu/terms,yes
+dailymed.nlm.nih.gov,DailyMed,Health,https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm,https://dailymed.nlm.nih.gov/terms,yes
+dashboard.nbshare.io,WallstreetBets,Finance,https://dashboard.nbshare.io/apps/reddit/api/,https://dashboard.nbshare.io/terms-of-service,yes
+data.colorado.gov,Colorado Information Marketplace,Government,https://data.colorado.gov/,https://data.colorado.gov/terms,yes
+data.gov.sg,"Open Government, Singapore",Government,https://data.gov.sg/,https://data.gov.sg/privacy-and-terms,yes
+data.gov.uk,"Open Government, UK",Government,https://data.gov.uk/,https://www.data.gov.uk/privacy-and-terms,yes
+data.norge.no,"Open Government, Norway",Government,https://data.norge.no/dataservices,https://data.norge.no/api-terms,yes
+data.renfe.com,Transport for Spain,Transportation,https://data.renfe.com/api/1/util/snippet/api_info.html?resource_id=a2368cff-1562-4dde-8466-9635ea3a572a,https://data.renfe.com/legal,yes
+date.nager.at,Nager.Date,Calendar,https://date.nager.at,https://nagerholidays.com/legal/termsofservice,yes
+deepchampai.com,DeepChamp for Agents,Sports & Fitness,https://deepchampai.com/docs/agents,https://deepchampai.com/betting-terms,yes
+deepdna.ai,DeepDNA,Health,https://deepdna.ai/docs/,https://deepdna.ai/terms/,yes
+dev-portal.at.govt.nz,"Transport for Auckland, New Zealand",Transportation,https://dev-portal.at.govt.nz/,https://dev-portal.at.govt.nz/api-terms-of-use,yes
+devlifecheck.com,DevLifeCheck,Open Data,https://devlifecheck.com/developers,https://devlifecheck.com/terms,yes
+digmyname.com,DigMyName,Development,https://digmyname.com/api,https://digmyname.com/terms,yes
+discordtimestampgen.com,Discord Timestamp Generator,Development,https://discordtimestampgen.com/developers,https://discordtimestampgen.com/terms,yes
+disify.com,Disify,Email,https://www.disify.com/,https://disify.com/terms,yes
+docs.gemini.com,Gemini,Cryptocurrency,https://docs.gemini.com/rest-api/,https://developer.gemini.com/rest-api/prediction-markets/terms,yes
+docs.mygene.info,MyGene.info,Science & Math,https://docs.mygene.info/,https://docs.mygene.info/en/latest/terms.html,yes
+dotsweep.com,dotsweep,Development,https://dotsweep.com/docs,https://dotsweep.com/terms,yes
+eklitre.pk,ek litre,Open Data,https://eklitre.pk/data/,https://eklitre.pk/terms/,yes
+en.ilmatieteenlaitos.fi,FMI Open Data,Weather,https://en.ilmatieteenlaitos.fi/open-data,https://en.ilmatieteenlaitos.fi/open-data-licence,yes
+eosl.ai,EOSL,Open Data,https://eosl.ai/api/,https://eosl.ai/terms/,yes
+eventcompletion.com,EventCompletion,Calendar,https://eventcompletion.com/agents,https://eventcompletion.com/terms,yes
+everyversion.net,Everyversion,Open Data,https://everyversion.net/api/,https://everyversion.net/legal/terms/,yes
+extendsclass.com,ExtendsClass JSON Storage,Development,https://extendsclass.com/json-storage.html,https://extendsclass.com/conditon-of-use,yes
+fanlinewire.com,FanLine Wire,Sports & Fitness,https://fanlinewire.com/docs,https://fanlinewire.com/terms,yes
+fertilityclinics.fyi,FertilityClinics,Health,https://fertilityclinics.fyi/developers,https://fertilityclinics.fyi/terms,yes
+file.io,File.io,Cloud Storage & File Sharing,https://www.file.io,https://file.io/tos,yes
+fiscaldata.treasury.gov,Fed Treasury,Finance,https://fiscaldata.treasury.gov/api-documentation/,https://fiscaldata.treasury.gov/terms,yes
+frankfurter.dev,Frankfurter,Currency Exchange,https://frankfurter.dev,https://frankfurter.dev/license/#providers,yes
+freeqrly.com,FreeQrly,Development,https://freeqrly.com/developers/,https://freeqrly.com/terms/,yes
+fxpeek.com,FXpeek,Currency Exchange,https://fxpeek.com/en/api,https://fxpeek.com/en/terms,yes
+geocode.xyz,Geocode.xyz,Geocoding,https://geocode.xyz/api,https://geocode.xyz/terms-of-service,yes
+gis.ducks.org,Ducks Unlimited,Geocoding,https://gis.ducks.org/datasets/du-university-chapters/api,https://gis.ducks.org/terms,yes
+grizzlybulls.com,Grizzly Bulls,Finance,https://grizzlybulls.com/economic-data-api,https://grizzlybulls.com/financial-terms,yes
+guides.rubygems.org,RubyGems,Development,https://guides.rubygems.org/rubygems-org-api/,https://guides.rubygems.org/rubygems-org-rate-limits,yes
+helious.io,Helious,Finance,https://helious.io/developers/,https://helious.io/terms.html,yes
+hostdefi.com,HostDeFi,Cryptocurrency,https://hostdefi.com/docs/api/,https://hostdefi.com/terms,yes
+housingfeed.com,HousingFeed,Open Data,https://housingfeed.com/docs,https://housingfeed.com/display-feed-terms,yes
+iban-analyzer.com,IBAN Analyzer,Finance,https://iban-analyzer.com/free-iban-api,https://iban-analyzer.com/terms,yes
+icanhazdadjoke.com,icanhazdadjoke,Personality,https://icanhazdadjoke.com/api,https://icanhazdadjoke.com/tos,yes
+imgflip.com,Imgflip,Entertainment,https://imgflip.com/api,https://imgflip.com/terms,yes
+investboard.com,Investboard Public Calculators,Finance,https://investboard.com/calculators/api,https://investboard.com/terms,yes
+ip99.com,IP99,Geocoding,https://ip99.com/api,https://ip99.com/terms,yes
+ipguardian.net,IPGuardian,Security,https://ipguardian.net/docs,https://ipguardian.net/terms,yes
+ipinfo.io,IPinfo,Development,https://ipinfo.io/developers,https://ipinfo.io/terms-of-service,yes
+iplogs.com,IPLogs,Security,https://iplogs.com/docs,https://iplogs.com/terms,yes
+ipwhois.io,ipwhois,Geocoding,https://ipwhois.io/documentation,https://ipwhois.io/terms,yes
+jobsbylevel.com,Level,Jobs,https://jobsbylevel.com/developers,https://jobsbylevel.com/terms#affiliate-links,yes
+kvartiry-phuket.com,Kvartiry-Phuket,Open Data,https://kvartiry-phuket.com/otkrytye-dannye/#english,https://kvartiry-phuket.com/terms/,yes
+lacuna.mergeinc.workers.dev,Lacuna,Machine Learning,https://lacuna.mergeinc.workers.dev/agents.md,https://lacuna.mergeinc.workers.dev/terms,yes
+latestat.com,latest@,Development,https://latestat.com/api,https://latestat.com/licenses,yes
+lianex.ai,Lianex,Shopping,https://lianex.ai/developers,https://lianex.ai/terms,yes
+liquilens.in,LiquiLens,Finance,https://liquilens.in/developers/,https://liquilens.in/terms/,yes
+loupe.legal,Loupe,Government,https://loupe.legal/data#agents,https://loupe.legal/terms,yes
+lucasfox.dev,AU Odds,Sports & Fitness,https://lucasfox.dev/odds/docs/,https://lucasfox.dev/odds/terms/,yes
+memeidea.com,memeidea,Entertainment,https://memeidea.com/api/,https://memeidea.com/terms/,yes
+modelpartfinder.com,ModelPartFinder Error Codes,Open Data,https://modelpartfinder.com/docs/api,https://modelpartfinder.com/terms,yes
+mostexpensivewatches.net,MostExpensiveWatches,Open Data,https://mostexpensivewatches.net/api,https://mostexpensivewatches.net/terms,yes
+mytempmail.cc,MyTempMail,Email,https://mytempmail.cc/developers/,https://mytempmail.cc/terms/,yes
+neotimo.com,Neotimo DGFiP Mirror,Government,https://neotimo.com/annuaire-dgfip,https://neotimo.com/legal/termsofuse,yes
+nerdulator.com,Nerdulator,Development,https://nerdulator.com/api,https://nerdulator.com/terms,yes
+nerkh.jahankhahan.shop,Nerkhsanj,Currency Exchange,https://nerkh.jahankhahan.shop/developers/en,https://nerkh.jahankhahan.shop/terms/,yes
+ok.surf,OkSurf,News,https://ok.surf/,https://ok.surf/terms,yes
+onwater.io,OnWater,Geocoding,https://onwater.io/,https://isitwater.com/terms,yes
+onyx-actions.onrender.com,Onyx Bazaar,Open Data,https://onyx-actions.onrender.com/bazaar,https://onyx-actions.onrender.com/terms,yes
+open.kickbox.com,Kickbox,Email,https://open.kickbox.com/,https://open.kickbox.com/terms,yes
+open5e.com,Dungeons and Dragons (Alternate),Games & Comics,https://open5e.com/,https://open5e.com/conditions,yes
+opendata.minneapolismn.gov,Open Data Minneapolis,Open Data,https://opendata.minneapolismn.gov/,https://opendata.minneapolismn.gov/terms,yes
+openshopgraph.com,OpenShopGraph,Shopping,https://openshopgraph.com/en/developers/,https://openshopgraph.com/en/terms/,yes
+orcascan.com,Orca Scan,Development,https://orcascan.com/guides/free-barcode-image-api-0e4a4fa6,https://orcascan.com/legal,yes
+padelsnipe.com,Padel Snipe,Sports & Fitness,https://padelsnipe.com/fr/world/api,https://padelsnipe.com/fr/terms,yes
+peptidelibrary.app,Peptide Library,Health,https://peptidelibrary.app/developers/docs,https://peptidelibrary.app/terms,yes
+phishstats.info,PhishStats,Security,https://phishstats.info/,https://phishstats.info/terms,yes
+pixelgust.com,PixelGust Soil,Environment,https://pixelgust.com/docs#soil,https://pixelgust.com/terms,yes
+podatki.gov.si,"Open Government, Slovenia",Government,https://podatki.gov.si/,https://podatki.gov.si/terms-and-conditions,yes
+pokeapi.co,Pokéapi,Games & Comics,https://pokeapi.co,https://pokeapi.co/v2/openapi/operations/encounter_condition_list/,yes
+portfoliooptimizer.io,Portfolio Optimizer,Finance,https://portfoliooptimizer.io/,https://portfoliooptimizer.io/terms-of-service,yes
+probativegrowth.com,Probative Legal Marketing Data,Government,https://probativegrowth.com/resources/rules-api/,https://probativegrowth.com/terms/,yes
+qrcodecrafter.com,QR Code Crafter,Development,https://qrcodecrafter.com/qr-code-api,https://qrcodecrafter.com/terms,yes
+qrkept.com,QR Kept,Development,https://qrkept.com/free-qr-code-api,https://qrkept.com/terms,yes
+quickchart.io,QuickChart,Development,https://quickchart.io/,https://quickchart.io/terms/,yes
+racion.app,Racion,Food & Drink,https://racion.app/developers,https://racion.app/terms,yes
+rahakit.com,What Is My IP by RahaKit,Development,https://rahakit.com/what-is-my-ip/,https://rahakit.com/terms,yes
+randomlexicon.com,Random Lexicon,Dictionaries,https://randomlexicon.com/api-reference,https://randomlexicon.com/terms,yes
+readark.app,Readark,Books,https://readark.app/developers/,https://readark.app/terms,yes
+recht.nulegal.eu,nu:legal Deutsches Recht,Government,https://recht.nulegal.eu/developers,https://recht.nulegal.eu/,yes
+remoteok.com,RemoteOK,Jobs,https://remoteok.com/api,https://remoteok.com/legal,yes
+replynodes.com,ReplyNodes,Development,https://replynodes.com/markdown-api/,https://replynodes.com/terms/,yes
+reqres.in,ReqRes,Development,https://reqres.in/ ,https://reqres.in/terms,yes
+restcountries.com,REST Countries,Geocoding,https://restcountries.com,https://restcountries.com/legal/terms-of-service,yes
+rowatcher.com,RoWatcher,Games & Comics,https://rowatcher.com/docs/api,https://rowatcher.com/terms,yes
+runescape.wiki,RuneScape,Games & Comics,https://runescape.wiki/w/Application_programming_interface,https://runescape.wiki/terms,yes
+sawolabs.com,SAWO Labs,Authentication & Authorization,https://sawolabs.com,https://sawolabs.com/terms,yes
+screenshotlayer.com,Screenshotlayer,Photography,https://screenshotlayer.com,https://screenshotlayer.com/terms,yes
+securitystartups.com,Security Startups,Open Data,https://securitystartups.com/for-agents,https://securitystartups.com/terms,yes
+sendfinery.com,Sendfinery,Email,https://sendfinery.com/docs,https://sendfinery.com/terms,yes
+smklog.com,SMKlog,Transportation,https://smklog.com/openapi.json,https://smklog.com/terms,yes
+sochain.com,SoChain,Cryptocurrency,https://sochain.com/docs,https://sochain.com/terms,yes
+sololuck.io,SoloLuck,Cryptocurrency,https://sololuck.io/api,https://sololuck.io/terms,yes
+sovereignlogos.com,Sovereign Logos,Books,https://sovereignlogos.com/developers,https://sovereignlogos.com/terms,yes
+stackrates.ai,StackRates,Open Data,https://stackrates.ai/ask/,https://stackrates.ai/terms/,yes
+starport.im,Starport,Science & Math,https://starport.im/data/api,https://starport.im/legal/terms,yes
+statisticsoftheworld.com,Statistics of the World,Open Data,https://statisticsoftheworld.com/api-docs,https://statisticsoftheworld.com/terms,yes
+statlyte.com,Statlyte,Machine Learning,https://statlyte.com/api,https://statlyte.com/terms,yes
+statorigin.org,StatOrigin,Open Data,https://statorigin.org/docs/api,https://statorigin.org/terms,yes
+stxai.app,ShelfWatch CPSC Recalls,Government,https://stxai.app/developers,https://stxai.app/terms.html,yes
+tetr.io,TETR.IO,Games & Comics,https://tetr.io/about/api/,https://tetr.io/about/terms/,yes
+theqrcode.io,TheQRCode,Development,https://theqrcode.io/qr-code-api,https://theqrcode.io/terms,yes
+theysaidso.com,They Said So Quotes,Personality,https://theysaidso.com/api/,https://theysaidso.com/terms,yes
+tickerinside.com,TickerInside,Finance,https://tickerinside.com/api/,https://tickerinside.com/legal/,yes
+tierion.com,Chainpoint,Blockchain,https://tierion.com/chainpoint/,https://tierion.com/tos,yes
+tinymind.eu,TinyMind Agent Tools,Development,https://tinymind.eu/api/,https://tinymind.eu/terms,yes
+toolalize.com,Toolalize,Science & Math,https://toolalize.com/openapi.json,https://toolalize.com/en/terms,yes
+touchlinewire.com,Touchline Wire,Sports & Fitness,https://touchlinewire.com/docs,https://touchlinewire.com/terms,yes
+tradoshi.com,Tradoshi,Finance,https://tradoshi.com/en/developers,https://tradoshi.com/legal,yes
+transparent.pt,TransparentCars,Vehicle,https://transparent.pt/en/api,https://transparent.pt/pt/terms,yes
+ugcdrop.com,UGCdrop,Video,https://ugcdrop.com/api,https://ugcdrop.com/terms,yes
+urantia.dev,Urantia Papers,Books,https://urantia.dev,https://urantia.dev/terms-of-service,yes
+urlchart.com,UrlChart,Development,https://urlchart.com,https://urlchart.com/terms,yes
+verifiedhandles.org,Verified Handles,Open Data,https://verifiedhandles.org/developers,https://verifiedhandles.org/policies/tos,yes
+vibe-manufacturing.com,Vibe Manufacturing,Business,https://vibe-manufacturing.com/agents,https://vibe-manufacturing.com/terms,yes
+wakatime.com,WakaTime,Documents & Productivity,https://wakatime.com/developers,https://wakatime.com/terms,yes
+whiskyhunter.net,WhiskyHunter,Food & Drink,https://whiskyhunter.net/api/,https://whiskyhunter.net/terms-of-use/,yes
+why21million.com,Bitcoin Halving,Cryptocurrency,https://why21million.com/halving-api/,https://why21million.com/terms,yes
+wimberly.solutions,Vett,Government,https://wimberly.solutions/api/free-sanctions-check/,https://wimberly.solutions/legal/terms/,yes
+witness.melek.salon,MELEK,Blockchain,https://witness.melek.salon/dev/melek,https://witness.melek.salon/terms,yes
+world.openfoodfacts.org,Open Food Facts,Food & Drink,https://world.openfoodfacts.org/data,https://world.openfoodfacts.org/terms-of-use,yes
+www.adsbexchange.com,ADS-B Exchange,Transportation,https://www.adsbexchange.com/data/,https://www.adsbexchange.com/acceptable-use-policy/,yes
+www.aiotrf.com,Band Atlas,Open Data,https://www.aiotrf.com/en/ai/band-atlas/developers/,https://www.aiotrf.com/en/legal/privacy/,yes
+www.apicagent.com,ApicAgent,Development,https://www.apicagent.com,https://www.apicagent.com/terms,yes
+www.arcreport.ai,ARC,Shopping,https://www.arcreport.ai/developers,https://www.arcreport.ai/terms,yes
+www.bluerate.ai,bluerate,Finance,https://www.bluerate.ai/developers,https://www.bluerate.ai/terms-of-use,yes
+www.boe.es,Boletín Oficial del Estado (BOE),Government,https://www.boe.es/datosabiertos/,https://www.boe.es/informacion/aviso_legal/index.php,yes
+www.calendrier-tempo.fr,Calendrier Tempo,Environment,https://www.calendrier-tempo.fr/api-tempo,https://www.calendrier-tempo.fr/mentions-legales,yes
+www.chess.com,Chess.com,Games & Comics,https://www.chess.com/news/view/published-data-api,https://www.chess.com/terms,yes
+www.coinlore.com,Coinlore,Cryptocurrency,https://www.coinlore.com/cryptocurrency-data-api,https://www.coinlore.com/terms-of-use,yes
+www.connectmeguru.com,ConnectMeGuru,Transportation,https://www.connectmeguru.com/api/mcp,https://www.connectmeguru.com/pages/terms,yes
+www.data.govt.nz,"Open Government, New Zealand",Government,https://www.data.govt.nz/,https://www.data.govt.nz/terms-of-use,yes
+www.datacubeai.space,DataCube AI,News,https://www.datacubeai.space/en/tools/ai-news-api,https://www.datacubeai.space/impressum,yes
+www.dati.gov.it,"Open Government, Italy",Government,https://www.dati.gov.it/,https://www.dati.gov.it/note-legali,yes
+www.deepcode.ai,Deepcode,Machine Learning,https://www.deepcode.ai,https://snyk.io/policies/terms-of-service/,yes
+www.disify.com,Disify,Email,https://www.disify.com/,https://www.disify.com/terms,yes
+www.dummyimg.in,DummyImg,Art & Design,https://www.dummyimg.in/,https://www.dummyimg.in/terms,yes
+www.ebi.ac.uk,ENA,Science & Math,https://www.ebi.ac.uk/ena/browser/api/swagger-ui/index.html,https://www.ebi.ac.uk/about/terms-of-use,yes
+www.edgechat.ai,Edgepedia,Open Data,https://www.edgechat.ai/developers,https://www.edgechat.ai/terms,yes
+www.energidataservice.dk,Danish data service Energi,Environment,https://www.energidataservice.dk/,https://www.energidataservice.dk/terms-and-conditions,yes
+www.file.io,File.io,Cloud Storage & File Sharing,https://www.file.io,https://www.file.io/tos,yes
+www.freetogame.com,FreeToGame,Games & Comics,https://www.freetogame.com/api-doc,https://www.freetogame.com/terms-of-use,yes
+www.gamerpower.com,GamerPower,Games & Comics,https://www.gamerpower.com/api-read,https://www.gamerpower.com/terms-of-use,yes
+www.geojs.io,GeoJS,Geocoding,https://www.geojs.io/,https://www.geojs.io/tos/,yes
+www.geoplugin.com,geoPlugin,Geocoding,https://www.geoplugin.com,https://www.geoplugin.com/aup,yes
+www.globalsolo.global,Banking Access Index,Finance,https://www.globalsolo.global/data/banking-access-index,https://www.globalsolo.global/terms,yes
+www.gov.uk,UK Bank Holidays,Calendar,https://www.gov.uk/bank-holidays.json,https://www.gov.uk/help/terms-conditions,yes
+www.guerrillamail.com,Guerrilla Mail,Email,https://www.guerrillamail.com/GuerrillaMailAPI.html,https://www.guerrillamail.com/tos,yes
+www.healthcare.gov,Healthcare.gov,Health,https://www.healthcare.gov/developers/,https://www.healthcare.gov/terms-and-conditions,yes
+www.intellibookai.com,Intellibook,Calendar,https://www.intellibookai.com/docs,https://www.intellibookai.com/terms,yes
+www.ipdatum.com,IPDatum,Geocoding,https://www.ipdatum.com/docs,https://www.ipdatum.com/terms,yes
+www.ipvigilante.com,IP Vigilante,Geocoding,https://www.ipvigilante.com/,https://www.ipvigilante.com/terms,yes
+www.kegg.jp,KEGG,Science & Math,https://www.kegg.jp/kegg/rest/keggapi.html,https://www.kegg.jp/kegg/legal.html,yes
+www.mailcheck.ai,MailCheck.ai,Email,https://www.mailcheck.ai/#documentation,https://www.usercheck.com/legal/terms,yes
+www.mmobomb.com,MMO Games,Games & Comics,https://www.mmobomb.com/api,https://www.mmobomb.com/terms-of-use,yes
+www.openligadb.de,OpenLigaDB,Sports & Fitness,https://www.openligadb.de,https://www.openligadb.de/terms,yes
+www.opensanctions.org,OpenSanctions,Open Data,https://www.opensanctions.org/docs/api/,https://www.opensanctions.org/docs/terms/,yes
+www.orionsoftlimited.com,Nigeria PAYE,Finance,https://www.orionsoftlimited.com/developers,https://www.orionsoftlimited.com/terms,yes
+www.qrtag.net,QR code,Development,https://www.qrtag.net/api/,https://www.qrtag.net/page/terms-of-service/,yes
+www.quivad.com,QuiVad,Finance,https://www.quivad.com/api,https://www.quivad.com/mentions-legales,yes
+www.quotelinks.com,Quotelinks Exchange Rates,Currency Exchange,https://www.quotelinks.com/api/exchange-rates/,https://www.quotelinks.com/tos.html,yes
+www.screenshot-studio.com,Screenshot Studio,Photography,https://www.screenshot-studio.com/docs,https://www.screenshot-studio.com/terms,yes
+www.thunderclient.com,Thunder Client,Development,https://www.thunderclient.com/,https://www.thunderclient.com/terms,yes
+www.timezone.io,Timezone WorldTime,Development,https://www.timezone.io/docs/worldtimeapi,https://www.timezone.io/legal/terms,yes
+www.tradedatahub.net,TradeDataHub,Business,https://www.tradedatahub.net,https://www.tradedatahub.net/terms/,yes
+www.unblockmaster.com,Unblock Master IP,Geocoding,https://www.unblockmaster.com/free-ip-api/,https://www.unblockmaster.com/en/terms/,yes
+www.usmortgagecalc.com,US Mortgage Calculator,Finance,https://www.usmortgagecalc.com/developers/api,https://www.usmortgagecalc.com/terms,yes
+www.uuidtools.com,UUID Generator,Test Data,https://www.uuidtools.com/docs,https://uuidtools.com/terms,yes
+www2.purpleair.com,Purple Air,Science & Math,https://www2.purpleair.com/,https://www2.purpleair.com/terms,yes
+xaxios.com,xAxios,Cryptocurrency,https://xaxios.com/docs/stream,https://xaxios.com/legal/terms,yes
+xoomar.com,XOOMAR,Finance,https://xoomar.com/markets/api,https://xoomar.com/terms,yes
+yesnooracle.app,Yes or No Oracle,Entertainment,https://yesnooracle.app/api,https://yesnooracle.app/terms,yes
