@@ -1,0 +1,297 @@
+host,decision,note,api_url
+api.dead-drop.xyz,EXCLUDE,robots.txt API yolunu yasaklıyor,https://api.dead-drop.xyz/api/v1/docs
+en.wiktionary.org,EXCLUDE,robots.txt API yolunu yasaklıyor,https://en.wiktionary.org/w/api.php
+galaxymovies.app,EXCLUDE,robots.txt API yolunu yasaklıyor,https://galaxymovies.app/api/streaming-changes?provider=netflix
+kontragentpro.ru,EXCLUDE,robots.txt API yolunu yasaklıyor,https://kontragentpro.ru/api/v2/docs
+l2calendar.com,EXCLUDE,robots.txt API yolunu yasaklıyor,https://l2calendar.com/api/servers
+nuvinty.com,EXCLUDE,robots.txt API yolunu yasaklıyor,https://nuvinty.com/api-docs
+public-dev-apis.surge.sh,EXCLUDE,robots.txt API yolunu yasaklıyor,https://public-dev-apis.surge.sh
+urlhaus-api.abuse.ch,EXCLUDE,robots.txt API yolunu yasaklıyor,https://urlhaus-api.abuse.ch/
+wiki.drivet.xyz,EXCLUDE,robots.txt API yolunu yasaklıyor,https://wiki.drivet.xyz/en/url-shortener/add-links
+addressmock.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://addressmock.com/api
+aidevboard.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://aidevboard.com/openapi.yaml
+airatecard.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://airatecard.com/docs
+arcnautical.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://arcnautical.com/developers/
+arcreport.ai,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.arcreport.ai/developers
+astro-agent.dev,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://astro-agent.dev/llms.txt
+astroletra.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://astroletra.com/datos/api/
+auregistre.fr,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://auregistre.fr/api
+ayesandnoes.co.uk,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://ayesandnoes.co.uk/developers
+ballranks.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://ballranks.com/developers
+bettip.co.za,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://bettip.co.za/fair-draw/api/
+billionairetracker.us,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://billionairetracker.us/developers
+birkinbagstock.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://birkinbagstock.com/.well-known/openapi.json
+blocklottos.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://blocklottos.com/openapi.json
+bluerate.ai,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.bluerate.ai/developers
+boltpatternhq.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://boltpatternhq.com/mcp/
+calendrier-tempo.fr,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.calendrier-tempo.fr/api-tempo
+canienter.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://canienter.com
+cazimi.live,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://cazimi.live/methodology
+checkwaitingtimes.co.uk,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://checkwaitingtimes.co.uk/developers
+cleartracedata.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://cleartracedata.com/docs
+cleverutils.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://cleverutils.com/api
+colorid.org,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://colorid.org/api/
+contix.es,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://contix.es/api/
+csr.plus,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://csr.plus/docs/api
+cyclecalcs.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.cyclecalcs.com/api.html
+dailyfoodrecalls.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://dailyfoodrecalls.com/api/
+datacubeai.space,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.datacubeai.space/en/tools/ai-news-api
+deed.page,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://deed.page/docs
+developer.whatpulse.org,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://developer.whatpulse.org/
+discgolfapi.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://discgolfapi.com/docs/
+docs.cloudbees.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview/
+docs.scanii.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://docs.scanii.com/
+dummyimg.in,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.dummyimg.in/
+egctracker.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://egctracker.com/docs
+eva.pingutil.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://eva.pingutil.com/
+evilinsult.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://evilinsult.com/api
+fillerlists.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://fillerlists.com/data
+findlocal.community,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://findlocal.community/docs
+geojs.io,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.geojs.io/
+geoplugin.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.geoplugin.com
+globalsolo.global,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.globalsolo.global/data/banking-access-index
+hackerearth.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.hackerearth.com/docs/wiki/developers/v4/
+hailtrades.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://hailtrades.com/for-agents
+hearthis.at,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://hearthis.at/api/
+heyresearch.xyz,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://heyresearch.xyz/developers
+http.cat,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://http.cat/
+ipasis.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://ipasis.com/docs
+jumio.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.jumio.com/developer/
+legal.ge,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://legal.ge/api/openapi.json
+lineupatlas.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://lineupatlas.com/en/data-partners
+microlink.io,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://microlink.io
+oilandmiles.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://oilandmiles.com/developers
+onefindme.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://onefindme.com/mcp
+onlinecompiler.io,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://onlinecompiler.io/docs
+openguitarchords.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://openguitarchords.com/data
+openmercantil.es,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://openmercantil.es/api/documentacion
+paycrunch.co,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://paycrunch.co/api.html
+personality.fyi,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://personality.fyi/api
+piszczek.pl,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://piszczek.pl/tools/api
+quip.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://quip.com/dev/automation/documentation
+scanmalware.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://scanmalware.com
+screenshot-studio.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.screenshot-studio.com/docs
+sellerscalc.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.sellerscalc.com/data
+signops.dev,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://signops.dev/docs/
+smarty.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.smarty.com/docs/cloud/us-autocomplete-pro-api
+the-calendar.net,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://the-calendar.net/api/
+thingstodoapi.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://thingstodoapi.com/docs/
+uspto.gov,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://www.uspto.gov/learning-and-resources/open-data-and-mobility
+veriphone.io,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://veriphone.io
+whereparcel.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://whereparcel.com/docs
+wordsohard.com,GO,otomatik kırmızı bayrak yok (hukuki onay değil),https://wordsohard.com/api
+0x0.st,HOLD,şartlar doğrulanamadı: robots.txt status 500,https://0x0.st
+24pullrequests.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://24pullrequests.com/api
+3dtexel.com,HOLD,"ToS ""private endpoint scrape"" ifadesi; belirsiz",https://3dtexel.com/developers/
+abstractapi.com,HOLD,"ToS site/içerik scrape yasağı; anahtarlı API, değeri düşük",https://www.abstractapi.com/phone-validation-api
+acenes-of-sparta.pages.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://acenes-of-sparta.pages.dev/api/
+agentpay-tools.agentpay-apis.workers.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://agentpay-tools.agentpay-apis.workers.dev
+agify.io,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://agify.io
+airportmiles.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://airportmiles.com/api
+aitrainer.work,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://aitrainer.work/open-data
+allratestoday.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://allratestoday.com/central-bank-rates-api/
+alpha.moss.land,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://alpha.moss.land/developers
+amlichvietnam.vn,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://amlichvietnam.vn/developers
+animenewsnetwork.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.animenewsnetwork.com/encyclopedia/api.php
+api-docs.bitrise.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://api-docs.bitrise.io/
+api-mint.hoiwan.workers.dev,HOLD,şartlar doğrulanamadı: homepage status 404,https://api-mint.hoiwan.workers.dev
+api.aakhilv.me,HOLD,şartlar doğrulanamadı: robots.txt error: The operation was aborted due to timeout,https://api.aakhilv.me
+api.artic.edu,HOLD,şartlar doğrulanamadı: homepage refused: unsafe_redirect,https://api.artic.edu/docs/
+api.attestwire.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://api.attestwire.com/docs
+api.coinpaprika.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://api.coinpaprika.com
+api.doge-meme.lol,HOLD,şartlar doğrulanamadı: robots.txt error: getaddrinfo ENOTFOUND api.doge-meme.lol,https://api.doge-meme.lol/docs
+api.first.org,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://api.first.org/epss/
+api.gawrshdarn.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://api.gawrshdarn.com
+api.radio-browser.info,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://api.radio-browser.info/
+api.temsor.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://api.temsor.com/docs
+api.wattfigure.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://api.wattfigure.com/
+apidoc.rwlabs.org,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://apidoc.rwlabs.org/
+apimetro.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://apimetro.dev/swagger/index.html
+areacodecheck.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://areacodecheck.com/phone-api
+artificialintelligencejobs.co,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://artificialintelligencejobs.co/developers
+auth0.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://auth0.com
+babydata.co.uk,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://babydata.co.uk/api/
+baconmockup.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://baconmockup.com/
+balldontlie.io,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://www.balldontlie.io
+bayan.alwa7i.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://bayan.alwa7i.com/api
+bcferriesapi.ca,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.bcferriesapi.ca
+betbetter.world,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://betbetter.world/api/
+bewary.app,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://bewary.app/docs
+bible-api.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://bible-api.com/
+bikereliability.co.uk,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://bikereliability.co.uk/developers
+bitcoinyield.co,HOLD,şartlar doğrulanamadı: homepage status 410,https://bitcoinyield.co/docs
+bobs-burgers-api-ui.herokuapp.com,HOLD,şartlar doğrulanamadı: robots.txt status 503,https://bobs-burgers-api-ui.herokuapp.com
+botlero.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://botlero.com/api/robots
+brasilapi.com.br,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://brasilapi.com.br/
+bucketlist.nl,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://bucketlist.nl/samenwerken?lang=en
+buddy.works,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://buddy.works/docs/api/getting-started/overview
+bytebrujo.github.io,HOLD,şartlar doğrulanamadı: homepage status 404,https://bytebrujo.github.io/modelfax/
+caldays.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://caldays.com/api
+calendar-api-web.vercel.app,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://calendar-api-web.vercel.app/docs
+canadaservicemap.ca,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://canadaservicemap.ca/developers
+cardbincheck.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://cardbincheck.com/bin-lookup-api
+catboys.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://catboys.com/api
+catfact.ninja,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://catfact.ninja/
+censusev.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://censusev.com/api/v1
+chandan-02.github.io,HOLD,şartlar doğrulanamadı: homepage status 404,https://chandan-02.github.io/anime-facts-rest-api/
+checkvatnumber.co.uk,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://checkvatnumber.co.uk/vat-api
+chempirical.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://chempirical.com/api/
+circleci.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://circleci.com/docs/api/
+classify-web.herokuapp.com,HOLD,şartlar doğrulanamadı: homepage status 404,https://classify-web.herokuapp.com/
+cleanuri.com,HOLD,şartlar doğrulanamadı: homepage status 404,https://cleanuri.com/docs
+cloudmersive.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.cloudmersive.com/nlp-api
+clutchledger.com,EXCLUDE,ToS düz yasak: uygulamayı otomatikleştirme/scrape,https://clutchledger.com/data/
+codeforces.com,HOLD,şartlar doğrulanamadı: homepage status 403,https://codeforces.com/apiHelp
+corona.dnsforfamily.com,HOLD,şartlar doğrulanamadı: robots.txt error: getaddrinfo ENOTFOUND corona.dnsforfamily.com,https://corona.dnsforfamily.com/api.txt
+cosmyday.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://cosmyday.com/api-docs
+countdownshq.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://countdownshq.com/developers
+covid19api.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://covid19api.com/
+covidtracker.bsg.ox.ac.uk,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://covidtracker.bsg.ox.ac.uk
+crozax.com,EXCLUDE,ToS: otomatik araçla scrape yasak,https://crozax.com/press
+ctext.org,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://ctext.org/tools/api
+curatorsearch.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://curatorsearch.com/developers
+dane.gov.pl,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://dane.gov.pl/en
+data.ai-kit.net,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://data.ai-kit.net
+defencelevel.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://defencelevel.com/index/api
+developers.aftership.com,HOLD,şartlar doğrulanamadı: homepage status 403,https://developers.aftership.com/reference/quick-start
+developers.epo.org,HOLD,şartlar doğrulanamadı: homepage status 403,https://developers.epo.org/
+developers.frontegg.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://developers.frontegg.com/ciam/api/overview
+developers.steem.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://developers.steem.io/
+devitjobs.uk,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://devitjobs.uk/job_feed.xml
+disdex.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://disdex.io/api
+disify.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.disify.com/
+docs.0x.org,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://docs.0x.org/
+docs.bsky.app,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://docs.bsky.app/
+docs.microsoft.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://docs.microsoft.com/en-us/rest/api/resourcehealth
+docs.mintlify.com,HOLD,şartlar doğrulanamadı: robots.txt status 530,https://docs.mintlify.com
+docs.nekos.best,EXCLUDE,ToS 5: otomatik çıkarım kesin yasak,https://docs.nekos.best
+docs.predicthq.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://docs.predicthq.com/
+docs.proweblook.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://docs.proweblook.com/api-reference/phone-validation
+docs.travis-ci.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://docs.travis-ci.com/api/
+docs.wecantrack.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://docs.wecantrack.com
+docstruct.pages.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://docstruct.pages.dev
+documenter.getpostman.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://documenter.getpostman.com/view/18545278/UVJbJdKh
+dog.ceo,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://dog.ceo/dog-api/
+dolarkac.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://dolarkac.com/gelistirici-api
+dukengn.github.io,HOLD,şartlar doğrulanamadı: homepage status 404,https://dukengn.github.io/Dog-facts-API/
+dummyjson.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://dummyjson.com/
+dymo.tpeoficial.com,EXCLUDE,ToS 6.2: sistematik veri toplama/yanıt saklama yasak,https://dymo.tpeoficial.com/
+eidosspeech.xyz,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://eidosspeech.xyz
+email-spam-tester.com,HOLD,Otomatik kullanım cümlesi kesik; tam metin okunmalı,https://email-spam-tester.com/api-docs/
+email.lifestep.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://email.lifestep.io
+en.ilmatieteenlaitos.fi,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://en.ilmatieteenlaitos.fi/open-data
+exactcup.github.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://exactcup.github.io/api/
+extendsclass.com,HOLD,şartlar doğrulanamadı: error: The operation was aborted due to timeout,https://extendsclass.com/json-storage.html
+fakerapi.it,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://fakerapi.it/en
+favicondl.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://favicondl.com/documentation.html
+fiberup.app,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://fiberup.app/data/
+file.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.file.io
+finalspaceapi.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://finalspaceapi.com/docs/
+flakyapi.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://flakyapi.dev
+genderize.io,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://genderize.io
+geokeo.com,HOLD,şartlar doğrulanamadı: robots.txt error: The operation was aborted due to timeout,https://geokeo.com
+geoscoreapi.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://geoscoreapi.com
+getambee.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.getambee.com/api/natural-disasters
+getdaleelak.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://getdaleelak.com/en/api
+getpantry.cloud,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://getpantry.cloud/
+getthedata.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.getthedata.com/bng2latlong
+gita-api.vercel.app,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://gita-api.vercel.app
+github-contributions.vercel.app,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://github-contributions.vercel.app
+github.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://github.com/HVTranslators/high-valyrian-api
+gridvigil.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://gridvigil.com/developers
+gruenstromindex.de,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://gruenstromindex.de/
+guild.tradeuniquecapital.com,HOLD,şartlar doğrulanamadı: robots.txt error: fetch failed,https://guild.tradeuniquecapital.com/api
+hackmyip.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://hackmyip.com/api
+hail-history-noaa.netlify.app,HOLD,ToS başka bir host'a ait (whathitmyhouse.com); eşleşme belirsiz,https://hail-history-noaa.netlify.app/api-docs.html
+himaxym.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://himaxym.com/developers
+holidayexplore.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://holidayexplore.com/api-docs/
+http.dog,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://http.dog/
+idphotosnap.com,HOLD,şartlar doğrulanamadı: homepage status 402,https://idphotosnap.com/api/specs
+inferindex.dev,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://inferindex.dev/en/api
+inspiration.goprogram.ai,HOLD,şartlar doğrulanamadı: robots.txt error: getaddrinfo ENOTFOUND inspiration.goprogram.ai,https://inspiration.goprogram.ai/docs/
+intel.twzrd.xyz,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://intel.twzrd.xyz
+ipwhois.net,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://ipwhois.net/blacklist/docs
+isdayoff.ru,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://isdayoff.ru
+isgenai.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://isgenai.com/api
+isitdownstatus.com,HOLD,şartlar doğrulanamadı: homepage status 429,https://isitdownstatus.com
+jaydemks.github.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://jaydemks.github.io/bidledger/api.html
+jikan.moe,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://jikan.moe
+justmeme.wtf,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://justmeme.wtf/api-docs
+kaijuconverter.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://kaijuconverter.com/api-docs
+kanari.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://kanari.io/en/api
+kanye.rest,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://kanye.rest
+kavel.readthedocs.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://kavel.readthedocs.io/
+kimiquotes.herokuapp.com,HOLD,şartlar doğrulanamadı: homepage status 404,https://kimiquotes.herokuapp.com/doc
+kiprio.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://kiprio.com/v1/translate
+kontests.net,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://kontests.net/api
+le-teen.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://le-teen.com/api
+leekcf-hinter-api.leekcf.workers.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://leekcf-hinter-api.leekcf.workers.dev
+letscountapi.com,HOLD,şartlar doğrulanamadı: robots.txt error: getaddrinfo EAI_AGAIN letscountapi.com,https://letscountapi.com
+linguarobot.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.linguarobot.io
+listenbrainz.readthedocs.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://listenbrainz.readthedocs.io/en/latest/users/api/index.html
+logoapi.sh,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://logoapi.sh/docs
+loremfile.dev,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://loremfile.dev/docs/manifest
+lyricsfeast.com,HOLD,şartlar doğrulanamadı: homepage status 403,https://lyricsfeast.com/charts-api.html
+mcp.10ml.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://mcp.10ml.com/openapi.json
+metabase.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.metabase.com/
+mojoauth.com,HOLD,"Bulunan sayfa terms değil, sözlük; şartlar doğrulanmadı",https://mojoauth.com
+mydreamthreads.xyz,HOLD,şartlar doğrulanamadı: robots.txt error: fetch failed,https://mydreamthreads.xyz/dream-interpretation-api
+myfaceshapechart.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://myfaceshapechart.com/openapi.json
+nationnode.vercel.app,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://nationnode.vercel.app
+needaticket.co.uk,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://needaticket.co.uk/developers
+neuronto.com,HOLD,şartlar doğrulanamadı: error: The operation was aborted due to timeout,https://neuronto.com/api-docs
+nonobench.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.nonobench.com/how-it-works
+noozra.com,HOLD,ToS site scrape yasağı + script hesap kuralı; belirsiz,https://noozra.com/api
+nuttaphat.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://nuttaphat.com/covid19-api/
+ok.surf,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://ok.surf/
+open-meteo.com,GO_COND,"ücretsiz API ticari olmayan kullanım içindir; biz yalnızca durum yoklarız, içerik yeniden dağıtmayız",https://open-meteo.com/
+open.kickbox.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://open.kickbox.com/
+openbookrank.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://openbookrank.com/en/open-data
+openbrewerydb.org,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.openbrewerydb.org
+otp.dev,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://otp.dev/en/docs/
+patentref.io,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://patentref.io/docs/
+patentsview.org,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://patentsview.org/apis/purpose
+pickanagency.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://www.pickanagency.com/developers
+picsum.photos,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://picsum.photos/
+pixe.la,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://pixe.la
+platform.seatgeek.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://platform.seatgeek.com/
+positivequotation.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://positivequotation.com/developers/public-domain-quotes-api
+postman-echo.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.postman-echo.com
+power.larc.nasa.gov,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://power.larc.nasa.gov/docs/
+presend.pages.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://presend.pages.dev/api
+prices.brainy.ae,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://prices.brainy.ae/developers.html
+problemsbyvin.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://problemsbyvin.com/data/
+profitvana.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://www.profitvana.com/developers
+random.dog,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://random.dog/woof.json
+randomlexicon.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://randomlexicon.com/api-reference
+rapidapi.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://rapidapi.com/sorobandataworks/eu-vat-number-format-checksum-checker
+remo65588-boop.github.io,HOLD,şartlar doğrulanamadı: homepage status 404,https://remo65588-boop.github.io/lottolens-ph-public-data/api/
+rickandmortyapi.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://rickandmortyapi.com
+sawolabs.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://sawolabs.com
+scorebat.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://www.scorebat.com/video-api/
+screenshotlayer.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://screenshotlayer.com
+scryfall.com,HOLD,"ToS ""scrape etmeyebilirsin"" (site mi API mi belirsiz); elle okunmalı",https://scryfall.com/docs/api
+secrets-api.appbrewery.com,HOLD,şartlar doğrulanamadı: robots.txt status 502,https://secrets-api.appbrewery.com/
+seller-fee-api.narwhalapis.workers.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://seller-fee-api.narwhalapis.workers.dev
+shrtco.de,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://shrtco.de/docs
+softoteca.com.br,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://softoteca.com.br/v1
+soruly.github.io,HOLD,şartlar doğrulanamadı: homepage status 404,https://soruly.github.io/trace.moe-api/
+spaceflightnewsapi.net,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://spaceflightnewsapi.net
+staticradio.app,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://staticradio.app/developers
+statisticsoftheworld.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://statisticsoftheworld.com/api-docs
+support.datacite.org,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://support.datacite.org/docs/rest-api
+suumer.com,HOLD,şartlar doğrulanamadı: homepage status 403,https://suumer.com/api
+sv443.net,HOLD,şartlar doğrulanamadı: terms refused: robots_denied,https://sv443.net/jokeapi/v2/
+tcgdex.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://tcgdex.dev/
+teamsort.world,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://teamsort.world/developers
+tiponet.tipo.gov.tw,HOLD,şartlar doğrulanamadı: homepage status 403,https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00
+urantia.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://urantia.dev
+urlfy.org,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://urlfy.org/api-doc
+v2.jokeapi.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://v2.jokeapi.dev/
+verifyum.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://verifyum.com/agents
+warrant.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://warrant.dev/
+weather.gov,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://www.weather.gov/documentation/services-web-api
+why21million.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://why21million.com/halving-api/
+witness.melek.salon,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://witness.melek.salon/dev/melek
+worldtimeweather.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://worldtimeweather.com/api.html
+xivapi.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://xivapi.com/

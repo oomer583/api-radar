@@ -6,3 +6,4 @@ node_modules/
 .wrangler/
 dist/
 data/triage_report.csv
+data/probe_dryrun.json

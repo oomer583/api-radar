@@ -7,6 +7,7 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
+    "probe": "esbuild scripts/run-probe.ts --bundle --platform=node --format=esm --outfile=dist/run-probe.mjs && node dist/run-probe.mjs",
     "triage": "esbuild scripts/run-triage.ts --bundle --platform=node --format=esm --outfile=dist/run-triage.mjs && node dist/run-triage.mjs"
   },
   "devDependencies": {
