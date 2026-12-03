@@ -7,3 +7,4 @@ node_modules/
 dist/
 data/triage_report.csv
 data/probe_dryrun.json
+data/probe_dryrun_rerun.json

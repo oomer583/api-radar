@@ -74,6 +74,7 @@ function pinnedRequest(urlStr: string, method: string, timeoutMs: number, wantBo
 }
 
 const robotsCache = new Map<string, Promise<Robots | 'deny'>>();
+const robotsWhy = new Map<string, string>(); // host -> why robots said no (for the report)
 function loadRobots(host: string) {
   let p = robotsCache.get(host);
   if (!p) {
@@ -82,9 +83,10 @@ function loadRobots(host: string) {
         await throttle(host);
         const r = await pinnedRequest(`https://${host}/robots.txt`, 'GET', 10_000, true);
         if (r.status === 200) return parseRobots(r.body ?? '');
-        if (r.status === 401 || r.status === 403 || r.status >= 500) return 'deny' as const; // cautious
+        if (r.status === 401 || r.status === 403 || r.status >= 500) { robotsWhy.set(host, `robots.txt unreadable: HTTP ${r.status}`); return 'deny' as const; } // cautious
         return [] as Robots; // 404/410 etc: no rules
-      } catch {
+      } catch (e) {
+        robotsWhy.set(host, `robots.txt unreachable: ${String((e as Error)?.message ?? e).slice(0, 60)}`);
         return 'deny' as const; // cannot read robots.txt -> do not probe today
       }
     })();
@@ -101,7 +103,10 @@ const deps: Deps = {
   },
   robotsAllows: async (host, path) => {
     const r = await loadRobots(host);
-    return r === 'deny' ? false : robotsRule(r, PRODUCT, path);
+    if (r === 'deny') return false;
+    const allowed = robotsRule(r, PRODUCT, path);
+    if (!allowed) robotsWhy.set(host, `robots.txt disallows ${path}`);
+    return allowed;
   },
   isExcluded: async (host) => excluded.has(host),
 };
@@ -119,8 +124,15 @@ const apis: Cand[] = (JSON.parse(fs.readFileSync('data/probe_urls.json', 'utf8')
   url: r.probe_url,
   host: new URL(r.probe_url).hostname,
 }));
+let apisToRun = apis;
+const RERUN = process.env.RERUN_NONOK === '1';
+if (RERUN) {
+  const prev = JSON.parse(fs.readFileSync('data/probe_dryrun.json', 'utf8')) as { url_key: string; attempts: { outcome: string }[] }[];
+  const bad = new Set(prev.filter((r) => !['ok', 'slow', 'auth_required'].includes(r.attempts.at(-1)!.outcome)).map((r) => r.url_key));
+  apisToRun = apis.filter((a) => bad.has(a.url_key));
+}
 const byHost = new Map<string, Cand[]>();
-for (const a of apis) byHost.set(a.host, [...(byHost.get(a.host) ?? []), a]);
+for (const a of apisToRun) byHost.set(a.host, [...(byHost.get(a.host) ?? []), a]);
 
 async function pass(items: Cand[]) {
   const groups = new Map<string, Cand[]>();
@@ -136,9 +148,9 @@ async function pass(items: Cand[]) {
 }
 
 const startedAt = new Date();
-console.log(`probing ${apis.length} APIs on ${byHost.size} hosts (dry run)`);
-const first = await pass(apis);
-const retry = apis.filter((a) => shouldRetry(first.get(a.url_key)!.outcome as any, 1));
+console.log(`probing ${apisToRun.length} APIs on ${byHost.size} hosts (dry run${RERUN ? ', only previously non-ok' : ''})`);
+const first = await pass(apisToRun);
+const retry = apisToRun.filter((a) => shouldRetry(first.get(a.url_key)!.outcome as any, 1));
 console.log(`retry pass: ${retry.length}`);
 if (retry.length) await sleep(30_000); // "after the run": give transient problems time to clear
 const second = retry.length ? await pass(retry) : new Map<string, Attempt>();
@@ -147,14 +159,19 @@ const fresh: ApiState = {
   status: 'pending', probe_status: 'ok', consecutive_failures: 0,
   last_checked_at: null, last_ok_at: null, degraded_at: null, deprecated_at: null, removed_at: null,
 };
-const report = apis.map((a) => {
+const report = apisToRun.map((a) => {
   const final = second.get(a.url_key) ?? first.get(a.url_key)!;
   return { url_key: a.url_key, attempts: [first.get(a.url_key), second.get(a.url_key)].filter(Boolean), state: applyDay(fresh, final, startedAt) };
 });
-fs.writeFileSync('data/probe_dryrun.json', JSON.stringify(report, null, 2));
+fs.writeFileSync(RERUN ? 'data/probe_dryrun_rerun.json' : 'data/probe_dryrun.json', JSON.stringify(report, null, 2));
 const tally: Record<string, number> = {};
 for (const r of report) tally[r.state.status + '/' + r.state.probe_status] = (tally[r.state.status + '/' + r.state.probe_status] ?? 0) + 1;
 const outcomes: Record<string, number> = {};
 for (const r of report) { const o = (r.attempts.at(-1) as Attempt).outcome; outcomes[o] = (outcomes[o] ?? 0) + 1; }
+for (const a of apisToRun) {
+  const last = (second.get(a.url_key) ?? first.get(a.url_key))!;
+  if (!['ok', 'slow', 'auth_required'].includes(last.outcome))
+    console.log(`${last.outcome.padEnd(14)} ${a.host} | ${last.status ?? ''} ${robotsWhy.get(a.host) ?? last.error ?? ''}`);
+}
 console.log('states', tally);
 console.log('outcomes', outcomes);
