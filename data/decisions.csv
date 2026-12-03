@@ -222,7 +222,7 @@ kanari.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https:/
 kanye.rest,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://kanye.rest
 kavel.readthedocs.io,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://kavel.readthedocs.io/
 kimiquotes.herokuapp.com,HOLD,şartlar doğrulanamadı: homepage status 404,https://kimiquotes.herokuapp.com/doc
-kiprio.com,GO_COND,ToS scrape/hız ifadesi var ama günde 1 API isteği kapsam dışı; elle okundu (alıntıdan),https://kiprio.com/v1/translate
+kiprio.com,HOLD,POST-only anahtarli API; GET ile dogrulanamaz; 410 dondu,
 kontests.net,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://kontests.net/api
 le-teen.com,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://le-teen.com/api
 leekcf-hinter-api.leekcf.workers.dev,HOLD,şartlar doğrulanamadı: no terms link found on homepage,https://leekcf-hinter-api.leekcf.workers.dev

@@ -34,7 +34,8 @@ async function resolve(host: string) {
 
 function pinnedRequest(urlStr: string, method: string, timeoutMs: number, wantBody: boolean) {
   const u = new URL(urlStr);
-  return new Promise<{ status: number; location?: string; body?: string }>(async (resolveP, rejectP) => {
+  return new Promise<{ status: number; location?: string; body?: string; elapsedMs?: number }>(async (resolveP, rejectP) => {
+    const t0 = Date.now();
     let addrs: { address: string; family: number }[];
     try {
       addrs = await dns.lookup(u.hostname, { all: true });
@@ -55,11 +56,11 @@ function pinnedRequest(urlStr: string, method: string, timeoutMs: number, wantBo
         if (wantBody && res.statusCode === 200) {
           res.setEncoding('utf8');
           res.on('data', (d: string) => { if (body.length < 300_000) body += d; });
-          res.on('end', () => { clearTimeout(timer); resolveP({ status: res.statusCode!, body }); });
+          res.on('end', () => { clearTimeout(timer); resolveP({ status: res.statusCode!, body, elapsedMs: Date.now() - t0 }); });
         } else {
           clearTimeout(timer);
           res.destroy();
-          resolveP({ status: res.statusCode!, location: res.headers.location });
+          resolveP({ status: res.statusCode!, location: res.headers.location, elapsedMs: Date.now() - t0 });
         }
       },
     );

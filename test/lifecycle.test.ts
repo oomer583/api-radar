@@ -106,3 +106,18 @@ describe('probeOnce', () => {
     expect(r).toMatchObject({ outcome: 'blocked', countsAsFailure: false });
   });
 });
+
+describe('latency', () => {
+  it('slow is judged by the request time, not by our own waits', async () => {
+    let t = 0;
+    const now = () => t;
+    const d = deps({ fetchOnce: async () => { t += 6000; return { status: 200, elapsedMs: 300 }; } });
+    const r = await probeOnce('https://a.example/x', d, now);
+    expect(r.outcome).toBe('ok');
+    expect(r.latencyMs).toBe(300);
+  });
+  it('a genuinely slow request is slow', async () => {
+    const d = deps({ fetchOnce: async () => ({ status: 200, elapsedMs: 6000 }) });
+    expect((await probeOnce('https://a.example/x', d)).outcome).toBe('slow');
+  });
+});
