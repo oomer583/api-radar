@@ -1,5 +1,6 @@
 // Run on a machine with normal internet access (the home server), NOT in the cloud workspace.
 //   npm ci && npm run triage
+//   CANDIDATES=data/candidates_2.json REPORT=data/triage_report_2.csv npm run triage
 // Reads data/candidates.json, writes data/triage_report.csv. Contacts each host at most
 // three times in total (robots.txt, homepage, terms page), one request per second per host.
 //
@@ -33,7 +34,9 @@ const deps: Deps = {
 };
 
 type Candidate = { host: string; url: string; name: string; category: string };
-const candidates: Candidate[] = JSON.parse(fs.readFileSync('data/candidates.json', 'utf8'));
+const INPUT = process.env.CANDIDATES ?? 'data/candidates.json';
+const OUTPUT = process.env.REPORT ?? 'data/triage_report.csv';
+const candidates: Candidate[] = JSON.parse(fs.readFileSync(INPUT, 'utf8'));
 
 // one entry per host; the API URL used for the robots path check is the first one listed
 const byHost = new Map<string, Candidate>();
@@ -56,8 +59,8 @@ const esc = (s: string) => `"${s.replace(/"/g, '""')}"`;
 const lines = ['host,verdict,robots,tos_url,note,hits,api_url'];
 for (const r of results.sort((a, b) => a.verdict.localeCompare(b.verdict) || a.host.localeCompare(b.host)))
   lines.push([r.host, r.verdict, r.robots, r.tosUrl ?? '', r.note, r.hits.join(' || '), r.apiUrl].map(esc).join(','));
-fs.writeFileSync('data/triage_report.csv', lines.join('\n') + '\n');
+fs.writeFileSync(OUTPUT, lines.join('\n') + '\n');
 
 const tally: Record<string, number> = {};
 for (const r of results) tally[r.verdict] = (tally[r.verdict] ?? 0) + 1;
-console.log('done', tally, '-> data/triage_report.csv');
+console.log('done', tally, '-> ' + OUTPUT);

@@ -1,12 +1,13 @@
 // Pre-load triage for third-party hosts: robots.txt plus a keyword scan of the terms page.
 // "no_flags" means the automatic checks found nothing. It is NOT legal clearance.
 // "review" means a human must read the terms. "deny" means robots.txt disallows us.
+// "no_terms" means robots allows us but no terms page could be found at all (not permission, not a ban).
 
 import { guardedRequest, type Deps } from './guard';
 import { parseRobots, robotsAllows, type Robots } from './robots';
 
 export const PRODUCT = 'APIRadarBot';
-export type Verdict = 'no_flags' | 'review' | 'deny';
+export type Verdict = 'no_flags' | 'review' | 'deny' | 'no_terms';
 
 export interface TriageResult {
   host: string;
@@ -18,6 +19,7 @@ export interface TriageResult {
   note: string;
 }
 
+export const TOS_FALLBACK_PATHS = ['/terms', '/tos', '/terms-of-service', '/terms-of-use', '/terms.html', '/legal', '/terms-and-conditions'];
 const TOS_LINK = /terms|\btos\b|legal|acceptable[- ]use|api[- ]?(policy|license|terms)|conditions/i;
 
 export function extractTosLink(html: string, base: string): string | null {
@@ -116,16 +118,31 @@ export async function triageHost(host: string, apiUrl: string, deps: Deps, opts:
       out.note = `homepage status ${home.status}`;
       return out;
     }
-    const tos = extractTosLink(home.body, home.finalUrl);
-    if (!tos) {
-      out.note = 'no terms link found on homepage';
-      return out;
+    let tos = extractTosLink(home.body, home.finalUrl);
+    let t: Awaited<ReturnType<typeof guardedRequest>> | null = null;
+    if (tos) {
+      await sleep(gap);
+      t = await guardedRequest(tos, 'GET', depsWithRobots);
+    } else {
+      // no link on the homepage: try the usual paths (at most 7 more requests, 1 per second)
+      for (const path of TOS_FALLBACK_PATHS) {
+        await sleep(gap);
+        const c = await guardedRequest(`https://${host}${path}`, 'GET', depsWithRobots);
+        if (c.kind !== 'refused' && c.status === 200 && c.body !== undefined && /terms|conditions|acceptable use|legal/i.test(c.body) && c.body.length > 800) {
+          tos = `https://${host}${path}`;
+          t = c;
+          break;
+        }
+      }
+      if (!tos || !t) {
+        out.verdict = 'no_terms';
+        out.note = 'no terms page found (homepage link and common paths)';
+        return out;
+      }
     }
     out.tosUrl = tos;
-    await sleep(gap);
-    const t = await guardedRequest(tos, 'GET', depsWithRobots);
-    if (t.kind === 'refused' || t.status !== 200 || t.body === undefined) {
-      out.note = t.kind === 'refused' ? `terms refused: ${t.reason}` : `terms status ${t.status}`;
+    if (!t || t.kind === 'refused' || t.status !== 200 || t.body === undefined) {
+      out.note = t && t.kind === 'refused' ? `terms refused: ${t.reason}` : `terms status ${t ? t.status : '?'}`;
       return out;
     }
     out.hits = scanTerms(t.body);

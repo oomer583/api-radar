@@ -109,12 +109,32 @@ describe('triageHost', () => {
     expect(r.hits.length).toBeGreaterThan(0);
   });
 
-  it('review when no terms page can be found', async () => {
-    const { deps } = fakeDeps({
+  it('no_terms (not no_flags) when no terms page can be found anywhere', async () => {
+    const { deps, hits } = fakeDeps({
       'https://a.io/robots.txt': { status: 404 },
       'https://a.io/': { status: 200, body: '<a href="/blog">Blog</a>' },
     });
-    expect((await triageHost('a.io', 'https://a.io/api', deps, noSleep)).verdict).toBe('review');
+    const r = await triageHost('a.io', 'https://a.io/api', deps, noSleep);
+    expect(r.verdict).toBe('no_terms');
+    expect(hits.length).toBeLessThanOrEqual(9); // robots + homepage + 7 fallback paths
+  });
+
+  it('finds terms at a common path when the homepage has no link, and still scans them', async () => {
+    const long = 'Terms of Service. ' + 'Be nice. '.repeat(120);
+    const ok = fakeDeps({
+      'https://a.io/robots.txt': { status: 404 },
+      'https://a.io/': { status: 200, body: '<a href="/blog">Blog</a>' },
+      'https://a.io/tos': { status: 200, body: long },
+    });
+    const r1 = await triageHost('a.io', 'https://a.io/api', ok.deps, noSleep);
+    expect(r1.verdict).toBe('no_flags');
+    expect(r1.tosUrl).toBe('https://a.io/tos');
+    const bad = fakeDeps({
+      'https://a.io/robots.txt': { status: 404 },
+      'https://a.io/': { status: 200, body: '<a href="/blog">Blog</a>' },
+      'https://a.io/terms': { status: 200, body: long + ' You may not use bots to scrape or crawl the service.' },
+    });
+    expect((await triageHost('a.io', 'https://a.io/api', bad.deps, noSleep)).verdict).toBe('review');
   });
 
   it('review (never no_flags) when robots.txt fails with 5xx or throws', async () => {
@@ -135,7 +155,7 @@ describe('triageHost', () => {
     expect(hits.length).toBe(0);
   });
 
-  it('makes at most three requests per host', async () => {
+  it('makes at most three requests per host when the homepage links to terms', async () => {
     const { deps, hits } = fakeDeps({
       'https://a.io/robots.txt': { status: 200, body: '' },
       'https://a.io/': { status: 200, body: '<a href="/terms">Terms</a>' },

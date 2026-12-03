@@ -1,0 +1,6452 @@
+[
+ {
+  "host": "theaxolotlapi.netlify.app",
+  "url": "https://theaxolotlapi.netlify.app/",
+  "name": "Axolotl",
+  "category": "Animals"
+ },
+ {
+  "host": "breedhealthscore.com",
+  "url": "https://breedhealthscore.com/developers/",
+  "name": "Breed Health Score",
+  "category": "Animals"
+ },
+ {
+  "host": "alexwohlbruck.github.io",
+  "url": "https://alexwohlbruck.github.io/cat-facts/",
+  "name": "Cat Facts",
+  "category": "Animals"
+ },
+ {
+  "host": "catfact.ninja",
+  "url": "https://catfact.ninja/",
+  "name": "Cat Facts",
+  "category": "Animals"
+ },
+ {
+  "host": "dukengn.github.io",
+  "url": "https://dukengn.github.io/Dog-facts-API/",
+  "name": "Dog Facts",
+  "category": "Animals"
+ },
+ {
+  "host": "kinduff.github.io",
+  "url": "https://kinduff.github.io/dog-api/",
+  "name": "Dog Facts",
+  "category": "Animals"
+ },
+ {
+  "host": "dog.ceo",
+  "url": "https://dog.ceo/dog-api/",
+  "name": "Dogs",
+  "category": "Animals"
+ },
+ {
+  "host": "www.fishwatch.gov",
+  "url": "https://www.fishwatch.gov/developers",
+  "name": "FishWatch",
+  "category": "Animals"
+ },
+ {
+  "host": "http.dog",
+  "url": "https://http.dog/",
+  "name": "HTTP Dog",
+  "category": "Animals"
+ },
+ {
+  "host": "github.com",
+  "url": "https://github.com/wh-iterabb-it/meowfacts",
+  "name": "MeowFacts",
+  "category": "Animals"
+ },
+ {
+  "host": "placebear.com",
+  "url": "https://placebear.com/",
+  "name": "PlaceBear",
+  "category": "Animals"
+ },
+ {
+  "host": "place.dog",
+  "url": "https://place.dog",
+  "name": "PlaceDog",
+  "category": "Animals"
+ },
+ {
+  "host": "random.dog",
+  "url": "https://random.dog/woof.json",
+  "name": "RandomDog",
+  "category": "Animals"
+ },
+ {
+  "host": "random-d.uk",
+  "url": "https://random-d.uk/api",
+  "name": "RandomDuck",
+  "category": "Animals"
+ },
+ {
+  "host": "randomfox.ca",
+  "url": "https://randomfox.ca/floof/",
+  "name": "RandomFox",
+  "category": "Animals"
+ },
+ {
+  "host": "userguide.rescuegroups.org",
+  "url": "https://userguide.rescuegroups.org/display/APIDG/API+Developers+Guide+Home",
+  "name": "RescueGroups",
+  "category": "Animals"
+ },
+ {
+  "host": "xeno-canto.org",
+  "url": "https://xeno-canto.org/explore/api",
+  "name": "xeno-canto",
+  "category": "Animals"
+ },
+ {
+  "host": "chandan-02.github.io",
+  "url": "https://chandan-02.github.io/anime-facts-rest-api/",
+  "name": "AnimeFacts",
+  "category": "Anime"
+ },
+ {
+  "host": "www.animenewsnetwork.com",
+  "url": "https://www.animenewsnetwork.com/encyclopedia/api.php",
+  "name": "AnimeNewsNetwork",
+  "category": "Anime"
+ },
+ {
+  "host": "catboys.com",
+  "url": "https://catboys.com/api",
+  "name": "Catboy",
+  "category": "Anime"
+ },
+ {
+  "host": "jikan.moe",
+  "url": "https://jikan.moe",
+  "name": "Jikan",
+  "category": "Anime"
+ },
+ {
+  "host": "api.mangaupdates.com",
+  "url": "https://api.mangaupdates.com/",
+  "name": "MangaUpdates",
+  "category": "Anime"
+ },
+ {
+  "host": "ghibliapi.vercel.app",
+  "url": "https://ghibliapi.vercel.app",
+  "name": "Studio Ghibli",
+  "category": "Anime"
+ },
+ {
+  "host": "soruly.github.io",
+  "url": "https://soruly.github.io/trace.moe-api/#/",
+  "name": "Trace Moe",
+  "category": "Anime"
+ },
+ {
+  "host": "waifu.im",
+  "url": "https://waifu.im/docs",
+  "name": "Waifu.im",
+  "category": "Anime"
+ },
+ {
+  "host": "waifu.pics",
+  "url": "https://waifu.pics/docs",
+  "name": "Waifu.pics",
+  "category": "Anime"
+ },
+ {
+  "host": "3dtexel.com",
+  "url": "https://3dtexel.com/developers/#public-api",
+  "name": "3DTexel",
+  "category": "Art & Design"
+ },
+ {
+  "host": "api.artic.edu",
+  "url": "https://api.artic.edu/docs/",
+  "name": "Art Institute of Chicago",
+  "category": "Art & Design"
+ },
+ {
+  "host": "dummyimage.com",
+  "url": "https://dummyimage.com/",
+  "name": "DummyImage",
+  "category": "Art & Design"
+ },
+ {
+  "host": "www.dummyimg.in",
+  "url": "https://www.dummyimg.in/",
+  "name": "DummyImg",
+  "category": "Art & Design"
+ },
+ {
+  "host": "myfaceshapechart.com",
+  "url": "https://myfaceshapechart.com/openapi.json",
+  "name": "Face Shape Guide Lookup",
+  "category": "Art & Design"
+ },
+ {
+  "host": "favicondl.com",
+  "url": "https://favicondl.com/documentation.html",
+  "name": "Favicondl",
+  "category": "Art & Design"
+ },
+ {
+  "host": "icon.horse",
+  "url": "https://icon.horse",
+  "name": "Icon Horse",
+  "category": "Art & Design"
+ },
+ {
+  "host": "iconify.design",
+  "url": "https://iconify.design/docs/api/",
+  "name": "Iconify",
+  "category": "Art & Design"
+ },
+ {
+  "host": "img.icons8.com",
+  "url": "https://img.icons8.com/",
+  "name": "Icons8",
+  "category": "Art & Design"
+ },
+ {
+  "host": "lordicon.com",
+  "url": "https://lordicon.com/",
+  "name": "Lordicon",
+  "category": "Art & Design"
+ },
+ {
+  "host": "metmuseum.github.io",
+  "url": "https://metmuseum.github.io/",
+  "name": "Metropolitan Museum of Art",
+  "category": "Art & Design"
+ },
+ {
+  "host": "www.paintcolorhq.com",
+  "url": "https://www.paintcolorhq.com/api",
+  "name": "Paint Color HQ",
+  "category": "Art & Design"
+ },
+ {
+  "host": "php-noise.com",
+  "url": "https://php-noise.com/",
+  "name": "PHP-Noise",
+  "category": "Art & Design"
+ },
+ {
+  "host": "pic2svg.com",
+  "url": "https://pic2svg.com/mcp/",
+  "name": "pic2svg",
+  "category": "Art & Design"
+ },
+ {
+  "host": "pickshade.com",
+  "url": "https://pickshade.com/api",
+  "name": "PickShade",
+  "category": "Art & Design"
+ },
+ {
+  "host": "pixelencounter.com",
+  "url": "https://pixelencounter.com/api",
+  "name": "Pixel Encounter",
+  "category": "Art & Design"
+ },
+ {
+  "host": "rafont.com",
+  "url": "https://rafont.com/api-docs",
+  "name": "raFont",
+  "category": "Art & Design"
+ },
+ {
+  "host": "www.thecolorapi.com",
+  "url": "https://www.thecolorapi.com",
+  "name": "The Color API",
+  "category": "Art & Design"
+ },
+ {
+  "host": "chain.link",
+  "url": "https://chain.link/developer-resources",
+  "name": "Chainlink",
+  "category": "Blockchain"
+ },
+ {
+  "host": "tierion.com",
+  "url": "https://tierion.com/chainpoint/",
+  "name": "Chainpoint",
+  "category": "Blockchain"
+ },
+ {
+  "host": "docs.helium.com",
+  "url": "https://docs.helium.com/api/blockchain/introduction/",
+  "name": "Helium",
+  "category": "Blockchain"
+ },
+ {
+  "host": "witness.melek.salon",
+  "url": "https://witness.melek.salon/dev/melek",
+  "name": "MELEK",
+  "category": "Blockchain"
+ },
+ {
+  "host": "intel.twzrd.xyz",
+  "url": "https://intel.twzrd.xyz",
+  "name": "TWZRD Agent Intel",
+  "category": "Blockchain"
+ },
+ {
+  "host": "walltime.info",
+  "url": "https://walltime.info/api.html",
+  "name": "Walltime",
+  "category": "Blockchain"
+ },
+ {
+  "host": "bayan.alwa7i.com",
+  "url": "https://bayan.alwa7i.com/api",
+  "name": "Bayan",
+  "category": "Books"
+ },
+ {
+  "host": "gita-api.vercel.app",
+  "url": "https://gita-api.vercel.app",
+  "name": "Bhagavad Gita telugu",
+  "category": "Books"
+ },
+ {
+  "host": "bible-api.com",
+  "url": "https://bible-api.com/",
+  "name": "Bible-api",
+  "category": "Books"
+ },
+ {
+  "host": "acenes-of-sparta.pages.dev",
+  "url": "https://acenes-of-sparta.pages.dev/api/",
+  "name": "Greek Mythology",
+  "category": "Books"
+ },
+ {
+  "host": "greenlitbooks.com",
+  "url": "https://greenlitbooks.com/developers",
+  "name": "Greenlit Books",
+  "category": "Books"
+ },
+ {
+  "host": "gutendex.com",
+  "url": "https://gutendex.com/",
+  "name": "Gutendex",
+  "category": "Books"
+ },
+ {
+  "host": "kdp-intelligence-api.vercel.app",
+  "url": "https://kdp-intelligence-api.vercel.app/docs",
+  "name": "KDP Intelligence",
+  "category": "Books"
+ },
+ {
+  "host": "openlibrary.org",
+  "url": "https://openlibrary.org/developers/api",
+  "name": "Open Library",
+  "category": "Books"
+ },
+ {
+  "host": "openquran.app",
+  "url": "https://openquran.app/en/developers",
+  "name": "OpenQuran",
+  "category": "Books"
+ },
+ {
+  "host": "quran.api-docs.io",
+  "url": "https://quran.api-docs.io/",
+  "name": "Quran",
+  "category": "Books"
+ },
+ {
+  "host": "alquran.cloud",
+  "url": "https://alquran.cloud/api",
+  "name": "Quran Cloud",
+  "category": "Books"
+ },
+ {
+  "host": "readark.app",
+  "url": "https://readark.app/developers/",
+  "name": "Readark",
+  "category": "Books"
+ },
+ {
+  "host": "runyankole-bible-api.vercel.app",
+  "url": "https://runyankole-bible-api.vercel.app",
+  "name": "Runyankole Bible",
+  "category": "Books"
+ },
+ {
+  "host": "sovereignlogos.com",
+  "url": "https://sovereignlogos.com/developers",
+  "name": "Sovereign Logos",
+  "category": "Books"
+ },
+ {
+  "host": "api-thirukkural.web.app",
+  "url": "https://api-thirukkural.web.app/",
+  "name": "Thirukkural",
+  "category": "Books"
+ },
+ {
+  "host": "urantia.dev",
+  "url": "https://urantia.dev",
+  "name": "Urantia Papers",
+  "category": "Books"
+ },
+ {
+  "host": "wizard-world-api.herokuapp.com",
+  "url": "https://wizard-world-api.herokuapp.com/swagger/index.html",
+  "name": "Wizard World",
+  "category": "Books"
+ },
+ {
+  "host": "wolnelektury.pl",
+  "url": "https://wolnelektury.pl/api/",
+  "name": "Wolne Lektury",
+  "category": "Books"
+ },
+ {
+  "host": "domainsdb.info",
+  "url": "https://domainsdb.info/",
+  "name": "Domainsdb.info",
+  "category": "Business"
+ },
+ {
+  "host": "www.pickanagency.com",
+  "url": "https://www.pickanagency.com/developers",
+  "name": "Pick an Agency",
+  "category": "Business"
+ },
+ {
+  "host": "regbase.local-connect-design.trade",
+  "url": "https://regbase.local-connect-design.trade",
+  "name": "RegBase Japan Company Verification",
+  "category": "Business"
+ },
+ {
+  "host": "seller-fee-api.narwhalapis.workers.dev",
+  "url": "https://seller-fee-api.narwhalapis.workers.dev",
+  "name": "Seller Fee",
+  "category": "Business"
+ },
+ {
+  "host": "softoteca.com.br",
+  "url": "https://softoteca.com.br/v1",
+  "name": "Softoteca",
+  "category": "Business"
+ },
+ {
+  "host": "tenders.guru",
+  "url": "https://tenders.guru/hu/api",
+  "name": "Tenders in Hungary",
+  "category": "Business"
+ },
+ {
+  "host": "www.tradedatahub.net",
+  "url": "https://www.tradedatahub.net",
+  "name": "TradeDataHub",
+  "category": "Business"
+ },
+ {
+  "host": "ugc-vz.de",
+  "url": "https://ugc-vz.de/developers",
+  "name": "UGC VZ",
+  "category": "Business"
+ },
+ {
+  "host": "api-production-24833.up.railway.app",
+  "url": "https://api-production-24833.up.railway.app",
+  "name": "Verif Entreprise FR",
+  "category": "Business"
+ },
+ {
+  "host": "vibe-manufacturing.com",
+  "url": "https://vibe-manufacturing.com/agents",
+  "name": "Vibe Manufacturing",
+  "category": "Business"
+ },
+ {
+  "host": "api.wsystem.dev",
+  "url": "https://api.wsystem.dev/docs",
+  "name": "W System EU Business Data",
+  "category": "Business"
+ },
+ {
+  "host": "amlichvietnam.vn",
+  "url": "https://amlichvietnam.vn/developers",
+  "name": "AmLichVietNam",
+  "category": "Calendar"
+ },
+ {
+  "host": "eventcompletion.com",
+  "url": "https://eventcompletion.com/agents",
+  "name": "EventCompletion",
+  "category": "Calendar"
+ },
+ {
+  "host": "calendar-api-web.vercel.app",
+  "url": "https://calendar-api-web.vercel.app/docs",
+  "name": "India Public Holidays",
+  "category": "Calendar"
+ },
+ {
+  "host": "www.intellibookai.com",
+  "url": "https://www.intellibookai.com/docs",
+  "name": "Intellibook",
+  "category": "Calendar"
+ },
+ {
+  "host": "kalenderblick.de",
+  "url": "https://kalenderblick.de/api/",
+  "name": "Kalenderblick",
+  "category": "Calendar"
+ },
+ {
+  "host": "mothersdaycalendar.com",
+  "url": "https://mothersdaycalendar.com/en/api/",
+  "name": "Mother's Day Calendar",
+  "category": "Calendar"
+ },
+ {
+  "host": "date.nager.at",
+  "url": "https://date.nager.at",
+  "name": "Nager.Date",
+  "category": "Calendar"
+ },
+ {
+  "host": "nameday.abalin.net",
+  "url": "https://nameday.abalin.net",
+  "name": "Namedays Calendar",
+  "category": "Calendar"
+ },
+ {
+  "host": "isdayoff.ru",
+  "url": "https://isdayoff.ru",
+  "name": "Non-Working Days",
+  "category": "Calendar"
+ },
+ {
+  "host": "salahtable.com",
+  "url": "https://salahtable.com/prayer-times-api",
+  "name": "SalahTable",
+  "category": "Calendar"
+ },
+ {
+  "host": "www.gov.uk",
+  "url": "https://www.gov.uk/bank-holidays.json",
+  "name": "UK Bank Holidays",
+  "category": "Calendar"
+ },
+ {
+  "host": "www.file.io",
+  "url": "https://www.file.io",
+  "name": "File.io",
+  "category": "Cloud Storage & File Sharing"
+ },
+ {
+  "host": "getpantry.cloud",
+  "url": "https://getpantry.cloud/",
+  "name": "Pantry",
+  "category": "Cloud Storage & File Sharing"
+ },
+ {
+  "host": "0x0.st",
+  "url": "https://0x0.st",
+  "name": "The Null Pointer",
+  "category": "Cloud Storage & File Sharing"
+ },
+ {
+  "host": "docs.0x.org",
+  "url": "https://docs.0x.org/",
+  "name": "0x",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "alpha.moss.land",
+  "url": "https://alpha.moss.land/developers",
+  "name": "Alpha (Mossland)",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "alphagrowth.io",
+  "url": "https://alphagrowth.io/openapi.json",
+  "name": "AlphaGrowth",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "banipool.com",
+  "url": "https://banipool.com/docs/api",
+  "name": "BaniPool",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "nova.bitcambio.com.br",
+  "url": "https://nova.bitcambio.com.br/api/v3/docs#a-public",
+  "name": "Bitcambio",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "bitcoincharts.com",
+  "url": "https://bitcoincharts.com/about/exchanges/",
+  "name": "BitcoinCharts",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "why21million.com",
+  "url": "https://why21million.com/halving-api/",
+  "name": "Bitcoin Halving",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "bitcoinyield.co",
+  "url": "https://bitcoinyield.co/docs",
+  "name": "BitcoinYield",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "blazephoenix.xyz",
+  "url": "https://blazephoenix.xyz/api",
+  "name": "BlazePhoenix",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "api.bilbop.org",
+  "url": "https://api.bilbop.org",
+  "name": "bilbop",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "btcglobe.live",
+  "url": "https://btcglobe.live/join#makers",
+  "name": "BTCGlobe",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "btcnode.uk",
+  "url": "https://btcnode.uk",
+  "name": "btcnode.uk",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "docs.coincap.io",
+  "url": "https://docs.coincap.io/",
+  "name": "CoinCap",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "coinlobster.com",
+  "url": "https://coinlobster.com/developers",
+  "name": "CoinLobster",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "www.coinlore.com",
+  "url": "https://www.coinlore.com/cryptocurrency-data-api",
+  "name": "Coinlore",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "api.coinpaprika.com",
+  "url": "https://api.coinpaprika.com",
+  "name": "Coinpaprika",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "coinxview.com",
+  "url": "https://coinxview.com/en/api-mien-phi",
+  "name": "CoinXview",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "www.corpstacking.com",
+  "url": "https://www.corpstacking.com/feed.json",
+  "name": "CorpStacking",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "docs.cryptapi.io",
+  "url": "https://docs.cryptapi.io/",
+  "name": "CryptAPI",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "www.cryptingup.com",
+  "url": "https://www.cryptingup.com/apidoc/#introduction",
+  "name": "CryptingUp",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "cryptocurrency.cv",
+  "url": "https://cryptocurrency.cv/developers",
+  "name": "Crypto Vision",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "www.cryptocompare.com",
+  "url": "https://www.cryptocompare.com/api#",
+  "name": "CryptoCompare",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "cryptokeyhole.com",
+  "url": "https://cryptokeyhole.com/data-access/",
+  "name": "CryptoKeyhole",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "www.cryptonator.com",
+  "url": "https://www.cryptonator.com/api/",
+  "name": "Cryptonator",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "defillama.com",
+  "url": "https://defillama.com/docs/api",
+  "name": "DefiLlama",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "dudelytics.com",
+  "url": "https://dudelytics.com/en/dpmi/data/",
+  "name": "Dudelytics",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "fraudcoins.com",
+  "url": "https://fraudcoins.com/data/",
+  "name": "FraudCoins",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "docs.gemini.com",
+  "url": "https://docs.gemini.com/rest-api/",
+  "name": "Gemini",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "hostdefi.com",
+  "url": "https://hostdefi.com/docs/api/",
+  "name": "HostDeFi",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "docs.ironflow.sh",
+  "url": "https://docs.ironflow.sh",
+  "name": "Ironflow",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "signalcheckerhq.org",
+  "url": "https://signalcheckerhq.org/leverage-ceiling/",
+  "name": "Leverage Ceiling",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "localbitcoins.com",
+  "url": "https://localbitcoins.com/api-docs/",
+  "name": "Localbitcoins",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "lucyd.trade",
+  "url": "https://lucyd.trade/api-docs",
+  "name": "Lucyd",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "marginpad.io",
+  "url": "https://marginpad.io/free-crypto-api/",
+  "name": "MarginPad",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "mempool.space",
+  "url": "https://mempool.space/api",
+  "name": "Mempool",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "www.mercadobitcoin.com.br",
+  "url": "https://www.mercadobitcoin.com.br/api-doc/",
+  "name": "MercadoBitcoin",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "messari.io",
+  "url": "https://messari.io/api",
+  "name": "Messari",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "monerometrics.net",
+  "url": "https://monerometrics.net",
+  "name": "monerometrics",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "optimistfi.com",
+  "url": "https://optimistfi.com/perps/data",
+  "name": "OptimistFi Perps",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "sochain.com",
+  "url": "https://sochain.com/docs",
+  "name": "SoChain",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "docs.solana.com",
+  "url": "https://docs.solana.com/developing/clients/jsonrpc-api",
+  "name": "Solana JSON RPC",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "sololuck.io",
+  "url": "https://sololuck.io/api",
+  "name": "SoloLuck",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "swiftedge.uk",
+  "url": "https://swiftedge.uk/developers",
+  "name": "Swiftedge",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "app.theriver.markets",
+  "url": "https://app.theriver.markets/docs?s=public-apis",
+  "name": "The River",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "tronorb.com",
+  "url": "https://tronorb.com/developers/api",
+  "name": "TronOrb",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "vaultx.llc",
+  "url": "https://vaultx.llc/api",
+  "name": "VaultX",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "docs.whitebit.com",
+  "url": "https://docs.whitebit.com",
+  "name": "WhiteBIT",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "xaxios.com",
+  "url": "https://xaxios.com/docs/stream",
+  "name": "xAxios",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "xrpl.to",
+  "url": "https://xrpl.to/docs",
+  "name": "XRPL.to",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "zennet.cloud",
+  "url": "https://zennet.cloud",
+  "name": "Zennet",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "zmok.io",
+  "url": "https://zmok.io",
+  "name": "ZMOK",
+  "category": "Cryptocurrency"
+ },
+ {
+  "host": "allratestoday.com",
+  "url": "https://allratestoday.com/central-bank-rates-api/",
+  "name": "AllRatesToday",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "api-mint.hoiwan.workers.dev",
+  "url": "https://api-mint.hoiwan.workers.dev",
+  "name": "api-mint",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "www.cbr.ru",
+  "url": "https://www.cbr.ru/development/SXML/",
+  "name": "Bank of Russia",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "cbu.uz",
+  "url": "https://cbu.uz/uz/arkhiv-kursov-valyut/",
+  "name": "Central Bank of Uzbekistan",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "www.cnb.cz",
+  "url": "https://www.cnb.cz/cs/financni_trhy/devizovy_trh/kurzy_devizoveho_trhu/denni_kurz.xml",
+  "name": "Czech National Bank",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "dolarkac.com",
+  "url": "https://dolarkac.com/gelistirici-api",
+  "name": "DolarKaç",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "docs.awesomeapi.com.br",
+  "url": "https://docs.awesomeapi.com.br/api-de-moedas",
+  "name": "Economia.Awesome",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "exchangerate.dev",
+  "url": "https://exchangerate.dev/docs",
+  "name": "Exchangerate.dev",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "frankfurter.dev",
+  "url": "https://frankfurter.dev",
+  "name": "Frankfurter",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "freeforexapi.com",
+  "url": "https://freeforexapi.com/Home/Api",
+  "name": "FreeForexAPI",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "fulusly.soft9.us",
+  "url": "https://fulusly.soft9.us/developers",
+  "name": "Fulusly",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "fxpeek.com",
+  "url": "https://fxpeek.com/en/api",
+  "name": "FXpeek",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "nerkh.jahankhahan.shop",
+  "url": "https://nerkh.jahankhahan.shop/developers/en",
+  "name": "Nerkhsanj",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "paralelo.bo",
+  "url": "https://paralelo.bo/api",
+  "name": "paralelo.bo",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "www.quotelinks.com",
+  "url": "https://www.quotelinks.com/api/exchange-rates/",
+  "name": "Quotelinks Exchange Rates",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "www.vatcomply.com",
+  "url": "https://www.vatcomply.com/documentation",
+  "name": "VATComply.com",
+  "category": "Currency Exchange"
+ },
+ {
+  "host": "www.postman-echo.com",
+  "url": "https://www.postman-echo.com",
+  "name": "Postman Echo",
+  "category": "Data Validation"
+ },
+ {
+  "host": "thenetworkery.com",
+  "url": "https://thenetworkery.com/api",
+  "name": "The Networkery",
+  "category": "Development"
+ },
+ {
+  "host": "24pullrequests.com",
+  "url": "https://24pullrequests.com/api",
+  "name": "24 Pull Requests",
+  "category": "Development"
+ },
+ {
+  "host": "agentnexus.app",
+  "url": "https://agentnexus.app/llms.txt",
+  "name": "Agent Nexus",
+  "category": "Development"
+ },
+ {
+  "host": "agentpay-lookup.agentpay-apis.workers.dev",
+  "url": "https://agentpay-lookup.agentpay-apis.workers.dev",
+  "name": "AgentPay Domain Lookup",
+  "category": "Development"
+ },
+ {
+  "host": "aisense.no",
+  "url": "https://aisense.no/free-public-apis",
+  "name": "AI SENSE",
+  "category": "Development"
+ },
+ {
+  "host": "apigratis.com.br",
+  "url": "https://apigratis.com.br/",
+  "name": "API Grátis",
+  "category": "Development"
+ },
+ {
+  "host": "apitoolcalls.com",
+  "url": "https://apitoolcalls.com/api/",
+  "name": "API Tool Calls",
+  "category": "Development"
+ },
+ {
+  "host": "www.apicagent.com",
+  "url": "https://www.apicagent.com",
+  "name": "ApicAgent",
+  "category": "Development"
+ },
+ {
+  "host": "apis.guru",
+  "url": "https://apis.guru/api-doc/",
+  "name": "APIs.guru",
+  "category": "Development"
+ },
+ {
+  "host": "apizone.io",
+  "url": "https://apizone.io/api-docs",
+  "name": "APIzone",
+  "category": "Development"
+ },
+ {
+  "host": "docs.aquanode.io",
+  "url": "https://docs.aquanode.io/docs/api/marketplace",
+  "name": "Aquanode",
+  "category": "Development"
+ },
+ {
+  "host": "beeceptor.com",
+  "url": "https://beeceptor.com/",
+  "name": "Beeceptor",
+  "category": "Development"
+ },
+ {
+  "host": "bored-api.appbrewery.com",
+  "url": "https://bored-api.appbrewery.com/",
+  "name": "Bored",
+  "category": "Development"
+ },
+ {
+  "host": "bountycheck.vercel.app",
+  "url": "https://bountycheck.vercel.app",
+  "name": "BountyCheck",
+  "category": "Development"
+ },
+ {
+  "host": "brewpage.app",
+  "url": "https://brewpage.app",
+  "name": "BrewPage",
+  "category": "Development"
+ },
+ {
+  "host": "api.cdnjs.com",
+  "url": "https://api.cdnjs.com/libraries/jquery",
+  "name": "CDNJS",
+  "category": "Development"
+ },
+ {
+  "host": "changelogs.md",
+  "url": "https://changelogs.md",
+  "name": "Changelogs.md",
+  "category": "Development"
+ },
+ {
+  "host": "chartbytes.meridian-digital.pro",
+  "url": "https://chartbytes.meridian-digital.pro",
+  "name": "ChartBytes",
+  "category": "Development"
+ },
+ {
+  "host": "citedby.eu",
+  "url": "https://citedby.eu/ai-access-api",
+  "name": "CitedBy",
+  "category": "Development"
+ },
+ {
+  "host": "claudecookie.com",
+  "url": "https://claudecookie.com/api/",
+  "name": "claudecookie",
+  "category": "Development"
+ },
+ {
+  "host": "codeberg.org",
+  "url": "https://codeberg.org/api/swagger",
+  "name": "Codeberg",
+  "category": "Development"
+ },
+ {
+  "host": "computecomparison.com",
+  "url": "https://computecomparison.com/api-docs",
+  "name": "Compute Comparison",
+  "category": "Development"
+ },
+ {
+  "host": "countapi.xyz",
+  "url": "https://countapi.xyz",
+  "name": "CountAPI",
+  "category": "Development"
+ },
+ {
+  "host": "crates.io",
+  "url": "https://crates.io/data-access",
+  "name": "crates.io",
+  "category": "Development"
+ },
+ {
+  "host": "router.dahono.com",
+  "url": "https://router.dahono.com/proxy/free",
+  "name": "Dahono Free Proxy",
+  "category": "Development"
+ },
+ {
+  "host": "status.digitalocean.com",
+  "url": "https://status.digitalocean.com/api",
+  "name": "DigitalOcean Status",
+  "category": "Development"
+ },
+ {
+  "host": "digmyname.com",
+  "url": "https://digmyname.com/api",
+  "name": "DigMyName",
+  "category": "Development"
+ },
+ {
+  "host": "discordtimestampgen.com",
+  "url": "https://discordtimestampgen.com/developers",
+  "name": "Discord Timestamp Generator",
+  "category": "Development"
+ },
+ {
+  "host": "dns.lifestep.io",
+  "url": "https://dns.lifestep.io",
+  "name": "Domain Info by LifeStep",
+  "category": "Development"
+ },
+ {
+  "host": "api.domainsdb.info",
+  "url": "https://api.domainsdb.info/",
+  "name": "DomainDb Info",
+  "category": "Development"
+ },
+ {
+  "host": "dotsweep.com",
+  "url": "https://dotsweep.com/docs",
+  "name": "dotsweep",
+  "category": "Development"
+ },
+ {
+  "host": "isitdownstatus.com",
+  "url": "https://isitdownstatus.com",
+  "name": "DownStatus",
+  "category": "Development"
+ },
+ {
+  "host": "api.duckduckgo.com",
+  "url": "https://api.duckduckgo.com/",
+  "name": "DuckDuckGo",
+  "category": "Development"
+ },
+ {
+  "host": "endoflife.date",
+  "url": "https://endoflife.date/docs/api",
+  "name": "EndOfLife.date",
+  "category": "Development"
+ },
+ {
+  "host": "enterno.io",
+  "url": "https://enterno.io/en/api-docs",
+  "name": "Enterno",
+  "category": "Development"
+ },
+ {
+  "host": "extendsclass.com",
+  "url": "https://extendsclass.com/json-storage.html",
+  "name": "ExtendsClass JSON Storage",
+  "category": "Development"
+ },
+ {
+  "host": "freeqrly.com",
+  "url": "https://freeqrly.com/developers/",
+  "name": "FreeQrly",
+  "category": "Development"
+ },
+ {
+  "host": "www.geracodigo.com.br",
+  "url": "https://www.geracodigo.com.br/api-codigo-de-barras",
+  "name": "GeraCode",
+  "category": "Development"
+ },
+ {
+  "host": "githubtrends.app",
+  "url": "https://githubtrends.app/api/",
+  "name": "GithubTrends",
+  "category": "Development"
+ },
+ {
+  "host": "go.dev",
+  "url": "https://go.dev/ref/mod#goproxy-protocol",
+  "name": "Go Module Proxy",
+  "category": "Development"
+ },
+ {
+  "host": "formulae.brew.sh",
+  "url": "https://formulae.brew.sh/api/",
+  "name": "Homebrew Formulae",
+  "category": "Development"
+ },
+ {
+  "host": "host-t.com",
+  "url": "https://host-t.com",
+  "name": "host-t.com",
+  "category": "Development"
+ },
+ {
+  "host": "hostdealradar.com",
+  "url": "https://hostdealradar.com/ai/",
+  "name": "HostDealRadar",
+  "category": "Development"
+ },
+ {
+  "host": "hourora.app",
+  "url": "https://hourora.app/en/developers",
+  "name": "Hourora",
+  "category": "Development"
+ },
+ {
+  "host": "http2.pro",
+  "url": "https://http2.pro/doc/api",
+  "name": "HTTP2.Pro",
+  "category": "Development"
+ },
+ {
+  "host": "httpbin.org",
+  "url": "https://httpbin.org/",
+  "name": "Httpbin",
+  "category": "Development"
+ },
+ {
+  "host": "hipsum.co",
+  "url": "https://hipsum.co",
+  "name": "Hipsum",
+  "category": "Development"
+ },
+ {
+  "host": "hundredthrun-compute-desk.pages.dev",
+  "url": "https://hundredthrun-compute-desk.pages.dev/open-data",
+  "name": "Hundredth Run GPU Prices",
+  "category": "Development"
+ },
+ {
+  "host": "icanhazepoch.com",
+  "url": "https://icanhazepoch.com",
+  "name": "Icanhazepoch",
+  "category": "Development"
+ },
+ {
+  "host": "major.io",
+  "url": "https://major.io/icanhazip-com-faq/",
+  "name": "Icanhazip",
+  "category": "Development"
+ },
+ {
+  "host": "platform.ifttt.com",
+  "url": "https://platform.ifttt.com/docs/connect_api",
+  "name": "IFTTT",
+  "category": "Development"
+ },
+ {
+  "host": "documentation.image-charts.com",
+  "url": "https://documentation.image-charts.com/",
+  "name": "Image-Charts",
+  "category": "Development"
+ },
+ {
+  "host": "indexagentica.com",
+  "url": "https://indexagentica.com/agents/",
+  "name": "Index Agentica",
+  "category": "Development"
+ },
+ {
+  "host": "ip-fast.com",
+  "url": "https://ip-fast.com/docs/",
+  "name": "ip-fast.com",
+  "category": "Development"
+ },
+ {
+  "host": "www.ipify.org",
+  "url": "https://www.ipify.org/",
+  "name": "IPify",
+  "category": "Development"
+ },
+ {
+  "host": "ipinfo.io",
+  "url": "https://ipinfo.io/developers",
+  "name": "IPinfo",
+  "category": "Development"
+ },
+ {
+  "host": "downforjustmeoreveryone.com",
+  "url": "https://downforjustmeoreveryone.com/api",
+  "name": "Is This Site Down?",
+  "category": "Development"
+ },
+ {
+  "host": "json2jsonp.com",
+  "url": "https://json2jsonp.com/",
+  "name": "JSON 2 JSONP",
+  "category": "Development"
+ },
+ {
+  "host": "jsonplaceholder.typicode.com",
+  "url": "https://jsonplaceholder.typicode.com",
+  "name": "JSONPlaceholder",
+  "category": "Development"
+ },
+ {
+  "host": "keyvalue.immanuel.co",
+  "url": "https://keyvalue.immanuel.co/",
+  "name": "Keyvalue",
+  "category": "Development"
+ },
+ {
+  "host": "kroki.io",
+  "url": "https://kroki.io",
+  "name": "Kroki",
+  "category": "Development"
+ },
+ {
+  "host": "latestat.com",
+  "url": "https://latestat.com/api",
+  "name": "latest@",
+  "category": "Development"
+ },
+ {
+  "host": "litport.net",
+  "url": "https://litport.net/docs/free-proxy-api",
+  "name": "Litport Free Proxy",
+  "category": "Development"
+ },
+ {
+  "host": "liveordown.com",
+  "url": "https://liveordown.com/developers",
+  "name": "LiveOrDown",
+  "category": "Development"
+ },
+ {
+  "host": "lua-decompiler.ferib.dev",
+  "url": "https://lua-decompiler.ferib.dev/",
+  "name": "Lua Decompiler",
+  "category": "Development"
+ },
+ {
+  "host": "macadress.com",
+  "url": "https://macadress.com/mac-address-api",
+  "name": "macadress",
+  "category": "Development"
+ },
+ {
+  "host": "macvendorcheck.com",
+  "url": "https://macvendorcheck.com/mac-address-lookup-api",
+  "name": "MacVendorCheck",
+  "category": "Development"
+ },
+ {
+  "host": "microenv.com",
+  "url": "https://microenv.com/",
+  "name": "MicroENV",
+  "category": "Development"
+ },
+ {
+  "host": "designer.mocky.io",
+  "url": "https://designer.mocky.io/",
+  "name": "Mocky",
+  "category": "Development"
+ },
+ {
+  "host": "msgboard.dev",
+  "url": "https://msgboard.dev",
+  "name": "msgboard",
+  "category": "Development"
+ },
+ {
+  "host": "www.myip.com",
+  "url": "https://www.myip.com/api-docs/",
+  "name": "MY IP",
+  "category": "Development"
+ },
+ {
+  "host": "myiprightnow.com",
+  "url": "https://myiprightnow.com",
+  "name": "MyIPRightNow",
+  "category": "Development"
+ },
+ {
+  "host": "nationalize.io",
+  "url": "https://nationalize.io",
+  "name": "Nationalize.io",
+  "category": "Development"
+ },
+ {
+  "host": "nerdulator.com",
+  "url": "https://nerdulator.com/api",
+  "name": "Nerdulator",
+  "category": "Development"
+ },
+ {
+  "host": "networkcalc.com",
+  "url": "https://networkcalc.com/api/docs",
+  "name": "NetworkCalc",
+  "category": "Development"
+ },
+ {
+  "host": "learn.microsoft.com",
+  "url": "https://learn.microsoft.com/en-us/nuget/api/overview",
+  "name": "NuGet",
+  "category": "Development"
+ },
+ {
+  "host": "octocrawl.dev",
+  "url": "https://octocrawl.dev/docs/reference/",
+  "name": "Octocrawl",
+  "category": "Development"
+ },
+ {
+  "host": "open-vsx.org",
+  "url": "https://open-vsx.org/",
+  "name": "Open VSX",
+  "category": "Development"
+ },
+ {
+  "host": "theopenapps.com",
+  "url": "https://theopenapps.com/docs/api",
+  "name": "OpenApps",
+  "category": "Development"
+ },
+ {
+  "host": "orcascan.com",
+  "url": "https://orcascan.com/guides/free-barcode-image-api-0e4a4fa6",
+  "name": "Orca Scan",
+  "category": "Development"
+ },
+ {
+  "host": "outagedeck.com",
+  "url": "https://outagedeck.com/developers/api",
+  "name": "OutageDeck",
+  "category": "Development"
+ },
+ {
+  "host": "oyyi.xyz",
+  "url": "https://oyyi.xyz/docs/1.0",
+  "name": "oyyi",
+  "category": "Development"
+ },
+ {
+  "host": "packagist.org",
+  "url": "https://packagist.org/apidoc",
+  "name": "Packagist",
+  "category": "Development"
+ },
+ {
+  "host": "proxifly.dev",
+  "url": "https://proxifly.dev",
+  "name": "Proxifly",
+  "category": "Development"
+ },
+ {
+  "host": "proxyforge.dev",
+  "url": "https://proxyforge.dev",
+  "name": "ProxyForge",
+  "category": "Development"
+ },
+ {
+  "host": "solsigs.com",
+  "url": "https://solsigs.com/qrapi/",
+  "name": "QR & Barcode",
+  "category": "Development"
+ },
+ {
+  "host": "www.qrtag.net",
+  "url": "https://www.qrtag.net/api/",
+  "name": "QR code",
+  "category": "Development"
+ },
+ {
+  "host": "qr.lifestep.io",
+  "url": "https://qr.lifestep.io",
+  "name": "QR Code by LifeStep",
+  "category": "Development"
+ },
+ {
+  "host": "qrcodecrafter.com",
+  "url": "https://qrcodecrafter.com/qr-code-api",
+  "name": "QR Code Crafter",
+  "category": "Development"
+ },
+ {
+  "host": "qrkept.com",
+  "url": "https://qrkept.com/free-qr-code-api",
+  "name": "QR Kept",
+  "category": "Development"
+ },
+ {
+  "host": "www.qrcode-monkey.com",
+  "url": "https://www.qrcode-monkey.com/qr-code-api-with-logo/",
+  "name": "Qrcode Monkey",
+  "category": "Development"
+ },
+ {
+  "host": "qrdx.dev",
+  "url": "https://qrdx.dev/docs/developers/image-api",
+  "name": "QRdx",
+  "category": "Development"
+ },
+ {
+  "host": "qrlanza.com",
+  "url": "https://qrlanza.com/free-qr-code-api",
+  "name": "QRlanza",
+  "category": "Development"
+ },
+ {
+  "host": "quickchart.io",
+  "url": "https://quickchart.io/",
+  "name": "QuickChart",
+  "category": "Development"
+ },
+ {
+  "host": "replynodes.com",
+  "url": "https://replynodes.com/markdown-api/",
+  "name": "ReplyNodes",
+  "category": "Development"
+ },
+ {
+  "host": "reqres.in",
+  "url": "https://reqres.in/ ",
+  "name": "ReqRes",
+  "category": "Development"
+ },
+ {
+  "host": "rss-to-json-serverless-api.vercel.app",
+  "url": "https://rss-to-json-serverless-api.vercel.app",
+  "name": "RSS feed to JSON",
+  "category": "Development"
+ },
+ {
+  "host": "guides.rubygems.org",
+  "url": "https://guides.rubygems.org/rubygems-org-api/",
+  "name": "RubyGems",
+  "category": "Development"
+ },
+ {
+  "host": "www.seodata.dev",
+  "url": "https://www.seodata.dev/",
+  "name": "seodata",
+  "category": "Development"
+ },
+ {
+  "host": "color.serialif.com",
+  "url": "https://color.serialif.com/",
+  "name": "Serialif Color",
+  "category": "Development"
+ },
+ {
+  "host": "statically.io",
+  "url": "https://statically.io/",
+  "name": "Statically",
+  "category": "Development"
+ },
+ {
+  "host": "theqrcode.io",
+  "url": "https://theqrcode.io/qr-code-api",
+  "name": "TheQRCode",
+  "category": "Development"
+ },
+ {
+  "host": "www.thunderclient.com",
+  "url": "https://www.thunderclient.com/",
+  "name": "Thunder Client",
+  "category": "Development"
+ },
+ {
+  "host": "tools.yukai.uk",
+  "url": "https://tools.yukai.uk/llms.txt",
+  "name": "TidyTools",
+  "category": "Development"
+ },
+ {
+  "host": "time.foo",
+  "url": "https://time.foo/api/",
+  "name": "TimeFoo",
+  "category": "Development"
+ },
+ {
+  "host": "www.timezone.io",
+  "url": "https://www.timezone.io/docs/worldtimeapi",
+  "name": "Timezone WorldTime",
+  "category": "Development"
+ },
+ {
+  "host": "timezones.in",
+  "url": "https://timezones.in/api",
+  "name": "Timezones",
+  "category": "Development"
+ },
+ {
+  "host": "tinymind.eu",
+  "url": "https://tinymind.eu/api/",
+  "name": "TinyMind Agent Tools",
+  "category": "Development"
+ },
+ {
+  "host": "toolchestco.com",
+  "url": "https://toolchestco.com/#api",
+  "name": "Tool Chest Co",
+  "category": "Development"
+ },
+ {
+  "host": "cf-workers-demo.pianfox345.workers.dev",
+  "url": "https://cf-workers-demo.pianfox345.workers.dev",
+  "name": "ToolsFox Utils",
+  "category": "Development"
+ },
+ {
+  "host": "tradingaihub.com",
+  "url": "https://tradingaihub.com/developers/",
+  "name": "TradingAIHub",
+  "category": "Development"
+ },
+ {
+  "host": "unique.domains",
+  "url": "https://unique.domains/api",
+  "name": "Unique.domains",
+  "category": "Development"
+ },
+ {
+  "host": "urlchart.com",
+  "url": "https://urlchart.com",
+  "name": "UrlChart",
+  "category": "Development"
+ },
+ {
+  "host": "vornamencheck.de",
+  "url": "https://vornamencheck.de/#api",
+  "name": "Vornamencheck",
+  "category": "Development"
+ },
+ {
+  "host": "validator.w3.org",
+  "url": "https://validator.w3.org/docs/api.html",
+  "name": "W3C Validator",
+  "category": "Development"
+ },
+ {
+  "host": "rahakit.com",
+  "url": "https://rahakit.com/what-is-my-ip/",
+  "name": "What Is My IP by RahaKit",
+  "category": "Development"
+ },
+ {
+  "host": "api.lifestep.io",
+  "url": "https://api.lifestep.io",
+  "name": "XLSX Inspector",
+  "category": "Development"
+ },
+ {
+  "host": "noqt.no-qt.chatgpt.site",
+  "url": "https://noqt.no-qt.chatgpt.site/yumi/wheel-evidence",
+  "name": "Yumi Wheel Evidence",
+  "category": "Development"
+ },
+ {
+  "host": "ctext.org",
+  "url": "https://ctext.org/tools/api",
+  "name": "Chinese Text Project",
+  "category": "Dictionaries"
+ },
+ {
+  "host": "dictionaryapi.dev",
+  "url": "https://dictionaryapi.dev/",
+  "name": "Free Dictionary",
+  "category": "Dictionaries"
+ },
+ {
+  "host": "new-kbbi-api.herokuapp.com",
+  "url": "https://new-kbbi-api.herokuapp.com/",
+  "name": "Indonesia Dictionary",
+  "category": "Dictionaries"
+ },
+ {
+  "host": "randomlexicon.com",
+  "url": "https://randomlexicon.com/api-reference",
+  "name": "Random Lexicon",
+  "category": "Dictionaries"
+ },
+ {
+  "host": "agentpay-tools.agentpay-apis.workers.dev",
+  "url": "https://agentpay-tools.agentpay-apis.workers.dev",
+  "name": "AgentPay Doc Tools",
+  "category": "Documents & Productivity"
+ },
+ {
+  "host": "docstruct.pages.dev",
+  "url": "https://docstruct.pages.dev",
+  "name": "DocStruct",
+  "category": "Documents & Productivity"
+ },
+ {
+  "host": "vector.express",
+  "url": "https://vector.express",
+  "name": "Vector Express v2.0",
+  "category": "Documents & Productivity"
+ },
+ {
+  "host": "wakatime.com",
+  "url": "https://wakatime.com/developers",
+  "name": "WakaTime",
+  "category": "Documents & Productivity"
+ },
+ {
+  "host": "guild.tradeuniquecapital.com",
+  "url": "https://guild.tradeuniquecapital.com/api",
+  "name": "AGPC Domain Check",
+  "category": "Email"
+ },
+ {
+  "host": "best-tempmail.com",
+  "url": "https://best-tempmail.com/api",
+  "name": "Best Temp Mail",
+  "category": "Email"
+ },
+ {
+  "host": "www.disify.com",
+  "url": "https://www.disify.com/",
+  "name": "Disify",
+  "category": "Email"
+ },
+ {
+  "host": "dropmail.me",
+  "url": "https://dropmail.me/api/#live-demo",
+  "name": "DropMail",
+  "category": "Email"
+ },
+ {
+  "host": "email-spam-tester.com",
+  "url": "https://email-spam-tester.com/api-docs/",
+  "name": "Email Spam Tester",
+  "category": "Email"
+ },
+ {
+  "host": "email.lifestep.io",
+  "url": "https://email.lifestep.io",
+  "name": "Email Validator by LifeStep",
+  "category": "Email"
+ },
+ {
+  "host": "www.guerrillamail.com",
+  "url": "https://www.guerrillamail.com/GuerrillaMailAPI.html",
+  "name": "Guerrilla Mail",
+  "category": "Email"
+ },
+ {
+  "host": "open.kickbox.com",
+  "url": "https://open.kickbox.com/",
+  "name": "Kickbox",
+  "category": "Email"
+ },
+ {
+  "host": "docs.mail.gw",
+  "url": "https://docs.mail.gw",
+  "name": "mail.gw",
+  "category": "Email"
+ },
+ {
+  "host": "docs.mail.tm",
+  "url": "https://docs.mail.tm",
+  "name": "mail.tm",
+  "category": "Email"
+ },
+ {
+  "host": "www.mailcheck.ai",
+  "url": "https://www.mailcheck.ai/#documentation",
+  "name": "MailCheck.ai",
+  "category": "Email"
+ },
+ {
+  "host": "en.mailsenpai.com",
+  "url": "https://en.mailsenpai.com/dns-check-api/",
+  "name": "MailSenpai DNS Check",
+  "category": "Email"
+ },
+ {
+  "host": "mytempmail.cc",
+  "url": "https://mytempmail.cc/developers/",
+  "name": "MyTempMail",
+  "category": "Email"
+ },
+ {
+  "host": "sendfinery.com",
+  "url": "https://sendfinery.com/docs",
+  "name": "Sendfinery",
+  "category": "Email"
+ },
+ {
+  "host": "stopmailing.net",
+  "url": "https://stopmailing.net/developer-guide",
+  "name": "StopMailing",
+  "category": "Email"
+ },
+ {
+  "host": "usevetto.com",
+  "url": "https://usevetto.com/docs#domain-lookup",
+  "name": "Vetto",
+  "category": "Email"
+ },
+ {
+  "host": "bucketlist.nl",
+  "url": "https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag",
+  "name": "Bucketlist Dream of the Day",
+  "category": "Entertainment"
+ },
+ {
+  "host": "api.chucknorris.io",
+  "url": "https://api.chucknorris.io",
+  "name": "chucknorris.io",
+  "category": "Entertainment"
+ },
+ {
+  "host": "cosmyday.com",
+  "url": "https://cosmyday.com/api-docs",
+  "name": "CosmyDay Astrology",
+  "category": "Entertainment"
+ },
+ {
+  "host": "excuser.herokuapp.com",
+  "url": "https://excuser.herokuapp.com/",
+  "name": "Excuser",
+  "category": "Entertainment"
+ },
+ {
+  "host": "api.aakhilv.me",
+  "url": "https://api.aakhilv.me",
+  "name": "Fun Fact",
+  "category": "Entertainment"
+ },
+ {
+  "host": "imgflip.com",
+  "url": "https://imgflip.com/api",
+  "name": "Imgflip",
+  "category": "Entertainment"
+ },
+ {
+  "host": "v2.jokeapi.dev",
+  "url": "https://v2.jokeapi.dev/",
+  "name": "JokeAPI",
+  "category": "Entertainment"
+ },
+ {
+  "host": "justmeme.wtf",
+  "url": "https://justmeme.wtf/api-docs",
+  "name": "justmeme.wtf",
+  "category": "Entertainment"
+ },
+ {
+  "host": "mememaker.github.io",
+  "url": "https://mememaker.github.io/API/",
+  "name": "Meme Maker",
+  "category": "Entertainment"
+ },
+ {
+  "host": "memeidea.com",
+  "url": "https://memeidea.com/api/",
+  "name": "memeidea",
+  "category": "Entertainment"
+ },
+ {
+  "host": "memesio.com",
+  "url": "https://memesio.com/developers/api",
+  "name": "Memesio",
+  "category": "Entertainment"
+ },
+ {
+  "host": "docs.potterdb.com",
+  "url": "https://docs.potterdb.com/",
+  "name": "PotterDB",
+  "category": "Entertainment"
+ },
+ {
+  "host": "uselessfacts.jsph.pl",
+  "url": "https://uselessfacts.jsph.pl/",
+  "name": "Random Useless Facts",
+  "category": "Entertainment"
+ },
+ {
+  "host": "techy-api.vercel.app",
+  "url": "https://techy-api.vercel.app/",
+  "name": "Techy",
+  "category": "Entertainment"
+ },
+ {
+  "host": "yesnooracle.app",
+  "url": "https://yesnooracle.app/api",
+  "name": "Yes or No Oracle",
+  "category": "Entertainment"
+ },
+ {
+  "host": "www.calendrier-tempo.fr",
+  "url": "https://www.calendrier-tempo.fr/api-tempo",
+  "name": "Calendrier Tempo",
+  "category": "Environment"
+ },
+ {
+  "host": "co2offset.io",
+  "url": "https://co2offset.io/api.html",
+  "name": "CO2 Offset",
+  "category": "Environment"
+ },
+ {
+  "host": "www.energidataservice.dk",
+  "url": "https://www.energidataservice.dk/",
+  "name": "Danish data service Energi",
+  "category": "Environment"
+ },
+ {
+  "host": "gridvigil.com",
+  "url": "https://gridvigil.com/developers",
+  "name": "GridVigil",
+  "category": "Environment"
+ },
+ {
+  "host": "kanari.io",
+  "url": "https://kanari.io/en/api",
+  "name": "kanari",
+  "category": "Environment"
+ },
+ {
+  "host": "api-docs.luchtmeetnet.nl",
+  "url": "https://api-docs.luchtmeetnet.nl/",
+  "name": "Luchtmeetnet",
+  "category": "Environment"
+ },
+ {
+  "host": "data.nationalgrideso.com",
+  "url": "https://data.nationalgrideso.com/",
+  "name": "National Grid ESO",
+  "category": "Environment"
+ },
+ {
+  "host": "pixelgust.com",
+  "url": "https://pixelgust.com/docs#soil",
+  "name": "PixelGust Soil",
+  "category": "Environment"
+ },
+ {
+  "host": "pm25.lass-net.org",
+  "url": "https://pm25.lass-net.org/#apis",
+  "name": "PM2.5 Open Data Portal",
+  "category": "Environment"
+ },
+ {
+  "host": "joint-research-centre.ec.europa.eu",
+  "url": "https://joint-research-centre.ec.europa.eu/pvgis-photovoltaic-geographical-information-system/getting-started-pvgis/api-non-interactive-service",
+  "name": "PVGIS",
+  "category": "Environment"
+ },
+ {
+  "host": "grid.rebase.energy",
+  "url": "https://grid.rebase.energy/docs/v1",
+  "name": "Rebase Grid",
+  "category": "Environment"
+ },
+ {
+  "host": "soilpoint.dev",
+  "url": "https://soilpoint.dev/docs",
+  "name": "SoilPoint",
+  "category": "Environment"
+ },
+ {
+  "host": "www.solematica.it",
+  "url": "https://www.solematica.it/sviluppatori",
+  "name": "Solematica",
+  "category": "Environment"
+ },
+ {
+  "host": "spotwatts.com",
+  "url": "https://spotwatts.com/en/api",
+  "name": "Spotwatts",
+  "category": "Environment"
+ },
+ {
+  "host": "spotwave.eu",
+  "url": "https://spotwave.eu/api-docs",
+  "name": "SpotWave",
+  "category": "Environment"
+ },
+ {
+  "host": "xn--shknhintanyt-gcb8w.org",
+  "url": "https://xn--shknhintanyt-gcb8w.org/integraatiot/",
+  "name": "Sähkön hinta nyt",
+  "category": "Environment"
+ },
+ {
+  "host": "carbon-intensity.github.io",
+  "url": "https://carbon-intensity.github.io/api-definitions/#carbon-intensity-api-v1-0-0",
+  "name": "UK Carbon Intensity",
+  "category": "Environment"
+ },
+ {
+  "host": "api.wattfigure.com",
+  "url": "https://api.wattfigure.com/",
+  "name": "WattFigure",
+  "category": "Environment"
+ },
+ {
+  "host": "api.websitecarbon.com",
+  "url": "https://api.websitecarbon.com/",
+  "name": "Website Carbon",
+  "category": "Environment"
+ },
+ {
+  "host": "suumer.com",
+  "url": "https://suumer.com/api",
+  "name": "Suumer",
+  "category": "Events"
+ },
+ {
+  "host": "www.globalsolo.global",
+  "url": "https://www.globalsolo.global/data/banking-access-index",
+  "name": "Banking Access Index",
+  "category": "Finance"
+ },
+ {
+  "host": "binlist.net",
+  "url": "https://binlist.net/",
+  "name": "Binlist",
+  "category": "Finance"
+ },
+ {
+  "host": "www.bluerate.ai",
+  "url": "https://www.bluerate.ai/developers",
+  "name": "bluerate",
+  "category": "Finance"
+ },
+ {
+  "host": "prices.brainy.ae",
+  "url": "https://prices.brainy.ae/developers.html",
+  "name": "Brainy Prices",
+  "category": "Finance"
+ },
+ {
+  "host": "www.econdb.com",
+  "url": "https://www.econdb.com/api/",
+  "name": "Econdb",
+  "category": "Finance"
+ },
+ {
+  "host": "estimatetax.net",
+  "url": "https://estimatetax.net/api/",
+  "name": "EstimateTax",
+  "category": "Finance"
+ },
+ {
+  "host": "api.ucitsfinder.com",
+  "url": "https://api.ucitsfinder.com/",
+  "name": "EU ETF Check",
+  "category": "Finance"
+ },
+ {
+  "host": "fiscaldata.treasury.gov",
+  "url": "https://fiscaldata.treasury.gov/api-documentation/",
+  "name": "Fed Treasury",
+  "category": "Finance"
+ },
+ {
+  "host": "financeclearly.com",
+  "url": "https://financeclearly.com/tax-rates-api/",
+  "name": "Finance Clearly Tax Rates",
+  "category": "Finance"
+ },
+ {
+  "host": "floorguard-kappa.vercel.app",
+  "url": "https://floorguard-kappa.vercel.app/api/",
+  "name": "FloorGuard",
+  "category": "Finance"
+ },
+ {
+  "host": "fundbiz.co.uk",
+  "url": "https://fundbiz.co.uk/data/api/",
+  "name": "FundBiz",
+  "category": "Finance"
+ },
+ {
+  "host": "futuresclock.com",
+  "url": "https://futuresclock.com/en/data-methodology/#open-data",
+  "name": "Futures Clock",
+  "category": "Finance"
+ },
+ {
+  "host": "goldprice.dev",
+  "url": "https://goldprice.dev/docs",
+  "name": "Goldprice.dev",
+  "category": "Finance"
+ },
+ {
+  "host": "grizzlybulls.com",
+  "url": "https://grizzlybulls.com/economic-data-api",
+  "name": "Grizzly Bulls",
+  "category": "Finance"
+ },
+ {
+  "host": "happyai.today",
+  "url": "https://happyai.today/developers/",
+  "name": "HAI Composite",
+  "category": "Finance"
+ },
+ {
+  "host": "helious.io",
+  "url": "https://helious.io/developers/",
+  "name": "Helious",
+  "category": "Finance"
+ },
+ {
+  "host": "heliumtrades.com",
+  "url": "https://heliumtrades.com/mcp-page/",
+  "name": "Helium",
+  "category": "Finance"
+ },
+ {
+  "host": "iban-analyzer.com",
+  "url": "https://iban-analyzer.com/free-iban-api",
+  "name": "IBAN Analyzer",
+  "category": "Finance"
+ },
+ {
+  "host": "gst-hsn-sac-api.vercel.app",
+  "url": "https://gst-hsn-sac-api.vercel.app/docs",
+  "name": "India GST HSN & SAC",
+  "category": "Finance"
+ },
+ {
+  "host": "www.mfapi.in",
+  "url": "https://www.mfapi.in/",
+  "name": "Indian Mutual Fund",
+  "category": "Finance"
+ },
+ {
+  "host": "investboard.com",
+  "url": "https://investboard.com/calculators/api",
+  "name": "Investboard Public Calculators",
+  "category": "Finance"
+ },
+ {
+  "host": "www.kmalservico.com",
+  "url": "https://www.kmalservico.com/data",
+  "name": "KmalServico Gold Price Dataset",
+  "category": "Finance"
+ },
+ {
+  "host": "liquilens.in",
+  "url": "https://liquilens.in/developers/",
+  "name": "LiquiLens",
+  "category": "Finance"
+ },
+ {
+  "host": "mortgagecalculator.me",
+  "url": "https://mortgagecalculator.me/developers",
+  "name": "MortgageCalculator",
+  "category": "Finance"
+ },
+ {
+  "host": "www.orionsoftlimited.com",
+  "url": "https://www.orionsoftlimited.com/developers",
+  "name": "Nigeria PAYE",
+  "category": "Finance"
+ },
+ {
+  "host": "numbers.sg",
+  "url": "https://numbers.sg/developers/",
+  "name": "Numbers, Singapore",
+  "category": "Finance"
+ },
+ {
+  "host": "opentaxrate.com",
+  "url": "https://opentaxrate.com",
+  "name": "OpenTaxRate",
+  "category": "Finance"
+ },
+ {
+  "host": "polymarket-kalshi.com",
+  "url": "https://polymarket-kalshi.com/fee-schedule/",
+  "name": "PolyKal Fees",
+  "category": "Finance"
+ },
+ {
+  "host": "portfoliooptimizer.io",
+  "url": "https://portfoliooptimizer.io/",
+  "name": "Portfolio Optimizer",
+  "category": "Finance"
+ },
+ {
+  "host": "www.quivad.com",
+  "url": "https://www.quivad.com/api",
+  "name": "QuiVad",
+  "category": "Finance"
+ },
+ {
+  "host": "razorpay.com",
+  "url": "https://razorpay.com/docs/",
+  "name": "Razorpay IFSC",
+  "category": "Finance"
+ },
+ {
+  "host": "www.sec.gov",
+  "url": "https://www.sec.gov/edgar/sec-api-documentation",
+  "name": "SEC EDGAR Data",
+  "category": "Finance"
+ },
+ {
+  "host": "seiche.info",
+  "url": "https://seiche.info/developers",
+  "name": "Seiche",
+  "category": "Finance"
+ },
+ {
+  "host": "tickerinside.com",
+  "url": "https://tickerinside.com/api/",
+  "name": "TickerInside",
+  "category": "Finance"
+ },
+ {
+  "host": "top5stocks.netlify.app",
+  "url": "https://top5stocks.netlify.app/developers",
+  "name": "Top 5 Stocks",
+  "category": "Finance"
+ },
+ {
+  "host": "tradoshi.com",
+  "url": "https://tradoshi.com/en/developers",
+  "name": "Tradoshi",
+  "category": "Finance"
+ },
+ {
+  "host": "liquilens-undertow.com",
+  "url": "https://liquilens-undertow.com/developers/",
+  "name": "Undertow",
+  "category": "Finance"
+ },
+ {
+  "host": "narwhalthepong.github.io",
+  "url": "https://narwhalthepong.github.io/gumroad-license-check/free-tax-finance-api",
+  "name": "US Freelancer Tax",
+  "category": "Finance"
+ },
+ {
+  "host": "www.usmortgagecalc.com",
+  "url": "https://www.usmortgagecalc.com/developers/api",
+  "name": "US Mortgage Calculator",
+  "category": "Finance"
+ },
+ {
+  "host": "voxodds.com",
+  "url": "https://voxodds.com/api",
+  "name": "VoxOdds",
+  "category": "Finance"
+ },
+ {
+  "host": "dashboard.nbshare.io",
+  "url": "https://dashboard.nbshare.io/apps/reddit/api/",
+  "name": "WallstreetBets",
+  "category": "Finance"
+ },
+ {
+  "host": "xoomar.com",
+  "url": "https://xoomar.com/markets/api",
+  "name": "XOOMAR",
+  "category": "Finance"
+ },
+ {
+  "host": "zelothorn.com",
+  "url": "https://zelothorn.com/developers",
+  "name": "Zelothorn",
+  "category": "Finance"
+ },
+ {
+  "host": "baconmockup.com",
+  "url": "https://baconmockup.com/",
+  "name": "BaconMockup",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "coffee.alexflipnote.dev",
+  "url": "https://coffee.alexflipnote.dev/",
+  "name": "Coffee",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "doughmatrix.com",
+  "url": "https://doughmatrix.com",
+  "name": "DoughMatrix",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "exactcup.github.io",
+  "url": "https://exactcup.github.io/api/",
+  "name": "ExactCup",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "www.fruityvice.com",
+  "url": "https://www.fruityvice.com",
+  "name": "Fruityvice",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "healthyfastfood.org",
+  "url": "https://healthyfastfood.org/developers",
+  "name": "HealthyFastFood",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "indiarestros.com",
+  "url": "https://indiarestros.com/api/docs",
+  "name": "IndiaRestros",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "www.openbrewerydb.org",
+  "url": "https://www.openbrewerydb.org",
+  "name": "Open Brewery DB",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "world.openfoodfacts.org",
+  "url": "https://world.openfoodfacts.org/data",
+  "name": "Open Food Facts",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "www.prijsprofeet.nl",
+  "url": "https://www.prijsprofeet.nl/api",
+  "name": "PrijsProfeet",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "punkapi.com",
+  "url": "https://punkapi.com/",
+  "name": "PunkAPI",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "racion.app",
+  "url": "https://racion.app/developers",
+  "name": "Racion",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "rustybeer.herokuapp.com",
+  "url": "https://rustybeer.herokuapp.com/",
+  "name": "Rustybeer",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "whiskyhunter.net",
+  "url": "https://whiskyhunter.net/api/",
+  "name": "WhiskyHunter",
+  "category": "Food & Drink"
+ },
+ {
+  "host": "amiiboapi.com",
+  "url": "https://amiiboapi.com/",
+  "name": "AmiiboAPI",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "api.astroworldmc.com",
+  "url": "https://api.astroworldmc.com",
+  "name": "Astroworld",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "boardgamegeek.com",
+  "url": "https://boardgamegeek.com/wiki/page/BGG_XML_API2",
+  "name": "Board Game Geek",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "www.bugsnaxapi.com",
+  "url": "https://www.bugsnaxapi.com/",
+  "name": "Bugsnax",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "callofdutymobile.vercel.app",
+  "url": "https://callofdutymobile.vercel.app/",
+  "name": "Call of Duty Mobile",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "cardzmarketcap.com",
+  "url": "https://cardzmarketcap.com/data",
+  "name": "CardZ Marketcap",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "www.cheapshark.com",
+  "url": "https://www.cheapshark.com/api",
+  "name": "CheapShark",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "www.chess.com",
+  "url": "https://www.chess.com/news/view/published-data-api",
+  "name": "Chess.com",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "comicvine.gamespot.com",
+  "url": "https://comicvine.gamespot.com/api/documentation",
+  "name": "Comic Vine",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "crafatar.com",
+  "url": "https://crafatar.com",
+  "name": "Crafatar",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "crossuniverse.psychpsyo.com",
+  "url": "https://crossuniverse.psychpsyo.com/apiDocs.html",
+  "name": "Cross Universe",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "cubeyay.com",
+  "url": "https://cubeyay.com/cube-solver-api/",
+  "name": "Cubeyay",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "digimon-api.vercel.app",
+  "url": "https://digimon-api.vercel.app/",
+  "name": "Digimon Information",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "documenter.getpostman.com",
+  "url": "https://documenter.getpostman.com/view/14059948/TzecB4fH",
+  "name": "Digimon TCG",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "disneyapi.dev",
+  "url": "https://disneyapi.dev",
+  "name": "Disney",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "dotasense.com",
+  "url": "https://dotasense.com/cheat-sheet#timing-api",
+  "name": "DotaSense Timings",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "open5e.com",
+  "url": "https://open5e.com/",
+  "name": "Dungeons and Dragons (Alternate)",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "ffxivcollect.com",
+  "url": "https://ffxivcollect.com/",
+  "name": "FFXIV Collect",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "www.easports.com",
+  "url": "https://www.easports.com/fifa/ultimate-team/api/fut/item",
+  "name": "FIFA Ultimate Team",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "xivapi.com",
+  "url": "https://xivapi.com/",
+  "name": "Final Fantasy XIV",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "docs.forza-api.tk",
+  "url": "https://docs.forza-api.tk",
+  "name": "Forza",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "www.freetogame.com",
+  "url": "https://www.freetogame.com/api-doc",
+  "name": "FreeToGame",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "asli-fun-fact-api.herokuapp.com",
+  "url": "https://asli-fun-fact-api.herokuapp.com/",
+  "name": "Fun Facts",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "api.funtranslations.com",
+  "url": "https://api.funtranslations.com/",
+  "name": "FunTranslations",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "www.gamerpower.com",
+  "url": "https://www.gamerpower.com/api-read",
+  "name": "GamerPower",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "gdbrowser.com",
+  "url": "https://gdbrowser.com/api",
+  "name": "GDBrowser",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "genshin.dev",
+  "url": "https://genshin.dev",
+  "name": "Genshin Impact",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "gzw-data.vercel.app",
+  "url": "https://gzw-data.vercel.app/docs/",
+  "name": "GZW Data",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "hytale-api.com",
+  "url": "https://hytale-api.com/",
+  "name": "Hytale",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "sv443.net",
+  "url": "https://sv443.net/jokeapi/v2/",
+  "name": "JokeAPI",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "api.mcsrvstat.us",
+  "url": "https://api.mcsrvstat.us",
+  "name": "Minecraft Server Status",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "www.mmobomb.com",
+  "url": "https://www.mmobomb.com/api",
+  "name": "MMO Games",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "docs.mhw-db.com",
+  "url": "https://docs.mhw-db.com/",
+  "name": "Monster Hunter World",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "opentdb.com",
+  "url": "https://opentdb.com/api_config.php",
+  "name": "Open Trivia",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "playerdb.co",
+  "url": "https://playerdb.co/",
+  "name": "PlayerDB",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "pokeapi.co",
+  "url": "https://pokeapi.co",
+  "name": "Pokéapi",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "pokemontcg.io",
+  "url": "https://pokemontcg.io",
+  "name": "Pokémon TCG",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "msikma.github.io",
+  "url": "https://msikma.github.io/pokesprite/",
+  "name": "PokéSprite",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "psychonauts-api.netlify.app",
+  "url": "https://psychonauts-api.netlify.app/",
+  "name": "Psychonauts",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "raider.io",
+  "url": "https://raider.io/api",
+  "name": "Raider",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "rblxdb.com",
+  "url": "https://rblxdb.com/developers",
+  "name": "Rblxdb",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "rickandmortyapi.com",
+  "url": "https://rickandmortyapi.com",
+  "name": "Rick and Morty",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "rowatcher.com",
+  "url": "https://rowatcher.com/docs/api",
+  "name": "RoWatcher",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "runescape.wiki",
+  "url": "https://runescape.wiki/w/Application_programming_interface",
+  "name": "RuneScape",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "scryfall.com",
+  "url": "https://scryfall.com/docs/api",
+  "name": "Scryfall",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "mineseedfinder.vercel.app",
+  "url": "https://mineseedfinder.vercel.app/seedfinder",
+  "name": "SeedFinder",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "socialcasinoindex.com",
+  "url": "https://socialcasinoindex.com/data/",
+  "name": "Social Casino Index",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "www.sudoku100.com",
+  "url": "https://www.sudoku100.com/api",
+  "name": "Sudoku100",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "steamgpt.net",
+  "url": "https://steamgpt.net",
+  "name": "SteamGPT",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "superduperbundle.com",
+  "url": "https://superduperbundle.com/tools/api/",
+  "name": "SuperDuperBundle",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "tcgdex.dev",
+  "url": "https://tcgdex.dev/",
+  "name": "TCGdex",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "tetr.io",
+  "url": "https://tetr.io/about/api/",
+  "name": "TETR.IO",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "docs.theboardgamedb.com",
+  "url": "https://docs.theboardgamedb.com/",
+  "name": "The Board Game Database",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "tickermint.cards",
+  "url": "https://tickermint.cards/developers",
+  "name": "TickerMint",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "www.tronalddump.io",
+  "url": "https://www.tronalddump.io/",
+  "name": "Tronald Dump",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "unicum.gg",
+  "url": "https://unicum.gg/docs",
+  "name": "Unicum",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "universalis.app",
+  "url": "https://universalis.app/docs/index.html",
+  "name": "Universalis",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "valorant-api.com",
+  "url": "https://valorant-api.com",
+  "name": "Valorant (non-official)",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "api.wfstats.cf",
+  "url": "https://api.wfstats.cf",
+  "name": "Warface (non-official)",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "worththerip.com",
+  "url": "https://worththerip.com/api/",
+  "name": "Worth the Rip",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "xkcd.com",
+  "url": "https://xkcd.com/json.html",
+  "name": "xkcd",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "db.ygoprodeck.com",
+  "url": "https://db.ygoprodeck.com/api-guide/",
+  "name": "Yu-Gi-Oh!",
+  "category": "Games & Comics"
+ },
+ {
+  "host": "17nas.com",
+  "url": "https://17nas.com",
+  "name": "17NAS",
+  "category": "Geocoding"
+ },
+ {
+  "host": "adresse.data.gouv.fr",
+  "url": "https://adresse.data.gouv.fr",
+  "name": "adresse.data.gouv.fr",
+  "category": "Geocoding"
+ },
+ {
+  "host": "sys.airtel.lv",
+  "url": "https://sys.airtel.lv/ip2country/1.1.1.1/?full=true",
+  "name": "Airtel IP",
+  "category": "Geocoding"
+ },
+ {
+  "host": "bdapis.com",
+  "url": "https://bdapis.com/",
+  "name": "BdAPIs",
+  "category": "Geocoding"
+ },
+ {
+  "host": "www.getthedata.com",
+  "url": "https://www.getthedata.com/bng2latlong",
+  "name": "bng2latlong",
+  "category": "Geocoding"
+ },
+ {
+  "host": "gis.ducks.org",
+  "url": "https://gis.ducks.org/datasets/du-university-chapters/api",
+  "name": "Ducks Unlimited",
+  "category": "Geocoding"
+ },
+ {
+  "host": "api.gouv.fr",
+  "url": "https://api.gouv.fr/api/geoapi.html",
+  "name": "GeoApi",
+  "category": "Geocoding"
+ },
+ {
+  "host": "geocode.xyz",
+  "url": "https://geocode.xyz/api",
+  "name": "Geocode.xyz",
+  "category": "Geocoding"
+ },
+ {
+  "host": "geodata.gov.gr",
+  "url": "https://geodata.gov.gr/en/",
+  "name": "Geodata.gov.gr",
+  "category": "Geocoding"
+ },
+ {
+  "host": "geographql.netlify.app",
+  "url": "https://geographql.netlify.app",
+  "name": "GeographQL",
+  "category": "Geocoding"
+ },
+ {
+  "host": "www.geojs.io",
+  "url": "https://www.geojs.io/",
+  "name": "GeoJS",
+  "category": "Geocoding"
+ },
+ {
+  "host": "geokeo.com",
+  "url": "https://geokeo.com",
+  "name": "Geokeo",
+  "category": "Geocoding"
+ },
+ {
+  "host": "www.geoplugin.com",
+  "url": "https://www.geoplugin.com",
+  "name": "geoPlugin",
+  "category": "Geocoding"
+ },
+ {
+  "host": "fourtonfish.com",
+  "url": "https://fourtonfish.com/project/hellosalut-api/",
+  "name": "HelloSalut",
+  "category": "Geocoding"
+ },
+ {
+  "host": "geodata.gov.hk",
+  "url": "https://geodata.gov.hk/gs/",
+  "name": "Hong Kong GeoData Store",
+  "category": "Geocoding"
+ },
+ {
+  "host": "servicodados.ibge.gov.br",
+  "url": "https://servicodados.ibge.gov.br/api/docs/",
+  "name": "IBGE",
+  "category": "Geocoding"
+ },
+ {
+  "host": "ip2country.info",
+  "url": "https://ip2country.info",
+  "name": "IP 2 Country",
+  "category": "Geocoding"
+ },
+ {
+  "host": "www.ipvigilante.com",
+  "url": "https://www.ipvigilante.com/",
+  "name": "IP Vigilante",
+  "category": "Geocoding"
+ },
+ {
+  "host": "ip99.com",
+  "url": "https://ip99.com/api",
+  "name": "IP99",
+  "category": "Geocoding"
+ },
+ {
+  "host": "ipapi.co",
+  "url": "https://ipapi.co/api/#introduction",
+  "name": "ipapi.co",
+  "category": "Geocoding"
+ },
+ {
+  "host": "www.ipdatum.com",
+  "url": "https://www.ipdatum.com/docs",
+  "name": "IPDatum",
+  "category": "Geocoding"
+ },
+ {
+  "host": "api.techniknews.net",
+  "url": "https://api.techniknews.net/ipgeo/",
+  "name": "IPGEO",
+  "category": "Geocoding"
+ },
+ {
+  "host": "ipgeolocationapi.io",
+  "url": "https://ipgeolocationapi.io/docs",
+  "name": "ipgeolocationapi",
+  "category": "Geocoding"
+ },
+ {
+  "host": "ipkit.dev",
+  "url": "https://ipkit.dev/docs",
+  "name": "IPKit",
+  "category": "Geocoding"
+ },
+ {
+  "host": "ipsnapshot.com",
+  "url": "https://ipsnapshot.com/ip-lookup-api",
+  "name": "IPSnapshot",
+  "category": "Geocoding"
+ },
+ {
+  "host": "ipwhois.io",
+  "url": "https://ipwhois.io/documentation",
+  "name": "ipwhois",
+  "category": "Geocoding"
+ },
+ {
+  "host": "japan-places.local-connect-design.trade",
+  "url": "https://japan-places.local-connect-design.trade/",
+  "name": "Japan Places",
+  "category": "Geocoding"
+ },
+ {
+  "host": "www.latlng.work",
+  "url": "https://www.latlng.work/docs",
+  "name": "LatLng",
+  "category": "Geocoding"
+ },
+ {
+  "host": "moradas.dev",
+  "url": "https://moradas.dev/docs",
+  "name": "Moradas",
+  "category": "Geocoding"
+ },
+ {
+  "host": "mypincode.live",
+  "url": "https://mypincode.live",
+  "name": "MyPincode",
+  "category": "Geocoding"
+ },
+ {
+  "host": "nominatim.org",
+  "url": "https://nominatim.org/release-docs/latest/api/Overview/",
+  "name": "Nominatim",
+  "category": "Geocoding"
+ },
+ {
+  "host": "onwater.io",
+  "url": "https://onwater.io/",
+  "name": "OnWater",
+  "category": "Geocoding"
+ },
+ {
+  "host": "www.opentopodata.org",
+  "url": "https://www.opentopodata.org",
+  "name": "Open Topo Data",
+  "category": "Geocoding"
+ },
+ {
+  "host": "pinballmap.com",
+  "url": "https://pinballmap.com/api/v1/docs",
+  "name": "Pinball Map",
+  "category": "Geocoding"
+ },
+ {
+  "host": "pontofato.com",
+  "url": "https://pontofato.com/api/",
+  "name": "PontoFato",
+  "category": "Geocoding"
+ },
+ {
+  "host": "postalcodecheck.com",
+  "url": "https://postalcodecheck.com/postal-code-api",
+  "name": "PostalCodeCheck",
+  "category": "Geocoding"
+ },
+ {
+  "host": "postalcr.dev",
+  "url": "https://postalcr.dev/en/api/",
+  "name": "PostalCR",
+  "category": "Geocoding"
+ },
+ {
+  "host": "postali.app",
+  "url": "https://postali.app/api",
+  "name": "Postali",
+  "category": "Geocoding"
+ },
+ {
+  "host": "postcodes.io",
+  "url": "https://postcodes.io",
+  "name": "Postcodes.io",
+  "category": "Geocoding"
+ },
+ {
+  "host": "postalcodes.info",
+  "url": "https://postalcodes.info/api",
+  "name": "PostalCodes",
+  "category": "Geocoding"
+ },
+ {
+  "host": "terrabrasilis.dpi.inpe.br",
+  "url": "https://terrabrasilis.dpi.inpe.br/queimadas/portal/",
+  "name": "Queimadas INPE",
+  "category": "Geocoding"
+ },
+ {
+  "host": "restcountries.com",
+  "url": "https://restcountries.com",
+  "name": "REST Countries",
+  "category": "Geocoding"
+ },
+ {
+  "host": "rapidapi.com",
+  "url": "https://rapidapi.com/victorkarangwa4/api/rwanda",
+  "name": "Rwanda Locations",
+  "category": "Geocoding"
+ },
+ {
+  "host": "searchpincode.in",
+  "url": "https://searchpincode.in/api",
+  "name": "SearchPinCode",
+  "category": "Geocoding"
+ },
+ {
+  "host": "www.unblockmaster.com",
+  "url": "https://www.unblockmaster.com/free-ip-api/",
+  "name": "Unblock Master IP",
+  "category": "Geocoding"
+ },
+ {
+  "host": "viacep.com.br",
+  "url": "https://viacep.com.br",
+  "name": "ViaCep",
+  "category": "Geocoding"
+ },
+ {
+  "host": "ziptasticapi.com",
+  "url": "https://ziptasticapi.com/",
+  "name": "Ziptastic",
+  "category": "Geocoding"
+ },
+ {
+  "host": "apikijangportal.bnm.gov.my",
+  "url": "https://apikijangportal.bnm.gov.my/",
+  "name": "Bank Negara Malaysia Open Data",
+  "category": "Government"
+ },
+ {
+  "host": "jaydemks.github.io",
+  "url": "https://jaydemks.github.io/bidledger/api.html",
+  "name": "Bidledger",
+  "category": "Government"
+ },
+ {
+  "host": "www.boe.es",
+  "url": "https://www.boe.es/datosabiertos/",
+  "name": "Boletín Oficial del Estado (BOE)",
+  "category": "Government"
+ },
+ {
+  "host": "brasilapi.com.br",
+  "url": "https://brasilapi.com.br/",
+  "name": "Brazil",
+  "category": "Government"
+ },
+ {
+  "host": "dadosabertos.bcb.gov.br",
+  "url": "https://dadosabertos.bcb.gov.br/",
+  "name": "Brazil Central Bank Open Data",
+  "category": "Government"
+ },
+ {
+  "host": "www.receitaws.com.br",
+  "url": "https://www.receitaws.com.br/",
+  "name": "Brazil Receita WS",
+  "category": "Government"
+ },
+ {
+  "host": "dadosabertos.camara.leg.br",
+  "url": "https://dadosabertos.camara.leg.br/swagger/api.html",
+  "name": "Brazilian Chamber of Deputies Open Data",
+  "category": "Government"
+ },
+ {
+  "host": "www.bls.gov",
+  "url": "https://www.bls.gov/developers/",
+  "name": "Bureau of Labor Statistics",
+  "category": "Government"
+ },
+ {
+  "host": "canadaservicemap.ca",
+  "url": "https://canadaservicemap.ca/developers",
+  "name": "Canada Service Map",
+  "category": "Government"
+ },
+ {
+  "host": "www.census.gov",
+  "url": "https://www.census.gov/data/developers/data-sets.html",
+  "name": "Census.gov",
+  "category": "Government"
+ },
+ {
+  "host": "daten.berlin.de",
+  "url": "https://daten.berlin.de/",
+  "name": "City, Berlin",
+  "category": "Government"
+ },
+ {
+  "host": "ckan.multimediagdansk.pl",
+  "url": "https://ckan.multimediagdansk.pl/en",
+  "name": "City, Gdańsk",
+  "category": "Government"
+ },
+ {
+  "host": "hri.fi",
+  "url": "https://hri.fi/en_gb/",
+  "name": "City, Helsinki",
+  "category": "Government"
+ },
+ {
+  "host": "opendata.city-adm.lviv.ua",
+  "url": "https://opendata.city-adm.lviv.ua/",
+  "name": "City, Lviv",
+  "category": "Government"
+ },
+ {
+  "host": "opendata.cityofnewyork.us",
+  "url": "https://opendata.cityofnewyork.us/",
+  "name": "City, New York Open Data",
+  "category": "Government"
+ },
+ {
+  "host": "open.toronto.ca",
+  "url": "https://open.toronto.ca/",
+  "name": "City, Toronto Open Data",
+  "category": "Government"
+ },
+ {
+  "host": "data.colorado.gov",
+  "url": "https://data.colorado.gov/",
+  "name": "Colorado Information Marketplace",
+  "category": "Government"
+ },
+ {
+  "host": "contaclt.com",
+  "url": "https://contaclt.com/dados/api/",
+  "name": "ContaCLT",
+  "category": "Government"
+ },
+ {
+  "host": "datausa.io",
+  "url": "https://datausa.io/about/api/",
+  "name": "Data USA",
+  "category": "Government"
+ },
+ {
+  "host": "editalmd.com",
+  "url": "https://editalmd.com/api/",
+  "name": "EditalMD",
+  "category": "Government"
+ },
+ {
+  "host": "election.org",
+  "url": "https://election.org/data/api",
+  "name": "Election",
+  "category": "Government"
+ },
+ {
+  "host": "www.epa.gov",
+  "url": "https://www.epa.gov/developers/data-data-products#apis",
+  "name": "EPA",
+  "category": "Government"
+ },
+ {
+  "host": "www.fbi.gov",
+  "url": "https://www.fbi.gov/wanted/api",
+  "name": "FBI Wanted",
+  "category": "Government"
+ },
+ {
+  "host": "www.federalregister.gov",
+  "url": "https://www.federalregister.gov/reader-aids/developer-resources/rest-api",
+  "name": "Federal Register",
+  "category": "Government"
+ },
+ {
+  "host": "india-gi-tags-api.vercel.app",
+  "url": "https://india-gi-tags-api.vercel.app/docs",
+  "name": "India GI Tags",
+  "category": "Government"
+ },
+ {
+  "host": "india-lgd-index-api.vercel.app",
+  "url": "https://india-lgd-index-api.vercel.app/docs",
+  "name": "India LGD Index",
+  "category": "Government"
+ },
+ {
+  "host": "mandi-api.vercel.app",
+  "url": "https://mandi-api.vercel.app/docs",
+  "name": "Indian Mandi Prices",
+  "category": "Government"
+ },
+ {
+  "host": "msp-benchmarks-api.vercel.app",
+  "url": "https://msp-benchmarks-api.vercel.app/docs",
+  "name": "Indian MSP Benchmarks",
+  "category": "Government"
+ },
+ {
+  "host": "indianpincode.com",
+  "url": "https://indianpincode.com/",
+  "name": "Indian Pincode",
+  "category": "Government"
+ },
+ {
+  "host": "interpol.api.bund.dev",
+  "url": "https://interpol.api.bund.dev/",
+  "name": "Interpol Red Notices",
+  "category": "Government"
+ },
+ {
+  "host": "data.ibb.gov.tr",
+  "url": "https://data.ibb.gov.tr",
+  "name": "Istanbul (İBB) Open Data",
+  "category": "Government"
+ },
+ {
+  "host": "keyset.cloud",
+  "url": "https://keyset.cloud/kurtaxe/api/",
+  "name": "Kurtaxe",
+  "category": "Government"
+ },
+ {
+  "host": "localgov.jp",
+  "url": "https://localgov.jp/",
+  "name": "LocalGov.jp",
+  "category": "Government"
+ },
+ {
+  "host": "loupe.legal",
+  "url": "https://loupe.legal/data#agents",
+  "name": "Loupe",
+  "category": "Government"
+ },
+ {
+  "host": "morvs.ai",
+  "url": "https://morvs.ai/api/",
+  "name": "MORVS",
+  "category": "Government"
+ },
+ {
+  "host": "neotimo.com",
+  "url": "https://neotimo.com/annuaire-dgfip",
+  "name": "Neotimo DGFiP Mirror",
+  "category": "Government"
+ },
+ {
+  "host": "recht.nulegal.eu",
+  "url": "https://recht.nulegal.eu/developers",
+  "name": "nu:legal Deutsches Recht",
+  "category": "Government"
+ },
+ {
+  "host": "api-publica.obrasgov.gestao.gov.br",
+  "url": "https://api-publica.obrasgov.gestao.gov.br/obras/docs",
+  "name": "Obrasgov",
+  "category": "Government"
+ },
+ {
+  "host": "www.data.act.gov.au",
+  "url": "https://www.data.act.gov.au/",
+  "name": "Open Government, ACT",
+  "category": "Government"
+ },
+ {
+  "host": "datos.gob.ar",
+  "url": "https://datos.gob.ar/",
+  "name": "Open Government, Argentina",
+  "category": "Government"
+ },
+ {
+  "host": "www.data.gov.au",
+  "url": "https://www.data.gov.au/",
+  "name": "Open Government, Australia",
+  "category": "Government"
+ },
+ {
+  "host": "www.data.gv.at",
+  "url": "https://www.data.gv.at/",
+  "name": "Open Government, Austria",
+  "category": "Government"
+ },
+ {
+  "host": "data.gov.be",
+  "url": "https://data.gov.be/",
+  "name": "Open Government, Belgium",
+  "category": "Government"
+ },
+ {
+  "host": "data.gov.cy",
+  "url": "https://data.gov.cy/?language=en",
+  "name": "Open Government, Cyprus",
+  "category": "Government"
+ },
+ {
+  "host": "data.gov.cz",
+  "url": "https://data.gov.cz/english/",
+  "name": "Open Government, Czech Republic",
+  "category": "Government"
+ },
+ {
+  "host": "www.opendata.dk",
+  "url": "https://www.opendata.dk/",
+  "name": "Open Government, Denmark",
+  "category": "Government"
+ },
+ {
+  "host": "www.avoindata.fi",
+  "url": "https://www.avoindata.fi/en",
+  "name": "Open Government, Finland",
+  "category": "Government"
+ },
+ {
+  "host": "www.govdata.de",
+  "url": "https://www.govdata.de/daten/-/details/govdata-metadatenkatalog",
+  "name": "Open Government, Germany",
+  "category": "Government"
+ },
+ {
+  "host": "data.go.id",
+  "url": "https://data.go.id/",
+  "name": "Open Government, Indonesia",
+  "category": "Government"
+ },
+ {
+  "host": "data.gov.ie",
+  "url": "https://data.gov.ie/pages/developers",
+  "name": "Open Government, Ireland",
+  "category": "Government"
+ },
+ {
+  "host": "www.dati.gov.it",
+  "url": "https://www.dati.gov.it/",
+  "name": "Open Government, Italy",
+  "category": "Government"
+ },
+ {
+  "host": "data.gov.lt",
+  "url": "https://data.gov.lt/public/api/1",
+  "name": "Open Government, Lithuania",
+  "category": "Government"
+ },
+ {
+  "host": "www.inegi.org.mx",
+  "url": "https://www.inegi.org.mx/datos/",
+  "name": "Open Government, Mexico",
+  "category": "Government"
+ },
+ {
+  "host": "datos.gob.mx",
+  "url": "https://datos.gob.mx/",
+  "name": "Open Government, Mexico",
+  "category": "Government"
+ },
+ {
+  "host": "data.overheid.nl",
+  "url": "https://data.overheid.nl/en/ondersteuning/data-publiceren/api",
+  "name": "Open Government, Netherlands",
+  "category": "Government"
+ },
+ {
+  "host": "www.data.govt.nz",
+  "url": "https://www.data.govt.nz/",
+  "name": "Open Government, New Zealand",
+  "category": "Government"
+ },
+ {
+  "host": "data.norge.no",
+  "url": "https://data.norge.no/dataservices",
+  "name": "Open Government, Norway",
+  "category": "Government"
+ },
+ {
+  "host": "www.datosabiertos.gob.pe",
+  "url": "https://www.datosabiertos.gob.pe/",
+  "name": "Open Government, Peru",
+  "category": "Government"
+ },
+ {
+  "host": "dane.gov.pl",
+  "url": "https://dane.gov.pl/en",
+  "name": "Open Government, Poland",
+  "category": "Government"
+ },
+ {
+  "host": "dados.gov.pt",
+  "url": "https://dados.gov.pt/en/recursos/desenvolvimento/referencia-api",
+  "name": "Open Government, Portugal",
+  "category": "Government"
+ },
+ {
+  "host": "www.data.qld.gov.au",
+  "url": "https://www.data.qld.gov.au/",
+  "name": "Open Government, Queensland Government",
+  "category": "Government"
+ },
+ {
+  "host": "data.gov.sa",
+  "url": "https://data.gov.sa",
+  "name": "Open Government, Saudi Arabia",
+  "category": "Government"
+ },
+ {
+  "host": "data.gov.sg",
+  "url": "https://data.gov.sg/",
+  "name": "Open Government, Singapore",
+  "category": "Government"
+ },
+ {
+  "host": "data.gov.sk",
+  "url": "https://data.gov.sk/en/",
+  "name": "Open Government, Slovakia",
+  "category": "Government"
+ },
+ {
+  "host": "podatki.gov.si",
+  "url": "https://podatki.gov.si/",
+  "name": "Open Government, Slovenia",
+  "category": "Government"
+ },
+ {
+  "host": "data.sa.gov.au",
+  "url": "https://data.sa.gov.au/",
+  "name": "Open Government, South Australian Government",
+  "category": "Government"
+ },
+ {
+  "host": "datos.gob.es",
+  "url": "https://datos.gob.es/en",
+  "name": "Open Government, Spain",
+  "category": "Government"
+ },
+ {
+  "host": "www.dataportal.se",
+  "url": "https://www.dataportal.se/en/dataservice/91_29789/api-for-the-statistical-database",
+  "name": "Open Government, Sweden",
+  "category": "Government"
+ },
+ {
+  "host": "handbook.opendata.swiss",
+  "url": "https://handbook.opendata.swiss/de/content/nutzen/api-nutzen.html",
+  "name": "Open Government, Switzerland",
+  "category": "Government"
+ },
+ {
+  "host": "data.gov.tw",
+  "url": "https://data.gov.tw/",
+  "name": "Open Government, Taiwan",
+  "category": "Government"
+ },
+ {
+  "host": "data.gov.uk",
+  "url": "https://data.gov.uk/",
+  "name": "Open Government, UK",
+  "category": "Government"
+ },
+ {
+  "host": "www.data.gov",
+  "url": "https://www.data.gov/",
+  "name": "Open Government, USA",
+  "category": "Government"
+ },
+ {
+  "host": "www.data.vic.gov.au",
+  "url": "https://www.data.vic.gov.au/",
+  "name": "Open Government, Victoria State Government",
+  "category": "Government"
+ },
+ {
+  "host": "data.wa.gov.au",
+  "url": "https://data.wa.gov.au/",
+  "name": "Open Government, West Australia",
+  "category": "Government"
+ },
+ {
+  "host": "api.whenisthenextboardexam.com",
+  "url": "https://api.whenisthenextboardexam.com/docs/",
+  "name": "PRC Exam Schedule",
+  "category": "Government"
+ },
+ {
+  "host": "probativegrowth.com",
+  "url": "https://probativegrowth.com/resources/rules-api/",
+  "name": "Probative Legal Marketing Data",
+  "category": "Government"
+ },
+ {
+  "host": "radar-cnpj.com",
+  "url": "https://radar-cnpj.com/api/",
+  "name": "Radar CNPJ",
+  "category": "Government"
+ },
+ {
+  "host": "represent.opennorth.ca",
+  "url": "https://represent.opennorth.ca/",
+  "name": "Represent by Open North",
+  "category": "Government"
+ },
+ {
+  "host": "righttodisconnect.jdries.nl",
+  "url": "https://righttodisconnect.jdries.nl/api/",
+  "name": "Right to Disconnect",
+  "category": "Government"
+ },
+ {
+  "host": "stxai.app",
+  "url": "https://stxai.app/developers",
+  "name": "ShelfWatch CPSC Recalls",
+  "category": "Government"
+ },
+ {
+  "host": "api.spatialindia.com",
+  "url": "https://api.spatialindia.com",
+  "name": "Spatial India",
+  "category": "Government"
+ },
+ {
+  "host": "api.tollmint.com",
+  "url": "https://api.tollmint.com",
+  "name": "Tollmint",
+  "category": "Government"
+ },
+ {
+  "host": "uk-legal-changes.pages.dev",
+  "url": "https://uk-legal-changes.pages.dev/docs",
+  "name": "UK Legislation Changes",
+  "category": "Government"
+ },
+ {
+  "host": "tools.gptshopltd.com",
+  "url": "https://tools.gptshopltd.com/api/uk-tenders/",
+  "name": "UK Public Tenders by Trade",
+  "category": "Government"
+ },
+ {
+  "host": "us-per-diem-api.narwhalapis.workers.dev",
+  "url": "https://us-per-diem-api.narwhalapis.workers.dev",
+  "name": "US Per Diem",
+  "category": "Government"
+ },
+ {
+  "host": "api.usaspending.gov",
+  "url": "https://api.usaspending.gov/",
+  "name": "USAspending.gov",
+  "category": "Government"
+ },
+ {
+  "host": "vergabeweiser.de",
+  "url": "https://vergabeweiser.de/api",
+  "name": "Vergabeweiser",
+  "category": "Government"
+ },
+ {
+  "host": "www.veridionmarkets.com",
+  "url": "https://www.veridionmarkets.com/data-api/docs",
+  "name": "Veridion",
+  "category": "Government"
+ },
+ {
+  "host": "wimberly.solutions",
+  "url": "https://wimberly.solutions/api/free-sanctions-check/",
+  "name": "Vett",
+  "category": "Government"
+ },
+ {
+  "host": "votepredictor.com",
+  "url": "https://votepredictor.com/developers",
+  "name": "VotePredictor",
+  "category": "Government"
+ },
+ {
+  "host": "yiminshuju.com",
+  "url": "https://yiminshuju.com/cite/",
+  "name": "YiminShuju Visa Bulletin",
+  "category": "Government"
+ },
+ {
+  "host": "pipedream.com",
+  "url": "https://pipedream.com/@pravin/http-api-for-latest-wuhan-coronavirus-data-2019-ncov-p_G6CLVM/readme",
+  "name": "Coronavirus",
+  "category": "Health"
+ },
+ {
+  "host": "coronavirus.data.gov.uk",
+  "url": "https://coronavirus.data.gov.uk/details/developers-guide",
+  "name": "Coronavirus in the UK",
+  "category": "Health"
+ },
+ {
+  "host": "covidtracking.com",
+  "url": "https://covidtracking.com/data/api/version-2",
+  "name": "Covid Tracking Project",
+  "category": "Health"
+ },
+ {
+  "host": "covid19api.com",
+  "url": "https://covid19api.com/",
+  "name": "Covid-19",
+  "category": "Health"
+ },
+ {
+  "host": "npgeo-corona-npgeo-de.hub.arcgis.com",
+  "url": "https://npgeo-corona-npgeo-de.hub.arcgis.com",
+  "name": "Covid-19 Datenhub",
+  "category": "Health"
+ },
+ {
+  "host": "covidtracker.bsg.ox.ac.uk",
+  "url": "https://covidtracker.bsg.ox.ac.uk",
+  "name": "Covid-19 Government Response",
+  "category": "Health"
+ },
+ {
+  "host": "data.covid19india.org",
+  "url": "https://data.covid19india.org/",
+  "name": "Covid-19 India",
+  "category": "Health"
+ },
+ {
+  "host": "nuttaphat.com",
+  "url": "https://nuttaphat.com/covid19-api/",
+  "name": "Covid-19 JHU CSSE",
+  "category": "Health"
+ },
+ {
+  "host": "api.covid19tracker.ca",
+  "url": "https://api.covid19tracker.ca/docs/1.0/overview",
+  "name": "COVID-19 Tracker Canada",
+  "category": "Health"
+ },
+ {
+  "host": "www.hpb.health.gov.lk",
+  "url": "https://www.hpb.health.gov.lk/en/api-documentation",
+  "name": "COVID-19 Tracker Sri Lanka",
+  "category": "Health"
+ },
+ {
+  "host": "data.covid19.go.id",
+  "url": "https://data.covid19.go.id/public/api/prov.json",
+  "name": "COVID-ID",
+  "category": "Health"
+ },
+ {
+  "host": "dailymed.nlm.nih.gov",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm",
+  "name": "DailyMed",
+  "category": "Health"
+ },
+ {
+  "host": "covid-19.dataflowkit.com",
+  "url": "https://covid-19.dataflowkit.com",
+  "name": "Dataflow Kit COVID-19",
+  "category": "Health"
+ },
+ {
+  "host": "deepdna.ai",
+  "url": "https://deepdna.ai/docs/",
+  "name": "DeepDNA",
+  "category": "Health"
+ },
+ {
+  "host": "fertilityclinics.fyi",
+  "url": "https://fertilityclinics.fyi/developers",
+  "name": "FertilityClinics",
+  "category": "Health"
+ },
+ {
+  "host": "findsaunaplunge.com",
+  "url": "https://findsaunaplunge.com/api/",
+  "name": "FindSaunaPlunge",
+  "category": "Health"
+ },
+ {
+  "host": "www.healthcare.gov",
+  "url": "https://www.healthcare.gov/developers/",
+  "name": "Healthcare.gov",
+  "category": "Health"
+ },
+ {
+  "host": "data.humdata.org",
+  "url": "https://data.humdata.org/",
+  "name": "Humanitarian Data Exchange",
+  "category": "Health"
+ },
+ {
+  "host": "cov-spectrum.ethz.ch",
+  "url": "https://cov-spectrum.ethz.ch/public",
+  "name": "LAPIS",
+  "category": "Health"
+ },
+ {
+  "host": "longevityworldcup.com",
+  "url": "https://longevityworldcup.com/api/data/athletes",
+  "name": "Longevity World Cup",
+  "category": "Health"
+ },
+ {
+  "host": "medlineplus.gov",
+  "url": "https://medlineplus.gov/about/developers/geneticsdatafilesapi/",
+  "name": "MedlinePlus Genetics",
+  "category": "Health"
+ },
+ {
+  "host": "npiregistry.cms.hhs.gov",
+  "url": "https://npiregistry.cms.hhs.gov/registry/help-api",
+  "name": "NPPES",
+  "category": "Health"
+ },
+ {
+  "host": "www.opendata.nhs.scot",
+  "url": "https://www.opendata.nhs.scot",
+  "name": "Open Data NHS Scotland",
+  "category": "Health"
+ },
+ {
+  "host": "disease.sh",
+  "url": "https://disease.sh/",
+  "name": "Open Disease",
+  "category": "Health"
+ },
+ {
+  "host": "platform-docs.opentargets.org",
+  "url": "https://platform-docs.opentargets.org/",
+  "name": "Open Targets",
+  "category": "Health"
+ },
+ {
+  "host": "peptidelibrary.app",
+  "url": "https://peptidelibrary.app/developers/docs",
+  "name": "Peptide Library",
+  "category": "Health"
+ },
+ {
+  "host": "quarantine.country",
+  "url": "https://quarantine.country/coronavirus/api/",
+  "name": "Quarantine",
+  "category": "Health"
+ },
+ {
+  "host": "lhncbc.nlm.nih.gov",
+  "url": "https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html",
+  "name": "RxNorm",
+  "category": "Health"
+ },
+ {
+  "host": "api.theholisticcare.com",
+  "url": "https://api.theholisticcare.com/docs",
+  "name": "THC Open Mindfulness Resources",
+  "category": "Health"
+ },
+ {
+  "host": "sante.handled.tools",
+  "url": "https://sante.handled.tools/api",
+  "name": "Urgences Québec",
+  "category": "Health"
+ },
+ {
+  "host": "aitrainer.work",
+  "url": "https://aitrainer.work/open-data#api",
+  "name": "AI Trainer Work",
+  "category": "Jobs"
+ },
+ {
+  "host": "curatorsearch.com",
+  "url": "https://curatorsearch.com/developers",
+  "name": "CuratorSearch",
+  "category": "Jobs"
+ },
+ {
+  "host": "devitjobs.uk",
+  "url": "https://devitjobs.uk/job_feed.xml",
+  "name": "DevITjobs UK",
+  "category": "Jobs"
+ },
+ {
+  "host": "freehire.dev",
+  "url": "https://freehire.dev/docs/api",
+  "name": "freehire",
+  "category": "Jobs"
+ },
+ {
+  "host": "graphql.jobs",
+  "url": "https://graphql.jobs/docs/api/",
+  "name": "GraphQL Jobs",
+  "category": "Jobs"
+ },
+ {
+  "host": "jobsbylevel.com",
+  "url": "https://jobsbylevel.com/developers",
+  "name": "Level",
+  "category": "Jobs"
+ },
+ {
+  "host": "musedin.com",
+  "url": "https://musedin.com/docs",
+  "name": "MusedIn",
+  "category": "Jobs"
+ },
+ {
+  "host": "presentofai.com",
+  "url": "https://presentofai.com/developers",
+  "name": "Present of AI",
+  "category": "Jobs"
+ },
+ {
+  "host": "remoteok.com",
+  "url": "https://remoteok.com/api",
+  "name": "RemoteOK",
+  "category": "Jobs"
+ },
+ {
+  "host": "techrole.ru",
+  "url": "https://techrole.ru/open-data-daily",
+  "name": "TechRole Index",
+  "category": "Jobs"
+ },
+ {
+  "host": "tryhired.co",
+  "url": "https://tryhired.co/data/#api",
+  "name": "TryHired",
+  "category": "Jobs"
+ },
+ {
+  "host": "www.workingstudentjobs.de",
+  "url": "https://www.workingstudentjobs.de/developers",
+  "name": "Working Student Jobs",
+  "category": "Jobs"
+ },
+ {
+  "host": "yubhub.co",
+  "url": "https://yubhub.co/developers/api-reference/",
+  "name": "YubHub",
+  "category": "Jobs"
+ },
+ {
+  "host": "contextfetch.dev",
+  "url": "https://contextfetch.dev/docs",
+  "name": "ContextFetch",
+  "category": "Machine Learning"
+ },
+ {
+  "host": "www.deepcode.ai",
+  "url": "https://www.deepcode.ai",
+  "name": "Deepcode",
+  "category": "Machine Learning"
+ },
+ {
+  "host": "mydreamthreads.xyz",
+  "url": "https://mydreamthreads.xyz/dream-interpretation-api",
+  "name": "DreamThreads",
+  "category": "Machine Learning"
+ },
+ {
+  "host": "lacuna.mergeinc.workers.dev",
+  "url": "https://lacuna.mergeinc.workers.dev/agents.md",
+  "name": "Lacuna",
+  "category": "Machine Learning"
+ },
+ {
+  "host": "bytebrujo.github.io",
+  "url": "https://bytebrujo.github.io/modelfax/",
+  "name": "Modelfax",
+  "category": "Machine Learning"
+ },
+ {
+  "host": "www.nonobench.com",
+  "url": "https://www.nonobench.com/how-it-works",
+  "name": "Nonobench",
+  "category": "Machine Learning"
+ },
+ {
+  "host": "nothumansearch.ai",
+  "url": "https://nothumansearch.ai/openapi.yaml",
+  "name": "Not Human Search",
+  "category": "Machine Learning"
+ },
+ {
+  "host": "openvisionapi.com",
+  "url": "https://openvisionapi.com",
+  "name": "OpenVisionAPI",
+  "category": "Machine Learning"
+ },
+ {
+  "host": "quelllm.fr",
+  "url": "https://quelllm.fr/api/",
+  "name": "QuelLLM",
+  "category": "Machine Learning"
+ },
+ {
+  "host": "statlyte.com",
+  "url": "https://statlyte.com/api",
+  "name": "Statlyte",
+  "category": "Machine Learning"
+ },
+ {
+  "host": "tensorfeed.ai",
+  "url": "https://tensorfeed.ai/developers",
+  "name": "TensorFeed",
+  "category": "Machine Learning"
+ },
+ {
+  "host": "app.swaggerhub.com",
+  "url": "https://app.swaggerhub.com/apis/Bandsintown/PublicAPI/3.0.0",
+  "name": "Bandsintown",
+  "category": "Music"
+ },
+ {
+  "host": "binaryjazz.us",
+  "url": "https://binaryjazz.us/genrenator-api/",
+  "name": "Genrenator",
+  "category": "Music"
+ },
+ {
+  "host": "affiliate.itunes.apple.com",
+  "url": "https://affiliate.itunes.apple.com/resources/documentation/itunes-store-web-service-search-api/",
+  "name": "iTunes Search",
+  "category": "Music"
+ },
+ {
+  "host": "listenbrainz.readthedocs.io",
+  "url": "https://listenbrainz.readthedocs.io/en/latest/users/api/index.html",
+  "name": "ListenBrainz",
+  "category": "Music"
+ },
+ {
+  "host": "lyricsovh.docs.apiary.io",
+  "url": "https://lyricsovh.docs.apiary.io",
+  "name": "Lyrics.ovh",
+  "category": "Music"
+ },
+ {
+  "host": "lyricsfeast.com",
+  "url": "https://lyricsfeast.com/charts-api.html",
+  "name": "LyricsFeast Charts",
+  "category": "Music"
+ },
+ {
+  "host": "musicbrainz.org",
+  "url": "https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2",
+  "name": "MusicBrainz",
+  "category": "Music"
+ },
+ {
+  "host": "openwhyd.github.io",
+  "url": "https://openwhyd.github.io/openwhyd/API",
+  "name": "Openwhyd",
+  "category": "Music"
+ },
+ {
+  "host": "api.radio-browser.info",
+  "url": "https://api.radio-browser.info/",
+  "name": "Radio Browser",
+  "category": "Music"
+ },
+ {
+  "host": "www.songsterr.com",
+  "url": "https://www.songsterr.com/",
+  "name": "Songsterr",
+  "category": "Music"
+ },
+ {
+  "host": "www.datacubeai.space",
+  "url": "https://www.datacubeai.space/en/tools/ai-news-api",
+  "name": "DataCube AI",
+  "category": "News"
+ },
+ {
+  "host": "corona.dnsforfamily.com",
+  "url": "https://corona.dnsforfamily.com/api.txt",
+  "name": "Graphs for Coronavirus",
+  "category": "News"
+ },
+ {
+  "host": "noozra.com",
+  "url": "https://noozra.com/api",
+  "name": "Noozra",
+  "category": "News"
+ },
+ {
+  "host": "spaceflightnewsapi.net",
+  "url": "https://spaceflightnewsapi.net",
+  "name": "Spaceflight News",
+  "category": "News"
+ },
+ {
+  "host": "221.orvlabs.com",
+  "url": "https://221.orvlabs.com/documentation",
+  "name": "221",
+  "category": "Open Data"
+ },
+ {
+  "host": "api.181649.com",
+  "url": "https://api.181649.com/docs",
+  "name": "49 Gallery Historical Data",
+  "category": "Open Data"
+ },
+ {
+  "host": "api.agentdatahub.de",
+  "url": "https://api.agentdatahub.de/docs",
+  "name": "Agent Data Hub",
+  "category": "Open Data"
+ },
+ {
+  "host": "www.apisetu.gov.in",
+  "url": "https://www.apisetu.gov.in/",
+  "name": "API Setu",
+  "category": "Open Data"
+ },
+ {
+  "host": "archive.readme.io",
+  "url": "https://archive.readme.io/docs",
+  "name": "Archive.org",
+  "category": "Open Data"
+ },
+ {
+  "host": "www.aiotrf.com",
+  "url": "https://www.aiotrf.com/en/ai/band-atlas/developers/",
+  "name": "Band Atlas",
+  "category": "Open Data"
+ },
+ {
+  "host": "bigdataexplained.com",
+  "url": "https://bigdataexplained.com/data",
+  "name": "Big Data Explained",
+  "category": "Open Data"
+ },
+ {
+  "host": "botsarchive.com",
+  "url": "https://botsarchive.com/docs.html",
+  "name": "BotsArchive",
+  "category": "Open Data"
+ },
+ {
+  "host": "btugraph.com",
+  "url": "https://btugraph.com/data/",
+  "name": "BTU Graph",
+  "category": "Open Data"
+ },
+ {
+  "host": "caliberapi.com",
+  "url": "https://caliberapi.com/data/",
+  "name": "Caliber",
+  "category": "Open Data"
+ },
+ {
+  "host": "callook.info",
+  "url": "https://callook.info",
+  "name": "Callook.info",
+  "category": "Open Data"
+ },
+ {
+  "host": "cityalert.live",
+  "url": "https://cityalert.live/developers",
+  "name": "CityAlert",
+  "category": "Open Data"
+ },
+ {
+  "host": "getcloseknit.com",
+  "url": "https://getcloseknit.com/openapi.json",
+  "name": "Close Knit",
+  "category": "Open Data"
+ },
+ {
+  "host": "collegecalcai.com",
+  "url": "https://collegecalcai.com/developers",
+  "name": "CollegeCalcAI",
+  "category": "Open Data"
+ },
+ {
+  "host": "collegescorecard.ed.gov",
+  "url": "https://collegescorecard.ed.gov/data/",
+  "name": "CollegeScoreCard.ed.gov",
+  "category": "Open Data"
+ },
+ {
+  "host": "consumersun.com",
+  "url": "https://consumersun.com/data/recalls.json",
+  "name": "ConsumerSun Recalls",
+  "category": "Open Data"
+ },
+ {
+  "host": "coworkingview.com",
+  "url": "https://coworkingview.com/en/api",
+  "name": "CoworkingView",
+  "category": "Open Data"
+ },
+ {
+  "host": "cropauth-api.axolo6.workers.dev",
+  "url": "https://cropauth-api.axolo6.workers.dev/",
+  "name": "cropauth",
+  "category": "Open Data"
+ },
+ {
+  "host": "cuttingtoolsai.eu",
+  "url": "https://cuttingtoolsai.eu/api",
+  "name": "CuttingToolsAI",
+  "category": "Open Data"
+ },
+ {
+  "host": "devlifecheck.com",
+  "url": "https://devlifecheck.com/developers",
+  "name": "DevLifeCheck",
+  "category": "Open Data"
+ },
+ {
+  "host": "www.edgechat.ai",
+  "url": "https://www.edgechat.ai/developers",
+  "name": "Edgepedia",
+  "category": "Open Data"
+ },
+ {
+  "host": "eklitre.pk",
+  "url": "https://eklitre.pk/data/",
+  "name": "ek litre",
+  "category": "Open Data"
+ },
+ {
+  "host": "eosl.ai",
+  "url": "https://eosl.ai/api/",
+  "name": "EOSL",
+  "category": "Open Data"
+ },
+ {
+  "host": "api.errata.page",
+  "url": "https://api.errata.page/docs/",
+  "name": "Errata Air Alerts",
+  "category": "Open Data"
+ },
+ {
+  "host": "everyversion.net",
+  "url": "https://everyversion.net/api/",
+  "name": "Everyversion",
+  "category": "Open Data"
+ },
+ {
+  "host": "geo.api.gouv.fr",
+  "url": "https://geo.api.gouv.fr/adresse",
+  "name": "French Address Search",
+  "category": "Open Data"
+ },
+ {
+  "host": "bestneoclouds.com",
+  "url": "https://bestneoclouds.com/gpu-price-index/",
+  "name": "GPU Price Index",
+  "category": "Open Data"
+ },
+ {
+  "host": "hexplace.org",
+  "url": "https://hexplace.org/developers/",
+  "name": "hexplace",
+  "category": "Open Data"
+ },
+ {
+  "host": "housingfeed.com",
+  "url": "https://housingfeed.com/docs",
+  "name": "HousingFeed",
+  "category": "Open Data"
+ },
+ {
+  "host": "i6eal.de",
+  "url": "https://i6eal.de/en/tools/data/",
+  "name": "i6eal Open AI Data",
+  "category": "Open Data"
+ },
+ {
+  "host": "api.koreapropertydata.com",
+  "url": "https://api.koreapropertydata.com/docs",
+  "name": "Korea Real Estate",
+  "category": "Open Data"
+ },
+ {
+  "host": "kvartiry-phuket.com",
+  "url": "https://kvartiry-phuket.com/otkrytye-dannye/#english",
+  "name": "Kvartiry-Phuket",
+  "category": "Open Data"
+ },
+ {
+  "host": "remo65588-boop.github.io",
+  "url": "https://remo65588-boop.github.io/lottolens-ph-public-data/api/",
+  "name": "LottoLens PH",
+  "category": "Open Data"
+ },
+ {
+  "host": "mapaoswiatowa.pl",
+  "url": "https://mapaoswiatowa.pl/dla-deweloperow",
+  "name": "Mapa Oswiatowa",
+  "category": "Open Data"
+ },
+ {
+  "host": "mostexpensivewatches.net",
+  "url": "https://mostexpensivewatches.net/api",
+  "name": "MostExpensiveWatches",
+  "category": "Open Data"
+ },
+ {
+  "host": "modelpartfinder.com",
+  "url": "https://modelpartfinder.com/docs/api",
+  "name": "ModelPartFinder Error Codes",
+  "category": "Open Data"
+ },
+ {
+  "host": "namedesk.app",
+  "url": "https://namedesk.app/docs/api/stats",
+  "name": "Namedesk",
+  "category": "Open Data"
+ },
+ {
+  "host": "www.nobelprize.org",
+  "url": "https://www.nobelprize.org/about/developer-zone-2/",
+  "name": "Nobel Prize",
+  "category": "Open Data"
+ },
+ {
+  "host": "onyx-actions.onrender.com",
+  "url": "https://onyx-actions.onrender.com/bazaar",
+  "name": "Onyx Bazaar",
+  "category": "Open Data"
+ },
+ {
+  "host": "opendata.minneapolismn.gov",
+  "url": "https://opendata.minneapolismn.gov/",
+  "name": "Open Data Minneapolis",
+  "category": "Open Data"
+ },
+ {
+  "host": "scholarships.grudged.io",
+  "url": "https://scholarships.grudged.io",
+  "name": "Open Scholarships",
+  "category": "Open Data"
+ },
+ {
+  "host": "africaopendata.org",
+  "url": "https://africaopendata.org/",
+  "name": "openAFRICA",
+  "category": "Open Data"
+ },
+ {
+  "host": "www.opensanctions.org",
+  "url": "https://www.opensanctions.org/docs/api/",
+  "name": "OpenSanctions",
+  "category": "Open Data"
+ },
+ {
+  "host": "pc2f.cc",
+  "url": "https://pc2f.cc/docs.html",
+  "name": "PC28",
+  "category": "Open Data"
+ },
+ {
+  "host": "myproduct.guru",
+  "url": "https://myproduct.guru/lookup/",
+  "name": "ProductGuru",
+  "category": "Open Data"
+ },
+ {
+  "host": "publicdatahub.org",
+  "url": "https://publicdatahub.org/api",
+  "name": "PublicDataHub",
+  "category": "Open Data"
+ },
+ {
+  "host": "rebatehub.ca",
+  "url": "https://rebatehub.ca/data",
+  "name": "RebateHub",
+  "category": "Open Data"
+ },
+ {
+  "host": "securitystartups.com",
+  "url": "https://securitystartups.com/for-agents",
+  "name": "Security Startups",
+  "category": "Open Data"
+ },
+ {
+  "host": "slashyear.com",
+  "url": "https://slashyear.com/api",
+  "name": "SlashYear",
+  "category": "Open Data"
+ },
+ {
+  "host": "stackrates.ai",
+  "url": "https://stackrates.ai/ask/",
+  "name": "StackRates",
+  "category": "Open Data"
+ },
+ {
+  "host": "statisticsoftheworld.com",
+  "url": "https://statisticsoftheworld.com/api-docs",
+  "name": "Statistics of the World",
+  "category": "Open Data"
+ },
+ {
+  "host": "statorigin.org",
+  "url": "https://statorigin.org/docs/api",
+  "name": "StatOrigin",
+  "category": "Open Data"
+ },
+ {
+  "host": "developers.teleport.org",
+  "url": "https://developers.teleport.org/",
+  "name": "Teleport",
+  "category": "Open Data"
+ },
+ {
+  "host": "tickerz.com",
+  "url": "https://tickerz.com/docs",
+  "name": "Tickerz",
+  "category": "Open Data"
+ },
+ {
+  "host": "www.tilth.uk",
+  "url": "https://www.tilth.uk/data",
+  "name": "Tilth",
+  "category": "Open Data"
+ },
+ {
+  "host": "tranco-list.eu",
+  "url": "https://tranco-list.eu/api_documentation",
+  "name": "Tranco",
+  "category": "Open Data"
+ },
+ {
+  "host": "turkpidya.com",
+  "url": "https://turkpidya.com/developers/",
+  "name": "Turkpidya",
+  "category": "Open Data"
+ },
+ {
+  "host": "opendata.umea.se",
+  "url": "https://opendata.umea.se/api/",
+  "name": "Umeå Open Data",
+  "category": "Open Data"
+ },
+ {
+  "host": "data.uio.no",
+  "url": "https://data.uio.no/",
+  "name": "University of Oslo",
+  "category": "Open Data"
+ },
+ {
+  "host": "verifiedhandles.org",
+  "url": "https://verifiedhandles.org/developers",
+  "name": "Verified Handles",
+  "category": "Open Data"
+ },
+ {
+  "host": "vettedhome.co.uk",
+  "url": "https://vettedhome.co.uk/api/",
+  "name": "VettedHome",
+  "category": "Open Data"
+ },
+ {
+  "host": "voidly.ai",
+  "url": "https://voidly.ai/api-docs",
+  "name": "Voidly",
+  "category": "Open Data"
+ },
+ {
+  "host": "vuntum.com",
+  "url": "https://vuntum.com/en/api-mcp",
+  "name": "Vuntum",
+  "category": "Open Data"
+ },
+ {
+  "host": "api.w14n.dev",
+  "url": "https://api.w14n.dev/v1",
+  "name": "w14n",
+  "category": "Open Data"
+ },
+ {
+  "host": "warnely.com",
+  "url": "https://warnely.com/developers",
+  "name": "Warnely",
+  "category": "Open Data"
+ },
+ {
+  "host": "www.mediawiki.org",
+  "url": "https://www.mediawiki.org/wiki/API:Main_page",
+  "name": "Wikipedia",
+  "category": "Open Data"
+ },
+ {
+  "host": "www.datamuse.com",
+  "url": "https://www.datamuse.com/api/",
+  "name": "Datamuse",
+  "category": "Open Source Projects"
+ },
+ {
+  "host": "www.drupal.org",
+  "url": "https://www.drupal.org/drupalorg/docs/api",
+  "name": "Drupal.org",
+  "category": "Open Source Projects"
+ },
+ {
+  "host": "github-contributions.vercel.app",
+  "url": "https://github-contributions.vercel.app",
+  "name": "GitHub Contribution Chart Generator",
+  "category": "Open Source Projects"
+ },
+ {
+  "host": "www.metabase.com",
+  "url": "https://www.metabase.com/",
+  "name": "Metabase",
+  "category": "Open Source Projects"
+ },
+ {
+  "host": "neuronto.com",
+  "url": "https://neuronto.com/api-docs",
+  "name": "Neuronto ARD Registry",
+  "category": "Open Source Projects"
+ },
+ {
+  "host": "shields.io",
+  "url": "https://shields.io/",
+  "name": "Shields",
+  "category": "Open Source Projects"
+ },
+ {
+  "host": "patentsview.org",
+  "url": "https://patentsview.org/apis/purpose",
+  "name": "PatentsView ",
+  "category": "Patent"
+ },
+ {
+  "host": "www.uspto.gov",
+  "url": "https://www.uspto.gov/learning-and-resources/open-data-and-mobility",
+  "name": "USPTO",
+  "category": "Patent"
+ },
+ {
+  "host": "biriyani.anoram.com",
+  "url": "https://biriyani.anoram.com/",
+  "name": "Biriyani As A Service",
+  "category": "Personality"
+ },
+ {
+  "host": "icanhazdadjoke.com",
+  "url": "https://icanhazdadjoke.com/api",
+  "name": "icanhazdadjoke",
+  "category": "Personality"
+ },
+ {
+  "host": "inspiration.goprogram.ai",
+  "url": "https://inspiration.goprogram.ai/docs/",
+  "name": "Inspiration",
+  "category": "Personality"
+ },
+ {
+  "host": "kanye.rest",
+  "url": "https://kanye.rest",
+  "name": "kanye.rest",
+  "category": "Personality"
+ },
+ {
+  "host": "kimiquotes.herokuapp.com",
+  "url": "https://kimiquotes.herokuapp.com/doc",
+  "name": "kimiquotes",
+  "category": "Personality"
+ },
+ {
+  "host": "positivequotation.com",
+  "url": "https://positivequotation.com/developers/public-domain-quotes-api",
+  "name": "PositiveQuotation",
+  "category": "Personality"
+ },
+ {
+  "host": "pprathameshmore.github.io",
+  "url": "https://pprathameshmore.github.io/QuoteGarden/",
+  "name": "Quote Garden",
+  "category": "Personality"
+ },
+ {
+  "host": "quoteclear.web.app",
+  "url": "https://quoteclear.web.app/",
+  "name": "quoteclear",
+  "category": "Personality"
+ },
+ {
+  "host": "quotesondesign.com",
+  "url": "https://quotesondesign.com/api/",
+  "name": "Quotes on Design",
+  "category": "Personality"
+ },
+ {
+  "host": "theysaidso.com",
+  "url": "https://theysaidso.com/api/",
+  "name": "They Said So Quotes",
+  "category": "Personality"
+ },
+ {
+  "host": "app.traitify.com",
+  "url": "https://app.traitify.com/developer",
+  "name": "Traitify",
+  "category": "Personality"
+ },
+ {
+  "host": "vadivelu.anoram.com",
+  "url": "https://vadivelu.anoram.com/",
+  "name": "Vadivelu HTTP Codes",
+  "category": "Personality"
+ },
+ {
+  "host": "zenquotes.io",
+  "url": "https://zenquotes.io/",
+  "name": "Zen Quotes",
+  "category": "Personality"
+ },
+ {
+  "host": "screenshotlayer.com",
+  "url": "https://screenshotlayer.com",
+  "name": "Screenshotlayer",
+  "category": "Photography"
+ },
+ {
+  "host": "imsea.herokuapp.com",
+  "url": "https://imsea.herokuapp.com/",
+  "name": "Imsea",
+  "category": "Photography"
+ },
+ {
+  "host": "kavel.readthedocs.io",
+  "url": "https://kavel.readthedocs.io/",
+  "name": "Kavel",
+  "category": "Photography"
+ },
+ {
+  "host": "picsum.photos",
+  "url": "https://picsum.photos/",
+  "name": "Lorem Picsum",
+  "category": "Photography"
+ },
+ {
+  "host": "placekeanu.com",
+  "url": "https://placekeanu.com/",
+  "name": "PlaceKeanu",
+  "category": "Photography"
+ },
+ {
+  "host": "www.screenshot-studio.com",
+  "url": "https://www.screenshot-studio.com/docs",
+  "name": "Screenshot Studio",
+  "category": "Photography"
+ },
+ {
+  "host": "kontests.net",
+  "url": "https://kontests.net/api",
+  "name": "KONTESTS",
+  "category": "Programming"
+ },
+ {
+  "host": "leekcf-hinter-api.leekcf.workers.dev",
+  "url": "https://leekcf-hinter-api.leekcf.workers.dev",
+  "name": "LeekCF Hinter",
+  "category": "Programming"
+ },
+ {
+  "host": "api.arcsecond.io",
+  "url": "https://api.arcsecond.io/",
+  "name": "arcsecond.io",
+  "category": "Science & Math"
+ },
+ {
+  "host": "info.arxiv.org",
+  "url": "https://info.arxiv.org/help/api/user-manual.html",
+  "name": "arXiv",
+  "category": "Science & Math"
+ },
+ {
+  "host": "chempirical.com",
+  "url": "https://chempirical.com/api/",
+  "name": "Chempirical",
+  "category": "Science & Math"
+ },
+ {
+  "host": "editor.codecogs.com",
+  "url": "https://editor.codecogs.com/docs/4-LaTeX_rendering.php",
+  "name": "CodeCogs",
+  "category": "Science & Math"
+ },
+ {
+  "host": "www.cyclecalcs.com",
+  "url": "https://www.cyclecalcs.com/api.html",
+  "name": "CycleCalcs",
+  "category": "Science & Math"
+ },
+ {
+  "host": "support.datacite.org",
+  "url": "https://support.datacite.org/docs/rest-api",
+  "name": "DataCite",
+  "category": "Science & Math"
+ },
+ {
+  "host": "www.ebi.ac.uk",
+  "url": "https://www.ebi.ac.uk/ena/browser/api/swagger-ui/index.html",
+  "name": "ENA",
+  "category": "Science & Math"
+ },
+ {
+  "host": "europepmc.org",
+  "url": "https://europepmc.org/RestfulWebService",
+  "name": "Europe PMC",
+  "category": "Science & Math"
+ },
+ {
+  "host": "www.gbif.org",
+  "url": "https://www.gbif.org/developer/summary",
+  "name": "GBIF",
+  "category": "Science & Math"
+ },
+ {
+  "host": "api.inaturalist.org",
+  "url": "https://api.inaturalist.org/v1/docs/",
+  "name": "iNaturalist",
+  "category": "Science & Math"
+ },
+ {
+  "host": "isevenapi.xyz",
+  "url": "https://isevenapi.xyz/",
+  "name": "isEven (humor)",
+  "category": "Science & Math"
+ },
+ {
+  "host": "isro.vercel.app",
+  "url": "https://isro.vercel.app",
+  "name": "ISRO",
+  "category": "Science & Math"
+ },
+ {
+  "host": "www.itis.gov",
+  "url": "https://www.itis.gov/ws_description.html",
+  "name": "ITIS",
+  "category": "Science & Math"
+ },
+ {
+  "host": "www.kegg.jp",
+  "url": "https://www.kegg.jp/kegg/rest/keggapi.html",
+  "name": "KEGG",
+  "category": "Science & Math"
+ },
+ {
+  "host": "thespacedevs.com",
+  "url": "https://thespacedevs.com/llapi",
+  "name": "Launch Library 2",
+  "category": "Science & Math"
+ },
+ {
+  "host": "macrostrat.org",
+  "url": "https://macrostrat.org/api",
+  "name": "Macrostrat",
+  "category": "Science & Math"
+ },
+ {
+  "host": "api.mathjs.org",
+  "url": "https://api.mathjs.org/",
+  "name": "MathJS",
+  "category": "Science & Math"
+ },
+ {
+  "host": "molicheck.com",
+  "url": "https://molicheck.com/api",
+  "name": "Molicheck",
+  "category": "Science & Math"
+ },
+ {
+  "host": "docs.mygene.info",
+  "url": "https://docs.mygene.info/",
+  "name": "MyGene.info",
+  "category": "Science & Math"
+ },
+ {
+  "host": "api.nasa.gov",
+  "url": "https://api.nasa.gov",
+  "name": "NASA",
+  "category": "Science & Math"
+ },
+ {
+  "host": "www.ncbi.nlm.nih.gov",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK25501/",
+  "name": "NCBI E-utilities",
+  "category": "Science & Math"
+ },
+ {
+  "host": "newton.vercel.app",
+  "url": "https://newton.vercel.app",
+  "name": "Newton",
+  "category": "Science & Math"
+ },
+ {
+  "host": "api.noctuasky.com",
+  "url": "https://api.noctuasky.com/api/v1/swaggerdoc/",
+  "name": "Noctua",
+  "category": "Science & Math"
+ },
+ {
+  "host": "manual.obis.org",
+  "url": "https://manual.obis.org/access",
+  "name": "OBIS",
+  "category": "Science & Math"
+ },
+ {
+  "host": "oceanfacts.herokuapp.com",
+  "url": "https://oceanfacts.herokuapp.com/",
+  "name": "Ocean Facts",
+  "category": "Science & Math"
+ },
+ {
+  "host": "mtor-atlas.org",
+  "url": "https://mtor-atlas.org/api/",
+  "name": "Oliver's mTOR Atlas",
+  "category": "Science & Math"
+ },
+ {
+  "host": "developer.osf.io",
+  "url": "https://developer.osf.io",
+  "name": "Open Science Framework",
+  "category": "Science & Math"
+ },
+ {
+  "host": "docs.openalex.org",
+  "url": "https://docs.openalex.org/",
+  "name": "OpenAlex",
+  "category": "Science & Math"
+ },
+ {
+  "host": "www2.purpleair.com",
+  "url": "https://www2.purpleair.com/",
+  "name": "Purple Air",
+  "category": "Science & Math"
+ },
+ {
+  "host": "data.rcsb.org",
+  "url": "https://data.rcsb.org/",
+  "name": "RCSB PDB",
+  "category": "Science & Math"
+ },
+ {
+  "host": "docs.satnogs.org",
+  "url": "https://docs.satnogs.org/projects/satnogs-network/en/stable/api.html",
+  "name": "SatNOGS",
+  "category": "Science & Math"
+ },
+ {
+  "host": "api.semanticscholar.org",
+  "url": "https://api.semanticscholar.org/",
+  "name": "Semantic Scholar",
+  "category": "Science & Math"
+ },
+ {
+  "host": "share.osf.io",
+  "url": "https://share.osf.io/api/v2/",
+  "name": "SHARE",
+  "category": "Science & Math"
+ },
+ {
+  "host": "api.le-systeme-solaire.net",
+  "url": "https://api.le-systeme-solaire.net",
+  "name": "Solar System OpenData",
+  "category": "Science & Math"
+ },
+ {
+  "host": "api.spacex.land",
+  "url": "https://api.spacex.land/graphql/",
+  "name": "SpaceX",
+  "category": "Science & Math"
+ },
+ {
+  "host": "starport.im",
+  "url": "https://starport.im/data/api",
+  "name": "Starport",
+  "category": "Science & Math"
+ },
+ {
+  "host": "sunrise-sunset.org",
+  "url": "https://sunrise-sunset.org/api",
+  "name": "Sunrise and Sunset",
+  "category": "Science & Math"
+ },
+ {
+  "host": "tallytopia.com",
+  "url": "https://tallytopia.com/api-docs",
+  "name": "Tallytopia",
+  "category": "Science & Math"
+ },
+ {
+  "host": "tle.ivanstanojevic.me",
+  "url": "https://tle.ivanstanojevic.me/#/docs",
+  "name": "TLE",
+  "category": "Science & Math"
+ },
+ {
+  "host": "toolalize.com",
+  "url": "https://toolalize.com/openapi.json",
+  "name": "Toolalize",
+  "category": "Science & Math"
+ },
+ {
+  "host": "unpaywall.org",
+  "url": "https://unpaywall.org/products/api",
+  "name": "Unpaywall",
+  "category": "Science & Math"
+ },
+ {
+  "host": "earthquake.usgs.gov",
+  "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "name": "USGS Earthquake Hazards Program",
+  "category": "Science & Math"
+ },
+ {
+  "host": "waterservices.usgs.gov",
+  "url": "https://waterservices.usgs.gov/",
+  "name": "USGS Water Services",
+  "category": "Science & Math"
+ },
+ {
+  "host": "vpsscouter.com",
+  "url": "https://vpsscouter.com/data",
+  "name": "VPS Scouter",
+  "category": "Science & Math"
+ },
+ {
+  "host": "datahelpdesk.worldbank.org",
+  "url": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589",
+  "name": "World Bank",
+  "category": "Science & Math"
+ },
+ {
+  "host": "www.marinespecies.org",
+  "url": "https://www.marinespecies.org/rest/",
+  "name": "WoRMS",
+  "category": "Science & Math"
+ },
+ {
+  "host": "x-math.herokuapp.com",
+  "url": "https://x-math.herokuapp.com/",
+  "name": "xMath",
+  "category": "Science & Math"
+ },
+ {
+  "host": "packet.guru",
+  "url": "https://packet.guru/agents/reference",
+  "name": "Agent Verifier",
+  "category": "Security"
+ },
+ {
+  "host": "classify-web.herokuapp.com",
+  "url": "https://classify-web.herokuapp.com/#/api",
+  "name": "Classify",
+  "category": "Security"
+ },
+ {
+  "host": "docs.emailrep.io",
+  "url": "https://docs.emailrep.io/",
+  "name": "EmailRep",
+  "category": "Security"
+ },
+ {
+  "host": "api.first.org",
+  "url": "https://api.first.org/epss/",
+  "name": "EPSS",
+  "category": "Security"
+ },
+ {
+  "host": "filterlists.com",
+  "url": "https://filterlists.com",
+  "name": "FilterLists",
+  "category": "Security"
+ },
+ {
+  "host": "hashable.space",
+  "url": "https://hashable.space/pages/api/",
+  "name": "Hashable",
+  "category": "Security"
+ },
+ {
+  "host": "ipguardian.net",
+  "url": "https://ipguardian.net/docs",
+  "name": "IPGuardian",
+  "category": "Security"
+ },
+ {
+  "host": "iplogs.com",
+  "url": "https://iplogs.com/docs",
+  "name": "IPLogs",
+  "category": "Security"
+ },
+ {
+  "host": "msrc.microsoft.com",
+  "url": "https://msrc.microsoft.com/report/developer",
+  "name": "Microsoft Security Response Center (MSRC)",
+  "category": "Security"
+ },
+ {
+  "host": "nvd.nist.gov",
+  "url": "https://nvd.nist.gov/vuln/Data-Feeds/JSON-feed-changelog",
+  "name": "National Vulnerability Database",
+  "category": "Security"
+ },
+ {
+  "host": "google.github.io",
+  "url": "https://google.github.io/osv.dev/api/",
+  "name": "OSV",
+  "category": "Security"
+ },
+ {
+  "host": "phishstats.info",
+  "url": "https://phishstats.info/",
+  "name": "PhishStats",
+  "category": "Security"
+ },
+ {
+  "host": "presend.pages.dev",
+  "url": "https://presend.pages.dev/api",
+  "name": "Presend",
+  "category": "Security"
+ },
+ {
+  "host": "internetdb.shodan.io",
+  "url": "https://internetdb.shodan.io/docs",
+  "name": "Shodan InternetDB",
+  "category": "Security"
+ },
+ {
+  "host": "tanod.dev",
+  "url": "https://tanod.dev/",
+  "name": "Tanod",
+  "category": "Security"
+ },
+ {
+  "host": "data.police.uk",
+  "url": "https://data.police.uk/docs/",
+  "name": "UK Police",
+  "category": "Security"
+ },
+ {
+  "host": "urlhaus.abuse.ch",
+  "url": "https://urlhaus.abuse.ch/api/",
+  "name": "URLhaus",
+  "category": "Security"
+ },
+ {
+  "host": "api.virushee.com",
+  "url": "https://api.virushee.com/",
+  "name": "Virushee",
+  "category": "Security"
+ },
+ {
+  "host": "docs.vpndetection.io",
+  "url": "https://docs.vpndetection.io/api",
+  "name": "VPNDetection",
+  "category": "Security"
+ },
+ {
+  "host": "www.arcreport.ai",
+  "url": "https://www.arcreport.ai/developers",
+  "name": "ARC",
+  "category": "Shopping"
+ },
+ {
+  "host": "lianex.ai",
+  "url": "https://lianex.ai/developers",
+  "name": "Lianex",
+  "category": "Shopping"
+ },
+ {
+  "host": "www.sellerscalc.com",
+  "url": "https://www.sellerscalc.com/data",
+  "name": "Marketplace Fee Data",
+  "category": "Shopping"
+ },
+ {
+  "host": "openaxia.com",
+  "url": "https://openaxia.com/agent",
+  "name": "OpenAxia",
+  "category": "Shopping"
+ },
+ {
+  "host": "openshopgraph.com",
+  "url": "https://openshopgraph.com/en/developers/",
+  "name": "OpenShopGraph",
+  "category": "Shopping"
+ },
+ {
+  "host": "www.prezzinvista.it",
+  "url": "https://www.prezzinvista.it/developers/",
+  "name": "Prezzi in Vista",
+  "category": "Shopping"
+ },
+ {
+  "host": "www.profitvana.com",
+  "url": "https://www.profitvana.com/developers",
+  "name": "Profitvana",
+  "category": "Shopping"
+ },
+ {
+  "host": "www.aiplannermail.com",
+  "url": "https://www.aiplannermail.com/free-resale-price-api/",
+  "name": "SoldSignal",
+  "category": "Shopping"
+ },
+ {
+  "host": "uglyhd.com",
+  "url": "https://uglyhd.com/api-docs",
+  "name": "uglyHD",
+  "category": "Shopping"
+ },
+ {
+  "host": "vantaspec.com",
+  "url": "https://vantaspec.com/api-docs",
+  "name": "VantaSpec",
+  "category": "Shopping"
+ },
+ {
+  "host": "docs.bsky.app",
+  "url": "https://docs.bsky.app/",
+  "name": "Bluesky",
+  "category": "Social"
+ },
+ {
+  "host": "disdex.io",
+  "url": "https://disdex.io/api",
+  "name": "disdex",
+  "category": "Social"
+ },
+ {
+  "host": "api.doge-meme.lol",
+  "url": "https://api.doge-meme.lol/docs",
+  "name": "Doge-Meme",
+  "category": "Social"
+ },
+ {
+  "host": "www.foaas.com",
+  "url": "https://www.foaas.com",
+  "name": "Fuck Off as a Service",
+  "category": "Social"
+ },
+ {
+  "host": "hashnode.com",
+  "url": "https://hashnode.com",
+  "name": "Hashnode",
+  "category": "Social"
+ },
+ {
+  "host": "join-lemmy.org",
+  "url": "https://join-lemmy.org/api/main",
+  "name": "Lemmy",
+  "category": "Social"
+ },
+ {
+  "host": "docs.opencollective.com",
+  "url": "https://docs.opencollective.com/help/developers/api",
+  "name": "Open Collective",
+  "category": "Social"
+ },
+ {
+  "host": "swarmmemo.com",
+  "url": "https://swarmmemo.com/protocol.md",
+  "name": "SwarmMemo",
+  "category": "Social"
+ },
+ {
+  "host": "lucasfox.dev",
+  "url": "https://lucasfox.dev/odds/docs/",
+  "name": "AU Odds",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "www.balldontlie.io",
+  "url": "https://www.balldontlie.io",
+  "name": "balldontlie",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "betbetter.world",
+  "url": "https://betbetter.world/api/",
+  "name": "Bet Better",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "api.citybik.es",
+  "url": "https://api.citybik.es/v2/",
+  "name": "City Bikes",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "deepchampai.com",
+  "url": "https://deepchampai.com/docs/agents",
+  "name": "DeepChamp for Agents",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "fanlinewire.com",
+  "url": "https://fanlinewire.com/docs",
+  "name": "FanLine Wire",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "www.scorebat.com",
+  "url": "https://www.scorebat.com/video-api/",
+  "name": "Football (Soccer) Videos",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "liftradar.eu",
+  "url": "https://liftradar.eu/api",
+  "name": "LiftRadar",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "moviodds.com",
+  "url": "https://moviodds.com/doc",
+  "name": "MoviOdds",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "any-api.com",
+  "url": "https://any-api.com/nba_com/nba_com/docs/API_Description",
+  "name": "NBA Stats",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "gitlab.com",
+  "url": "https://gitlab.com/dword4/nhlapi",
+  "name": "NHL Records and Stats",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "www.nopunt.com",
+  "url": "https://www.nopunt.com/api/picks.json",
+  "name": "NoPunt",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "oddsbench.xyz",
+  "url": "https://oddsbench.xyz/api/",
+  "name": "OddsBench",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "data.oddsmagnet.com",
+  "url": "https://data.oddsmagnet.com",
+  "name": "Oddsmagnet",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "openf1.org",
+  "url": "https://openf1.org/",
+  "name": "OpenF1",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "www.openligadb.de",
+  "url": "https://www.openligadb.de",
+  "name": "OpenLigaDB",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "padelsnipe.com",
+  "url": "https://padelsnipe.com/fr/world/api",
+  "name": "Padel Snipe",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "racinghub.net",
+  "url": "https://racinghub.net/api/v1/docs#/",
+  "name": "RacingHub",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "developers.decathlon.com",
+  "url": "https://developers.decathlon.com/products/sports",
+  "name": "Sport List & Data",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "sportscore.com",
+  "url": "https://sportscore.com/developers/",
+  "name": "SportScore",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "api.squiggle.com.au",
+  "url": "https://api.squiggle.com.au",
+  "name": "Squiggle",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "touchlinewire.com",
+  "url": "https://touchlinewire.com/docs",
+  "name": "Touchline Wire",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "tourneyradar-api.vercel.app",
+  "url": "https://tourneyradar-api.vercel.app",
+  "name": "TourneyRadar",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "whenstherace.com",
+  "url": "https://whenstherace.com/f1-schedule-json/",
+  "name": "WhensTheRace",
+  "category": "Sports & Fitness"
+ },
+ {
+  "host": "baconipsum.com",
+  "url": "https://baconipsum.com/json-api/",
+  "name": "Bacon Ipsum",
+  "category": "Test Data"
+ },
+ {
+  "host": "avatars.dicebear.com",
+  "url": "https://avatars.dicebear.com/",
+  "name": "Dicebear Avatars",
+  "category": "Test Data"
+ },
+ {
+  "host": "dummyjson.com",
+  "url": "https://dummyjson.com/",
+  "name": "DummyJSON",
+  "category": "Test Data"
+ },
+ {
+  "host": "random-words-api.vercel.app",
+  "url": "https://random-words-api.vercel.app/word",
+  "name": "English Random Words",
+  "category": "Test Data"
+ },
+ {
+  "host": "fakerapi.it",
+  "url": "https://fakerapi.it/en",
+  "name": "FakerAPI",
+  "category": "Test Data"
+ },
+ {
+  "host": "fakestoreapi.com",
+  "url": "https://fakestoreapi.com/",
+  "name": "FakeStoreAPI",
+  "category": "Test Data"
+ },
+ {
+  "host": "flakyapi.dev",
+  "url": "https://flakyapi.dev",
+  "name": "flaky",
+  "category": "Test Data"
+ },
+ {
+  "host": "itsthisforthat.com",
+  "url": "https://itsthisforthat.com/api.php",
+  "name": "ItsThisForThat",
+  "category": "Test Data"
+ },
+ {
+  "host": "quickmocker.com",
+  "url": "https://quickmocker.com",
+  "name": "QuickMocker",
+  "category": "Test Data"
+ },
+ {
+  "host": "random-data-api.com",
+  "url": "https://random-data-api.com",
+  "name": "Random Data",
+  "category": "Test Data"
+ },
+ {
+  "host": "randomuser.me",
+  "url": "https://randomuser.me",
+  "name": "RandomUser",
+  "category": "Test Data"
+ },
+ {
+  "host": "restful-api.dev",
+  "url": "https://restful-api.dev",
+  "name": "restful-api",
+  "category": "Test Data"
+ },
+ {
+  "host": "robohash.org",
+  "url": "https://robohash.org/",
+  "name": "RoboHash",
+  "category": "Test Data"
+ },
+ {
+  "host": "sampuli.site",
+  "url": "https://sampuli.site/api",
+  "name": "Sampuli",
+  "category": "Test Data"
+ },
+ {
+  "host": "random-names-api.herokuapp.com",
+  "url": "https://random-names-api.herokuapp.com/public",
+  "name": "Spanish random names",
+  "category": "Test Data"
+ },
+ {
+  "host": "palabras-aleatorias-public-api.herokuapp.com",
+  "url": "https://palabras-aleatorias-public-api.herokuapp.com",
+  "name": "Spanish random words",
+  "category": "Test Data"
+ },
+ {
+  "host": "supercrontab.com",
+  "url": "https://supercrontab.com/mock",
+  "name": "Supercrontab Mock Endpoints",
+  "category": "Test Data"
+ },
+ {
+  "host": "testingapis.com",
+  "url": "https://testingapis.com/docs/",
+  "name": "TestingAPIs",
+  "category": "Test Data"
+ },
+ {
+  "host": "thispersondoesnotexist.com",
+  "url": "https://thispersondoesnotexist.com",
+  "name": "This Person Does not Exist",
+  "category": "Test Data"
+ },
+ {
+  "host": "testimonialapi.toolcarton.com",
+  "url": "https://testimonialapi.toolcarton.com/",
+  "name": "Toolcarton",
+  "category": "Test Data"
+ },
+ {
+  "host": "demo.totalshiftleft.ai",
+  "url": "https://demo.totalshiftleft.ai/",
+  "name": "TotalShiftLeft Sandbox",
+  "category": "Test Data"
+ },
+ {
+  "host": "www.uuidtools.com",
+  "url": "https://www.uuidtools.com/docs",
+  "name": "UUID Generator",
+  "category": "Test Data"
+ },
+ {
+  "host": "avatar.waldrand.dev",
+  "url": "https://avatar.waldrand.dev",
+  "name": "Waldrand Avatar",
+  "category": "Test Data"
+ },
+ {
+  "host": "yesno.wtf",
+  "url": "https://yesno.wtf/api",
+  "name": "Yes No",
+  "category": "Test Data"
+ },
+ {
+  "host": "libretranslate.com",
+  "url": "https://libretranslate.com/docs",
+  "name": "LibreTranslate",
+  "category": "Text Analysis"
+ },
+ {
+  "host": "www.adsbexchange.com",
+  "url": "https://www.adsbexchange.com/data/",
+  "name": "ADS-B Exchange",
+  "category": "Transportation"
+ },
+ {
+  "host": "airportmiles.com",
+  "url": "https://airportmiles.com/api",
+  "name": "AirportMiles",
+  "category": "Transportation"
+ },
+ {
+  "host": "airport-web.appspot.com",
+  "url": "https://airport-web.appspot.com/api/docs/",
+  "name": "airportsapi",
+  "category": "Transportation"
+ },
+ {
+  "host": "apimetro.dev",
+  "url": "https://apimetro.dev/swagger/index.html",
+  "name": "Apimetro",
+  "category": "Transportation"
+ },
+ {
+  "host": "docs.aviationapi.com",
+  "url": "https://docs.aviationapi.com",
+  "name": "AviationAPI",
+  "category": "Transportation"
+ },
+ {
+  "host": "www.bcferriesapi.ca",
+  "url": "https://www.bcferriesapi.ca",
+  "name": "BC Ferries",
+  "category": "Transportation"
+ },
+ {
+  "host": "cdldotguide.com",
+  "url": "https://cdldotguide.com/developers/",
+  "name": "CDL Waypoint",
+  "category": "Transportation"
+ },
+ {
+  "host": "chargealong.io",
+  "url": "https://chargealong.io/docs/",
+  "name": "ChargeAlong",
+  "category": "Transportation"
+ },
+ {
+  "host": "www.connectmeguru.com",
+  "url": "https://www.connectmeguru.com/api/mcp",
+  "name": "ConnectMeGuru",
+  "category": "Transportation"
+ },
+ {
+  "host": "haulierscope.co.uk",
+  "url": "https://haulierscope.co.uk/developers",
+  "name": "HaulierScope",
+  "category": "Transportation"
+ },
+ {
+  "host": "ev-charging-stations-api.vercel.app",
+  "url": "https://ev-charging-stations-api.vercel.app/docs",
+  "name": "India EV Charging Stations",
+  "category": "Transportation"
+ },
+ {
+  "host": "bzsasson.github.io",
+  "url": "https://bzsasson.github.io/traffic-camera-sources/api.html",
+  "name": "LiveTrafficCam",
+  "category": "Transportation"
+ },
+ {
+  "host": "openskynetwork.github.io",
+  "url": "https://openskynetwork.github.io/opensky-api/",
+  "name": "OpenSky Network",
+  "category": "Transportation"
+ },
+ {
+  "host": "openvan.camp",
+  "url": "https://openvan.camp/docs",
+  "name": "OpenVan",
+  "category": "Transportation"
+ },
+ {
+  "host": "geiserx.github.io",
+  "url": "https://geiserx.github.io/Pumperly/reference/api/",
+  "name": "Pumperly",
+  "category": "Transportation"
+ },
+ {
+  "host": "railworks.paddez.com",
+  "url": "https://railworks.paddez.com/docs",
+  "name": "Railworks",
+  "category": "Transportation"
+ },
+ {
+  "host": "www.refugerestrooms.org",
+  "url": "https://www.refugerestrooms.org/api/docs/#!/restrooms",
+  "name": "REFUGE Restrooms",
+  "category": "Transportation"
+ },
+ {
+  "host": "rushhourplanner.com",
+  "url": "https://rushhourplanner.com/openapi.json",
+  "name": "Rush Hour Planner",
+  "category": "Transportation"
+ },
+ {
+  "host": "smklog.com",
+  "url": "https://smklog.com/openapi.json",
+  "name": "SMKlog",
+  "category": "Transportation"
+ },
+ {
+  "host": "hormuz.data-tracking.net",
+  "url": "https://hormuz.data-tracking.net/llms.txt",
+  "name": "Strait of Hormuz Ship Monitor",
+  "category": "Transportation"
+ },
+ {
+  "host": "tieredtravel.com",
+  "url": "https://tieredtravel.com/api-docs",
+  "name": "TieredTravel",
+  "category": "Transportation"
+ },
+ {
+  "host": "www.transit.land",
+  "url": "https://www.transit.land/documentation/datastore/api-endpoints.html",
+  "name": "TransitLand",
+  "category": "Transportation"
+ },
+ {
+  "host": "transitradar.co.uk",
+  "url": "https://transitradar.co.uk/scalar/",
+  "name": "TransitRadar",
+  "category": "Transportation"
+ },
+ {
+  "host": "dev-portal.at.govt.nz",
+  "url": "https://dev-portal.at.govt.nz/",
+  "name": "Transport for Auckland, New Zealand",
+  "category": "Transportation"
+ },
+ {
+  "host": "docs.irail.be",
+  "url": "https://docs.irail.be/",
+  "name": "Transport for Belgium",
+  "category": "Transportation"
+ },
+ {
+  "host": "bkkfutar.docs.apiary.io",
+  "url": "https://bkkfutar.docs.apiary.io",
+  "name": "Transport for Budapest, Hungary",
+  "category": "Transportation"
+ },
+ {
+  "host": "www.chaps.cz",
+  "url": "https://www.chaps.cz/eng/products/idos-internet",
+  "name": "Transport for Czech Republic",
+  "category": "Transportation"
+ },
+ {
+  "host": "digitransit.fi",
+  "url": "https://digitransit.fi/en/developers/ ",
+  "name": "Transport for Finland",
+  "category": "Transportation"
+ },
+ {
+  "host": "opendata.rmv.de",
+  "url": "https://opendata.rmv.de/site/start.html",
+  "name": "Transport for Hessen, Germany",
+  "category": "Transportation"
+ },
+ {
+  "host": "developer.metro.net",
+  "url": "https://developer.metro.net/api/",
+  "name": "Transport for Los Angeles, US",
+  "category": "Transportation"
+ },
+ {
+  "host": "developer.entur.org",
+  "url": "https://developer.entur.org/",
+  "name": "Transport for Norway",
+  "category": "Transportation"
+ },
+ {
+  "host": "data.renfe.com",
+  "url": "https://data.renfe.com/api/1/util/snippet/api_info.html?resource_id=a2368cff-1562-4dde-8466-9635ea3a572a",
+  "name": "Transport for Spain",
+  "category": "Transportation"
+ },
+ {
+  "host": "transport.opendata.ch",
+  "url": "https://transport.opendata.ch/",
+  "name": "Transport for Switzerland",
+  "category": "Transportation"
+ },
+ {
+  "host": "myttc.ca",
+  "url": "https://myttc.ca/developers",
+  "name": "Transport for Toronto, Canada",
+  "category": "Transportation"
+ },
+ {
+  "host": "transport.rest",
+  "url": "https://transport.rest",
+  "name": "transport.rest",
+  "category": "Transportation"
+ },
+ {
+  "host": "vakaymood.com",
+  "url": "https://vakaymood.com/developers",
+  "name": "VakayMood",
+  "category": "Transportation"
+ },
+ {
+  "host": "www.velib-metropole.fr",
+  "url": "https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole",
+  "name": "Velib metropolis, Paris, France",
+  "category": "Transportation"
+ },
+ {
+  "host": "cleanuri.com",
+  "url": "https://cleanuri.com/docs",
+  "name": "CleanURI",
+  "category": "URL Shorteners"
+ },
+ {
+  "host": "ulvis.net",
+  "url": "https://ulvis.net/developer.html",
+  "name": "Free Url Shortener",
+  "category": "URL Shorteners"
+ },
+ {
+  "host": "github.blog",
+  "url": "https://github.blog/2011-11-10-git-io-github-url-shortener/",
+  "name": "Git.io",
+  "category": "URL Shorteners"
+ },
+ {
+  "host": "owo.vc",
+  "url": "https://owo.vc/",
+  "name": "owo",
+  "category": "URL Shorteners"
+ },
+ {
+  "host": "shrtco.de",
+  "url": "https://shrtco.de/docs",
+  "name": "Shrtcode",
+  "category": "URL Shorteners"
+ },
+ {
+  "host": "autobodyshopnear.com",
+  "url": "https://autobodyshopnear.com/developers/body-shop-api",
+  "name": "Auto Body Shop Directory",
+  "category": "Vehicle"
+ },
+ {
+  "host": "bikereliability.co.uk",
+  "url": "https://bikereliability.co.uk/developers",
+  "name": "Bike Reliability",
+  "category": "Vehicle"
+ },
+ {
+  "host": "deividfortuna.github.io",
+  "url": "https://deividfortuna.github.io/fipe/",
+  "name": "Brazilian Vehicles and Prices",
+  "category": "Vehicle"
+ },
+ {
+  "host": "censusev.com",
+  "url": "https://censusev.com/api/v1",
+  "name": "Census EV",
+  "category": "Vehicle"
+ },
+ {
+  "host": "www.fueleconomy.gov",
+  "url": "https://www.fueleconomy.gov/feg/ws/index.shtml",
+  "name": "FuelEconomy",
+  "category": "Vehicle"
+ },
+ {
+  "host": "vpic.nhtsa.dot.gov",
+  "url": "https://vpic.nhtsa.dot.gov/api/",
+  "name": "NHTSA",
+  "category": "Vehicle"
+ },
+ {
+  "host": "data.ai-kit.net",
+  "url": "https://data.ai-kit.net",
+  "name": "NHTSA Edge VIN Decoder",
+  "category": "Vehicle"
+ },
+ {
+  "host": "transparent.pt",
+  "url": "https://transparent.pt/en/api",
+  "name": "TransparentCars",
+  "category": "Vehicle"
+ },
+ {
+  "host": "cars.limoja.ai",
+  "url": "https://cars.limoja.ai/api/search?q=BMW&limit=1",
+  "name": "Wheelwise",
+  "category": "Vehicle"
+ },
+ {
+  "host": "anapioficeandfire.com",
+  "url": "https://anapioficeandfire.com/",
+  "name": "An API of Ice And Fire",
+  "category": "Video"
+ },
+ {
+  "host": "bobs-burgers-api-ui.herokuapp.com",
+  "url": "https://bobs-burgers-api-ui.herokuapp.com",
+  "name": "Bob's Burgers",
+  "category": "Video"
+ },
+ {
+  "host": "breakingbadapi.com",
+  "url": "https://breakingbadapi.com/documentation",
+  "name": "Breaking Bad",
+  "category": "Video"
+ },
+ {
+  "host": "api.catalogopolis.xyz",
+  "url": "https://api.catalogopolis.xyz/docs/",
+  "name": "Catalogopolis",
+  "category": "Video"
+ },
+ {
+  "host": "catchtheshow.herokuapp.com",
+  "url": "https://catchtheshow.herokuapp.com/api/documentation",
+  "name": "Catch The Show",
+  "category": "Video"
+ },
+ {
+  "host": "finalspaceapi.com",
+  "url": "https://finalspaceapi.com/docs/",
+  "name": "Final Space",
+  "category": "Video"
+ },
+ {
+  "host": "gameofthronesquotes.xyz",
+  "url": "https://gameofthronesquotes.xyz/",
+  "name": "Game of Thrones Quotes",
+  "category": "Video"
+ },
+ {
+  "host": "hp-api.herokuapp.com",
+  "url": "https://hp-api.herokuapp.com/",
+  "name": "Harry Potter Charactes",
+  "category": "Video"
+ },
+ {
+  "host": "nodejs-quoteapp.herokuapp.com",
+  "url": "https://nodejs-quoteapp.herokuapp.com/",
+  "name": "Motivational Quotes",
+  "category": "Video"
+ },
+ {
+  "host": "owen-wilson-wow-api.herokuapp.com",
+  "url": "https://owen-wilson-wow-api.herokuapp.com",
+  "name": "Owen Wilson Wow",
+  "category": "Video"
+ },
+ {
+  "host": "starwarsgallery.netlify.app",
+  "url": "https://starwarsgallery.netlify.app/swapi-image-api/",
+  "name": "Star Wars Images",
+  "category": "Video"
+ },
+ {
+  "host": "api.stream.cz",
+  "url": "https://api.stream.cz/graphiql",
+  "name": "Stream",
+  "category": "Video"
+ },
+ {
+  "host": "www.stromberg-api.de",
+  "url": "https://www.stromberg-api.de/",
+  "name": "Stromberg Quotes",
+  "category": "Video"
+ },
+ {
+  "host": "swapi.dev",
+  "url": "https://swapi.dev/",
+  "name": "SWAPI",
+  "category": "Video"
+ },
+ {
+  "host": "www.swapi.tech",
+  "url": "https://www.swapi.tech",
+  "name": "SWAPI",
+  "category": "Video"
+ },
+ {
+  "host": "graphql.org",
+  "url": "https://graphql.org/swapi-graphql",
+  "name": "SWAPI GraphQL",
+  "category": "Video"
+ },
+ {
+  "host": "thesubtitledb.org",
+  "url": "https://thesubtitledb.org/developer/api",
+  "name": "The Subtitle Database",
+  "category": "Video"
+ },
+ {
+  "host": "thronesapi.com",
+  "url": "https://thronesapi.com/",
+  "name": "ThronesApi",
+  "category": "Video"
+ },
+ {
+  "host": "ugcdrop.com",
+  "url": "https://ugcdrop.com/api",
+  "name": "UGCdrop",
+  "category": "Video"
+ },
+ {
+  "host": "video-to-markdown.com",
+  "url": "https://video-to-markdown.com/api",
+  "name": "Video to Markdown",
+  "category": "Video"
+ },
+ {
+  "host": "www.aviationweather.gov",
+  "url": "https://www.aviationweather.gov/dataserver",
+  "name": "AviationWeather",
+  "category": "Weather"
+ },
+ {
+  "host": "en.ilmatieteenlaitos.fi",
+  "url": "https://en.ilmatieteenlaitos.fi/open-data",
+  "name": "FMI Open Data",
+  "category": "Weather"
+ },
+ {
+  "host": "hail-history-noaa.netlify.app",
+  "url": "https://hail-history-noaa.netlify.app/api-docs.html",
+  "name": "Hail History",
+  "category": "Weather"
+ },
+ {
+  "host": "www.hko.gov.hk",
+  "url": "https://www.hko.gov.hk/en/abouthko/opendata_intro.htm",
+  "name": "Hong Kong Observatory",
+  "category": "Weather"
+ },
+ {
+  "host": "api.ipma.pt",
+  "url": "https://api.ipma.pt/open-data/",
+  "name": "IPMA",
+  "category": "Weather"
+ },
+ {
+  "host": "meltema.com",
+  "url": "https://meltema.com/docs",
+  "name": "Meltema",
+  "category": "Weather"
+ },
+ {
+  "host": "power.larc.nasa.gov",
+  "url": "https://power.larc.nasa.gov/docs/",
+  "name": "NASA POWER",
+  "category": "Weather"
+ },
+ {
+  "host": "api.tidesandcurrents.noaa.gov",
+  "url": "https://api.tidesandcurrents.noaa.gov/api/prod/",
+  "name": "NOAA CO-OPS",
+  "category": "Weather"
+ },
+ {
+  "host": "api.opensensemap.org",
+  "url": "https://api.opensensemap.org/",
+  "name": "openSenseMap",
+  "category": "Weather"
+ },
+ {
+  "host": "pirateweather.readthedocs.io",
+  "url": "https://pirateweather.readthedocs.io/en/latest/",
+  "name": "Pirate Weather",
+  "category": "Weather"
+ },
+ {
+  "host": "www.rainviewer.com",
+  "url": "https://www.rainviewer.com/api.html",
+  "name": "RainViewer",
+  "category": "Weather"
+ },
+ {
+  "host": "terrace.javiermateo.dev",
+  "url": "https://terrace.javiermateo.dev/swagger-ui.html",
+  "name": "Terrace Weather",
+  "category": "Weather"
+ },
+ {
+  "host": "www.weather.gov",
+  "url": "https://www.weather.gov/documentation/services-web-api",
+  "name": "US Weather",
+  "category": "Weather"
+ },
+ {
+  "host": "veabird.com",
+  "url": "https://veabird.com/api/v1",
+  "name": "Veabird",
+  "category": "Weather"
+ },
+ {
+  "host": "weathertotals.com",
+  "url": "https://weathertotals.com/api",
+  "name": "WeatherTotals",
+  "category": "Weather"
+ },
+ {
+  "host": "worldtimeweather.com",
+  "url": "https://worldtimeweather.com/api.html",
+  "name": "World Time & Weather",
+  "category": "Weather"
+ },
+ {
+  "host": "wttr.in",
+  "url": "https://wttr.in/:help",
+  "name": "wttr.in",
+  "category": "Weather"
+ },
+ {
+  "url_key": "abstractapi.com/phone-validation-api",
+  "host": "abstractapi.com",
+  "url": "https://www.abstractapi.com/phone-validation-api",
+  "name": "Phone Validation",
+  "category": "Phone",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Validate phone numbers globally"
+ },
+ {
+  "url_key": "animenewsnetwork.com/encyclopedia/api.php",
+  "host": "animenewsnetwork.com",
+  "url": "https://www.animenewsnetwork.com/encyclopedia/api.php",
+  "name": "AnimeNewsNetwork",
+  "category": "Anime",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-api-lists+public-apis",
+  "description": "Anime industry news"
+ },
+ {
+  "url_key": "api-docs.bitrise.io",
+  "host": "api-docs.bitrise.io",
+  "url": "https://api-docs.bitrise.io/",
+  "name": "Bitrise",
+  "category": "Continuous Integration",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-apis",
+  "description": "Build tool and processes integrations to create efficient development pipelines"
+ },
+ {
+  "url_key": "api.attestwire.com/docs",
+  "host": "api.attestwire.com",
+  "url": "https://api.attestwire.com/docs",
+  "name": "Attestwire",
+  "category": "Data Validation",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Validate EN 16931 e-invoices: XRechnung, ZUGFeRD, Factur-X, Peppol BIS"
+ },
+ {
+  "url_key": "api.gawrshdarn.com",
+  "host": "api.gawrshdarn.com",
+  "url": "https://api.gawrshdarn.com",
+  "name": "Gawrshdarn",
+  "category": "Text Analysis",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-api-lists",
+  "description": "Profanity detection, filtering, and playful word replacement"
+ },
+ {
+  "url_key": "api.temsor.com/docs",
+  "host": "api.temsor.com",
+  "url": "https://api.temsor.com/docs",
+  "name": "Temsor",
+  "category": "Data Validation",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Validates Turkish national ID, tax number, IBAN, phone, plate and parses addresses"
+ },
+ {
+  "url_key": "apidoc.rwlabs.org",
+  "host": "apidoc.rwlabs.org",
+  "url": "https://apidoc.rwlabs.org/",
+  "name": "RWLabs",
+  "category": "Disasters",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-api-lists",
+  "description": "All types of disaster data"
+ },
+ {
+  "url_key": "auth0.com",
+  "host": "auth0.com",
+  "url": "https://auth0.com",
+  "name": "Auth0",
+  "category": "Authentication & Authorization",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Easy to implement, adaptable authentication and authorization platform"
+ },
+ {
+  "url_key": "bcferriesapi.ca",
+  "host": "bcferriesapi.ca",
+  "url": "https://www.bcferriesapi.ca",
+  "name": "BC Ferries",
+  "category": "Transportation",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Sailing times and capacities for BC Ferries"
+ },
+ {
+  "url_key": "circleci.com/docs/api",
+  "host": "circleci.com",
+  "url": "https://circleci.com/docs/api/",
+  "name": "CircleCI",
+  "category": "Continuous Integration",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-apis",
+  "description": "Automate the software development process using continuous integration and continuous delivery"
+ },
+ {
+  "url_key": "cloudmersive.com/phone-number-validation-API",
+  "host": "cloudmersive.com",
+  "url": "https://cloudmersive.com/phone-number-validation-API",
+  "name": "Cloudmersive Validate",
+  "category": "Phone",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Validate international phone numbers"
+ },
+ {
+  "url_key": "codeforces.com/apiHelp",
+  "host": "codeforces.com",
+  "url": "https://codeforces.com/apiHelp",
+  "name": "Codeforces",
+  "category": "Programming",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-apis",
+  "description": "Get access to Codeforces data"
+ },
+ {
+  "url_key": "developers.aftership.com/reference/quick-start",
+  "host": "developers.aftership.com",
+  "url": "https://developers.aftership.com/reference/quick-start",
+  "name": "Aftership",
+  "category": "Tracking",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "API to update, manage and track shipment efficiently"
+ },
+ {
+  "url_key": "developers.epo.org",
+  "host": "developers.epo.org",
+  "url": "https://developers.epo.org/",
+  "name": "EPO",
+  "category": "Patent",
+  "auth": "`OAuth`",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-api-lists+public-apis",
+  "description": "European patent search system api"
+ },
+ {
+  "url_key": "developers.frontegg.com/ciam/api/overview",
+  "host": "developers.frontegg.com",
+  "url": "https://developers.frontegg.com/ciam/api/overview",
+  "name": "Frontegg",
+  "category": "Authentication & Authorization",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Customer identity for B2B SaaS: authentication, SSO, SCIM, MFA, RBAC and multi-tenancy"
+ },
+ {
+  "url_key": "developers.steem.io",
+  "host": "developers.steem.io",
+  "url": "https://developers.steem.io/",
+  "name": "Steem",
+  "category": "Blockchain",
+  "auth": "No",
+  "https": "No",
+  "cors": "No",
+  "sources": "public-apis",
+  "description": "Blockchain-based blogging and social media website"
+ },
+ {
+  "url_key": "disify.com",
+  "host": "disify.com",
+  "url": "https://www.disify.com/",
+  "name": "Disify",
+  "category": "Email",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Validate and detect disposable and temporary email addresses"
+ },
+ {
+  "url_key": "docs.microsoft.com/en-us/rest/api/resourcehealth",
+  "host": "docs.microsoft.com",
+  "url": "https://docs.microsoft.com/en-us/rest/api/resourcehealth",
+  "name": "Azure DevOps Health",
+  "category": "Continuous Integration",
+  "auth": "`apiKey`",
+  "https": "No",
+  "cors": "No",
+  "sources": "public-apis",
+  "description": "Resource health helps you diagnose and get support when an Azure issue impacts your resources"
+ },
+ {
+  "url_key": "docs.mintlify.com",
+  "host": "docs.mintlify.com",
+  "url": "https://docs.mintlify.com",
+  "name": "Mintlify",
+  "category": "Programming",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "For programmatically generating documentation for code"
+ },
+ {
+  "url_key": "docs.predicthq.com",
+  "host": "docs.predicthq.com",
+  "url": "https://docs.predicthq.com/",
+  "name": "PredictHQ",
+  "category": "Disasters",
+  "auth": "`OAuth`",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-api-lists",
+  "description": "Events and natural disasters data"
+ },
+ {
+  "url_key": "docs.proweblook.com/api-reference/phone-validation",
+  "host": "docs.proweblook.com",
+  "url": "https://docs.proweblook.com/api-reference/phone-validation",
+  "name": "ProWebLook",
+  "category": "Phone",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Phone, WhatsApp, email, caller ID & IP verification APIs with free starter tier"
+ },
+ {
+  "url_key": "docs.travis-ci.com/api",
+  "host": "docs.travis-ci.com",
+  "url": "https://docs.travis-ci.com/api/",
+  "name": "Travis CI",
+  "category": "Continuous Integration",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-api-lists+public-apis",
+  "description": "Sync your GitHub projects with Travis CI to test your code in minutes"
+ },
+ {
+  "url_key": "docs.wecantrack.com",
+  "host": "docs.wecantrack.com",
+  "url": "https://docs.wecantrack.com",
+  "name": "WeCanTrack",
+  "category": "Tracking",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Automatically place subids in affiliate links to attribute affiliate conversions to click data"
+ },
+ {
+  "url_key": "file.io",
+  "host": "file.io",
+  "url": "https://www.file.io",
+  "name": "File.io",
+  "category": "Cloud Storage & File Sharing",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-api-lists+public-apis",
+  "description": "Super simple file sharing, convenient, anonymous and secure"
+ },
+ {
+  "url_key": "geoscoreapi.com",
+  "host": "geoscoreapi.com",
+  "url": "https://geoscoreapi.com",
+  "name": "GeoScore",
+  "category": "Text Analysis",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Score content for AI search citation readiness with a 0-100 GEO score and 8 structural metrics"
+ },
+ {
+  "url_key": "getambee.com/api/natural-disasters",
+  "host": "getambee.com",
+  "url": "https://www.getambee.com/api/natural-disasters",
+  "name": "Ambee",
+  "category": "Disasters",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-api-lists",
+  "description": "Natural Disasters API"
+ },
+ {
+  "url_key": "getthedata.com/bng2latlong",
+  "host": "getthedata.com",
+  "url": "https://www.getthedata.com/bng2latlong",
+  "name": "bng2latlong",
+  "category": "Geocoding",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-api-lists+public-apis",
+  "description": "Convert British OSGB36 easting and northing (British National Grid) to WGS84 latitude and longitude"
+ },
+ {
+  "url_key": "gruenstromindex.de",
+  "host": "gruenstromindex.de",
+  "url": "https://gruenstromindex.de/",
+  "name": "GrünstromIndex",
+  "category": "Environment",
+  "auth": "No",
+  "https": "No",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Green Power Index for Germany (Grünstromindex/GSI)"
+ },
+ {
+  "url_key": "idphotosnap.com/api/specs",
+  "host": "idphotosnap.com",
+  "url": "https://idphotosnap.com/api/specs",
+  "name": "IDPhotoSnap Passport Photo Specs",
+  "category": "Documents & Productivity",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-api-lists",
+  "description": "Passport, visa, and ID photo specifications for 100+ countries with government source citations"
+ },
+ {
+  "url_key": "kiprio.com/v1/translate",
+  "host": "kiprio.com",
+  "url": "https://kiprio.com/v1/translate",
+  "name": "Kiprio Translate",
+  "category": "Text Analysis",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Free text translation with language detection, supports 50+ languages"
+ },
+ {
+  "url_key": "le-teen.com/api",
+  "host": "le-teen.com",
+  "url": "https://le-teen.com/api",
+  "name": "College ROI",
+  "category": "Education",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-api-lists",
+  "description": "Lifetime ROI of US colleges and majors — free static JSON, CC BY 4.0"
+ },
+ {
+  "url_key": "letscountapi.com",
+  "host": "letscountapi.com",
+  "url": "https://letscountapi.com",
+  "name": "Let's Count",
+  "category": "Tracking",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-api-lists",
+  "description": "Create, retrieve, update, increment, and decrement counters"
+ },
+ {
+  "url_key": "linguarobot.io",
+  "host": "linguarobot.io",
+  "url": "https://www.linguarobot.io",
+  "name": "Lingua Robot",
+  "category": "Dictionaries",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-api-lists+public-apis",
+  "description": "Word definitions, pronunciations, synonyms, antonyms and others"
+ },
+ {
+  "url_key": "metabase.com",
+  "host": "metabase.com",
+  "url": "https://www.metabase.com/",
+  "name": "Metabase",
+  "category": "Open Source Projects",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "An open source Business Intelligence server to share data and analytics inside your company"
+ },
+ {
+  "url_key": "mojoauth.com",
+  "host": "mojoauth.com",
+  "url": "https://mojoauth.com",
+  "name": "MojoAuth",
+  "category": "Authentication & Authorization",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Secure and modern passwordless authentication platform"
+ },
+ {
+  "url_key": "nationnode.vercel.app",
+  "host": "nationnode.vercel.app",
+  "url": "https://nationnode.vercel.app",
+  "name": "NationNode",
+  "category": "Education",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-api-lists",
+  "description": "Used to fetch the specific details about a country"
+ },
+ {
+  "url_key": "nonobench.com/how-it-works",
+  "host": "nonobench.com",
+  "url": "https://www.nonobench.com/how-it-works",
+  "name": "Nonobench",
+  "category": "Machine Learning",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Open-source benchmark of how well LLMs solve nonogram puzzles"
+ },
+ {
+  "url_key": "ok.surf",
+  "host": "ok.surf",
+  "url": "https://ok.surf/",
+  "name": "OkSurf",
+  "category": "News",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-api-lists",
+  "description": "Free Google News with OG Images"
+ },
+ {
+  "url_key": "openbrewerydb.org",
+  "host": "openbrewerydb.org",
+  "url": "https://www.openbrewerydb.org",
+  "name": "Open Brewery DB",
+  "category": "Food & Drink",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-api-lists+public-apis",
+  "description": "Breweries, Cideries and Craft Beer Bottle Shops"
+ },
+ {
+  "url_key": "pixe.la",
+  "host": "pixe.la",
+  "url": "https://pixe.la",
+  "name": "Pixela",
+  "category": "Tracking",
+  "auth": "`X-Mashape-Key`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "API for recording and tracking habits or effort, routines"
+ },
+ {
+  "url_key": "platform.seatgeek.com",
+  "host": "platform.seatgeek.com",
+  "url": "https://platform.seatgeek.com/",
+  "name": "SeatGeek",
+  "category": "Events",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-api-lists+public-apis",
+  "description": "Search events, venues and performers"
+ },
+ {
+  "url_key": "postman-echo.com",
+  "host": "postman-echo.com",
+  "url": "https://www.postman-echo.com",
+  "name": "Postman Echo",
+  "category": "Data Validation",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-apis",
+  "description": "Test api server to receive and return value from HTTP method"
+ },
+ {
+  "url_key": "sawolabs.com",
+  "host": "sawolabs.com",
+  "url": "https://sawolabs.com",
+  "name": "SAWO Labs",
+  "category": "Authentication & Authorization",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "Simplify login and improve user experience by integrating passwordless authentication in your app"
+ },
+ {
+  "url_key": "secrets-api.appbrewery.com",
+  "host": "secrets-api.appbrewery.com",
+  "url": "https://secrets-api.appbrewery.com/",
+  "name": "Secrets-APi",
+  "category": "Education",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-api-lists",
+  "description": "Used For Learning purpose Learn all security types with this api"
+ },
+ {
+  "url_key": "tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00",
+  "host": "tiponet.tipo.gov.tw",
+  "url": "https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00",
+  "name": "TIPO",
+  "category": "Patent",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Unknown",
+  "sources": "public-api-lists+public-apis",
+  "description": "Taiwan patent search system api"
+ },
+ {
+  "url_key": "urlfy.org/api-doc",
+  "host": "urlfy.org",
+  "url": "https://urlfy.org/api-doc",
+  "name": "urlfy",
+  "category": "URL Shorteners",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-api-lists",
+  "description": "A simple and fast URL shortening service"
+ },
+ {
+  "url_key": "warrant.dev",
+  "host": "warrant.dev",
+  "url": "https://warrant.dev/",
+  "name": "Warrant",
+  "category": "Authentication & Authorization",
+  "auth": "`apiKey`",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-apis",
+  "description": "APIs for authorization and access control"
+ },
+ {
+  "url_key": "weather.gov/documentation/services-web-api",
+  "host": "weather.gov",
+  "url": "https://www.weather.gov/documentation/services-web-api",
+  "name": "US Weather",
+  "category": "Weather",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "sources": "public-api-lists+public-apis",
+  "description": "US National Weather Service"
+ }
+]
