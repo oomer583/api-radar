@@ -4,3 +4,5 @@ node_modules/
 .dev.vars
 *.log
 .wrangler/
+dist/
+data/triage_report.csv

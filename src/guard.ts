@@ -11,14 +11,18 @@ export interface Deps {
   /** All A/AAAA addresses for a hostname. */
   resolve: (host: string) => Promise<string[]>;
   /** One request, no automatic redirect following. */
-  fetchOnce: (url: string, method: string, init: { timeoutMs: number }) => Promise<{ status: number; location?: string }>;
+  fetchOnce: (
+    url: string,
+    method: string,
+    init: { timeoutMs: number },
+  ) => Promise<{ status: number; location?: string; body?: string }>;
   robotsAllows: (host: string, path: string) => Promise<boolean>;
   isExcluded: (host: string) => Promise<boolean>;
 }
 
 export type GuardResult =
   | { kind: 'refused'; reason: string }
-  | { kind: 'response'; status: number; finalUrl: string; redirects: number };
+  | { kind: 'response'; status: number; finalUrl: string; redirects: number; body?: string };
 
 const refuse = (reason: string): GuardResult => ({ kind: 'refused', reason });
 
@@ -49,7 +53,7 @@ export async function guardedRequest(
       current = new URL(res.location, v.url).toString();
       continue;
     }
-    return { kind: 'response', status: res.status, finalUrl: v.url.toString(), redirects: hop };
+    return { kind: 'response', status: res.status, finalUrl: v.url.toString(), redirects: hop, body: res.body };
   }
   return refuse('too_many_redirects');
 }

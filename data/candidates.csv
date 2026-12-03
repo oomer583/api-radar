@@ -1,0 +1,301 @@
+url_key,host,url,name,category,auth,https,cors,sources,description
+dog.ceo/dog-api,dog.ceo,https://dog.ceo/dog-api/,Dogs,Animals,No,Yes,Yes,public-api-lists+public-apis,Based on the Stanford Dogs Dataset
+animenewsnetwork.com/encyclopedia/api.php,animenewsnetwork.com,https://www.animenewsnetwork.com/encyclopedia/api.php,AnimeNewsNetwork,Anime,No,Yes,Yes,public-api-lists+public-apis,Anime industry news
+scanmalware.com,scanmalware.com,https://scanmalware.com,ScanMalware,Anti-Malware,No,Yes,Yes,public-apis,"Scan URLs in a sandboxed browser and search past scans by domain, IP, ASN, JARM or favicon hash"
+3dtexel.com/developers,3dtexel.com,https://3dtexel.com/developers/,3DTexel,Art & Design,No,Yes,Yes,public-apis,"Search free CC0 PBR materials, HDRIs, decals and 3D models for games"
+auth0.com,auth0.com,https://auth0.com,Auth0,Authentication & Authorization,`apiKey`,Yes,Yes,public-apis,"Easy to implement, adaptable authentication and authorization platform"
+cleartracedata.com/docs,cleartracedata.com,https://cleartracedata.com/docs,ClearTrace,Blockchain,No,Yes,Yes,public-apis,Cross-frontend DEX attribution and execution quality data across Ethereum and L2s
+urantia.dev,urantia.dev,https://urantia.dev,Urantia Papers,Books,No,Yes,Yes,public-api-lists+public-apis,"Full-text + semantic search across the Urantia Papers, with audio narration, entities, translations"
+hailtrades.com/for-agents,hailtrades.com,https://hailtrades.com/for-agents,Hailtrades,Business,No,Yes,Yes,public-apis,"Emergency plumbers and electricians in Toronto/GTA: hours, call-out fees, licences"
+caldays.com/api,caldays.com,https://caldays.com/api,caldays,Calendar,No,Yes,Yes,public-api-lists+public-apis,Public holidays for 195+ countries
+deed.page/docs,deed.page,https://deed.page/docs,Deed,Cloud Storage & File Sharing,No,Yes,Yes,public-apis,"Publish an HTML file or folder to a permanent public URL with one PUT, no account"
+docs.microsoft.com/en-us/rest/api/resourcehealth,docs.microsoft.com,https://docs.microsoft.com/en-us/rest/api/resourcehealth,Azure DevOps Health,Continuous Integration,`apiKey`,No,No,public-apis,Resource health helps you diagnose and get support when an Azure issue impacts your resources
+why21million.com/halving-api,why21million.com,https://why21million.com/halving-api/,Bitcoin Halving,Cryptocurrency,No,Yes,Yes,public-api-lists+public-apis,"Halving era, block reward, and schedule arithmetic for any Bitcoin block height"
+allratestoday.com/central-bank-rates-api,allratestoday.com,https://allratestoday.com/central-bank-rates-api/,AllRatesToday,Currency Exchange,No,Yes,Yes,public-apis,"Official exchange rates published by 121 central banks and tax authorities, keyless latest table"
+checkvatnumber.co.uk/vat-api,checkvatnumber.co.uk,https://checkvatnumber.co.uk/vat-api,CheckVAT,Data Validation,No,Yes,Yes,public-apis,UK and EU VAT number checks: live EU VIES lookups and UK format and check digit validation
+24pullrequests.com/api,24pullrequests.com,https://24pullrequests.com/api,24 Pull Requests,Development,No,Yes,Yes,public-api-lists+public-apis,Project to promote open source collaboration during December
+github.com/HVTranslators/high-valyrian-api,github.com,https://github.com/HVTranslators/high-valyrian-api,High Valyrian Translators,Dictionaries,No,Yes,Yes,public-apis,High Valyrian dictionary (400 words with IPA) and Dothraki phrases as free open JSON datasets
+getambee.com/api/natural-disasters,getambee.com,https://www.getambee.com/api/natural-disasters,Ambee,Disasters,`apiKey`,Yes,Unknown,public-api-lists,Natural Disasters API
+agentpay-tools.agentpay-apis.workers.dev,agentpay-tools.agentpay-apis.workers.dev,https://agentpay-tools.agentpay-apis.workers.dev,AgentPay Doc Tools,Documents & Productivity,No,Yes,Yes,public-apis,"PDF to text, RSS/Atom/JSON feeds to JSON and sitemaps to URL lists, paid per call via x402"
+le-teen.com/api,le-teen.com,https://le-teen.com/api,College ROI,Education,No,Yes,Yes,public-api-lists,"Lifetime ROI of US colleges and majors — free static JSON, CC BY 4.0"
+guild.tradeuniquecapital.com/api,guild.tradeuniquecapital.com,https://guild.tradeuniquecapital.com/api,AGPC Domain Check,Email,No,Yes,Yes,public-apis,"Check a domain's SPF, DKIM, DMARC and MX with a graded shareable report"
+bucketlist.nl/samenwerken?lang=en,bucketlist.nl,https://bucketlist.nl/samenwerken?lang=en,Bucketlist Dream of the Day,Entertainment,No,Yes,Yes,public-apis,Daily travel and life-experience inspiration with canonical links and images
+open-meteo.com,open-meteo.com,https://open-meteo.com/,Open-Meteo,Environment,No,Yes,Yes,public-api-lists+public-apis,Free weather API for non-commercial use
+needaticket.co.uk/developers,needaticket.co.uk,https://needaticket.co.uk/developers,NeedATicket,Events,No,Yes,Yes,public-apis,UK and US resale ticket prices from StubHub
+globalsolo.global/data/banking-access-index,globalsolo.global,https://www.globalsolo.global/data/banking-access-index,Banking Access Index,Finance,No,Yes,Yes,public-apis,"Which US business banking providers accept founders by country of residence, with sources"
+openbrewerydb.org,openbrewerydb.org,https://www.openbrewerydb.org,Open Brewery DB,Food & Drink,No,Yes,Yes,public-api-lists+public-apis,"Breweries, Cideries and Craft Beer Bottle Shops"
+ipasis.com/docs,ipasis.com,https://ipasis.com/docs,IPASIS,Fraud Prevention,`apiKey`,Yes,Yes,public-api-lists,"Real-time bot detection and fraud prevention API combining IP reputation, proxy/VPN detection, and email validation in a single call"
+xivapi.com,xivapi.com,https://xivapi.com/,Final Fantasy XIV,Games & Comics,No,Yes,Yes,public-api-lists+public-apis,Final Fantasy XIV Game data API
+github.com/kamikazechaser/administrative-divisions-db,github.com,https://github.com/kamikazechaser/administrative-divisions-db,administrative-divisons-db,Geocoding,No,Yes,Yes,public-api-lists+public-apis,Get all administrative divisions of a country
+dane.gov.pl/en,dane.gov.pl,https://dane.gov.pl/en,"Open Government, Poland",Government,No,Yes,Yes,public-api-lists+public-apis,Poland Government Open Data
+babydata.co.uk/api,babydata.co.uk,https://babydata.co.uk/api/,BabyData,Health,No,Yes,Yes,public-apis,"UK pregnancy due date, ovulation and Statutory Maternity Pay calculators"
+aidevboard.com/openapi.yaml,aidevboard.com,https://aidevboard.com/openapi.yaml,AI Dev Jobs,Jobs,No,Yes,Yes,public-apis,"AI/ML engineering job aggregator with REST, RSS, and MCP endpoints"
+piszczek.pl/tools/api,piszczek.pl,https://piszczek.pl/tools/api,AI Economics Tools,Machine Learning,No,Yes,Yes,public-apis,"Token cost, LLM energy, agent-hour and Proof-Adjusted Autonomy calculators by Michał Piszczek"
+hearthis.at/api,hearthis.at,https://hearthis.at/api/,Hearthis,Music,No,Yes,Yes,public-apis,"Music and DJ mixes: tracks, profiles, sets, groups, genres and search"
+auregistre.fr/api,auregistre.fr,https://auregistre.fr/api,Auregistre,Open Data,No,Yes,Yes,public-api-lists+public-apis,"French company history from the official gazette (BODACC) since 2008, with insolvency counts"
+evilinsult.com/api,evilinsult.com,https://evilinsult.com/api,Evil Insult Generator,Open Source Projects,No,Yes,Yes,public-api-lists+public-apis,Evil Insults
+uspto.gov/learning-and-resources/open-data-and-mobility,uspto.gov,https://www.uspto.gov/learning-and-resources/open-data-and-mobility,USPTO,Patent,No,Yes,Unknown,public-api-lists+public-apis,USA patent api services
+kanye.rest,kanye.rest,https://kanye.rest,kanye.rest,Personality,No,Yes,Yes,public-api-lists+public-apis,REST API for random Kanye West quotes
+areacodecheck.com/phone-api,areacodecheck.com,https://areacodecheck.com/phone-api,AreaCodeCheck,Phone,No,Yes,Yes,public-apis,"Country and dialling code for any phone number, plus area code and timezone for +1 numbers"
+leekcf-hinter-api.leekcf.workers.dev,leekcf-hinter-api.leekcf.workers.dev,https://leekcf-hinter-api.leekcf.workers.dev,LeekCF Hinter,Programming,No,Yes,Yes,public-apis,"Graded hints for Codeforces problems, from a small nudge to the full solution"
+astroletra.com/datos/api,astroletra.com,https://astroletra.com/datos/api/,Astroletra,Science & Math,No,Yes,Yes,public-apis,"Moon phase and sign, aspects, retrogrades and next lunation by time zone"
+presend.pages.dev/api,presend.pages.dev,https://presend.pages.dev/api,Presend,Security,No,Yes,Yes,public-api-lists+public-apis,"Security and developer utility API -- malware, vulnerability, and domain checks, no signup"
+profitvana.com/developers,profitvana.com,https://www.profitvana.com/developers,Profitvana,Shopping,No,Yes,Yes,public-api-lists+public-apis,"Seller fees for 31 marketplaces and payment processors, verified monthly"
+balldontlie.io,balldontlie.io,https://www.balldontlie.io,balldontlie,Sports & Fitness,No,Yes,Yes,public-api-lists+public-apis,Balldontlie provides access to stats data from the NBA
+addressmock.com/api,addressmock.com,https://addressmock.com/api,AddressMock,Test Data,No,Yes,Yes,public-apis,"Random US, Hong Kong and Cape Verde addresses with matched city, state and ZIP"
+api.gawrshdarn.com,api.gawrshdarn.com,https://api.gawrshdarn.com,Gawrshdarn,Text Analysis,No,Yes,Yes,public-api-lists,"Profanity detection, filtering, and playful word replacement"
+developers.aftership.com/reference/quick-start,developers.aftership.com,https://developers.aftership.com/reference/quick-start,Aftership,Tracking,`apiKey`,Yes,Yes,public-apis,"API to update, manage and track shipment efficiently"
+airportmiles.com/api,airportmiles.com,https://airportmiles.com/api,AirportMiles,Transportation,No,Yes,Yes,public-apis,"Airport codes, distances, routes and passenger numbers as static JSON files"
+problemsbyvin.com/data,problemsbyvin.com,https://problemsbyvin.com/data/,ProblemsByVin,Vehicle,No,Yes,Yes,public-api-lists+public-apis,"Owner complaints, recalls and failure-mileage statistics by vehicle make, model and year"
+weather.gov/documentation/services-web-api,weather.gov,https://www.weather.gov/documentation/services-web-api,US Weather,Weather,No,Yes,Yes,public-api-lists+public-apis,US National Weather Service
+http.cat,http.cat,https://http.cat/,HTTP Cat,Animals,No,Yes,Yes,public-api-lists+public-apis,Cat for every HTTP Status
+jikan.moe,jikan.moe,https://jikan.moe,Jikan,Anime,No,Yes,Yes,public-api-lists+public-apis,Unofficial MyAnimeList API
+urlhaus-api.abuse.ch,urlhaus-api.abuse.ch,https://urlhaus-api.abuse.ch/,URLhaus,Anti-Malware,No,Yes,Yes,public-apis,Bulk queries and Download Malware Samples
+api.artic.edu/docs,api.artic.edu,https://api.artic.edu/docs/,Art Institute of Chicago,Art & Design,No,Yes,Yes,public-apis,Art
+developers.frontegg.com/ciam/api/overview,developers.frontegg.com,https://developers.frontegg.com/ciam/api/overview,Frontegg,Authentication & Authorization,`apiKey`,Yes,Yes,public-apis,"Customer identity for B2B SaaS: authentication, SSO, SCIM, MFA, RBAC and multi-tenancy"
+bayan.alwa7i.com/api,bayan.alwa7i.com,https://bayan.alwa7i.com/api,Bayan,Books,No,Yes,Yes,public-apis,"Arabic Islamic encyclopedia: hadith with grades and takhrij, Quran with tafsir, narrators"
+kontragentpro.ru/api/v2/docs,kontragentpro.ru,https://kontragentpro.ru/api/v2/docs,KontragentPro,Business,No,Yes,Yes,public-apis,"Russian company data from state registers by INN or OGRN: profile, finances, timeline"
+isdayoff.ru,isdayoff.ru,https://isdayoff.ru,Non-Working Days,Calendar,No,Yes,Yes,public-api-lists+public-apis,"Simple REST API for checking working, non-working or short days for Russia, CIS, USA and other"
+getpantry.cloud,getpantry.cloud,https://getpantry.cloud/,Pantry,Cloud Storage & File Sharing,No,Yes,Yes,public-apis,Free JSON storage for small projects
+docs.travis-ci.com/api,docs.travis-ci.com,https://docs.travis-ci.com/api/,Travis CI,Continuous Integration,`apiKey`,Yes,Unknown,public-api-lists+public-apis,Sync your GitHub projects with Travis CI to test your code in minutes
+blocklottos.com/openapi.json,blocklottos.com,https://blocklottos.com/openapi.json,Block Lottos,Cryptocurrency,No,Yes,Yes,public-api-lists+public-apis,"On-chain lottery, draw history, jackpot and advertising endpoints"
+api-mint.hoiwan.workers.dev,api-mint.hoiwan.workers.dev,https://api-mint.hoiwan.workers.dev,api-mint,Currency Exchange,No,Yes,Yes,public-apis,"Free utility APIs: timezone, forex rates, crypto prices, page metadata"
+api.attestwire.com/docs,api.attestwire.com,https://api.attestwire.com/docs,Attestwire,Data Validation,`apiKey`,Yes,Yes,public-apis,"Validate EN 16931 e-invoices: XRechnung, ZUGFeRD, Factur-X, Peppol BIS"
+agify.io,agify.io,https://agify.io,Agify.io,Development,No,Yes,Yes,public-api-lists+public-apis,Estimates the age from a first name
+randomlexicon.com/api-reference,randomlexicon.com,https://randomlexicon.com/api-reference,Random Lexicon,Dictionaries,No,Yes,Yes,public-apis,Random words and definitions using optional filters
+docs.predicthq.com,docs.predicthq.com,https://docs.predicthq.com/,PredictHQ,Disasters,`OAuth`,Yes,Unknown,public-api-lists,Events and natural disasters data
+cleverutils.com/api,cleverutils.com,https://cleverutils.com/api,CleverUtils,Documents & Productivity,No,Yes,Yes,public-apis,"Convert files between 200+ formats, free with no API key"
+nationnode.vercel.app,nationnode.vercel.app,https://nationnode.vercel.app,NationNode,Education,No,Yes,Yes,public-api-lists,Used to fetch the specific details about a country
+disify.com,disify.com,https://www.disify.com/,Disify,Email,No,Yes,Yes,public-apis,Validate and detect disposable and temporary email addresses
+api.wattfigure.com,api.wattfigure.com,https://api.wattfigure.com/,WattFigure,Environment,No,Yes,Yes,public-api-lists+public-apis,"US electricity rates by state, with appliance and EV charging running costs"
+suumer.com/api,suumer.com,https://suumer.com/api,Suumer,Events,No,Yes,Yes,public-apis,"Local US events by town and date (trivia, live music, karaoke), each checked at its source"
+billionairetracker.us/developers,billionairetracker.us,https://billionairetracker.us/developers,Billionaire Tracker,Finance,No,Yes,Yes,public-apis,"Live net worth, rank and daily change for 3,400+ billionaires, free tier for the top 25"
+baconmockup.com,baconmockup.com,https://baconmockup.com/,BaconMockup,Food & Drink,No,Yes,Yes,public-apis,Resizable bacon placeholder images
+jumio.com/developer,jumio.com,https://www.jumio.com/developer/,Jumio,Fraud Prevention,`apiKey`,Yes,Unknown,public-api-lists,"Provides identity verification, KYC (Know Your Customer), and AML (Anti-Money Laundering) solutions, including document verification and biometric authentication"
+sv443.net/jokeapi/v2,sv443.net,https://sv443.net/jokeapi/v2/,JokeAPI,Games & Comics,No,Yes,Yes,public-api-lists+public-apis,"Programming, Miscellaneous and Dark Jokes"
+getthedata.com/bng2latlong,getthedata.com,https://www.getthedata.com/bng2latlong,bng2latlong,Geocoding,No,Yes,Yes,public-api-lists+public-apis,Convert British OSGB36 easting and northing (British National Grid) to WGS84 latitude and longitude
+openmercantil.es/api/documentacion,openmercantil.es,https://openmercantil.es/api/documentacion,OpenMercantil,Government,No,Yes,Yes,public-api-lists+public-apis,Spanish company public data and BORME event timelines
+checkwaitingtimes.co.uk/developers,checkwaitingtimes.co.uk,https://checkwaitingtimes.co.uk/developers,CheckWaitingTimes,Health,No,Yes,Yes,public-apis,"NHS England waiting times by hospital and area: planned care, A&E with live waits, scans, ambulances"
+aitrainer.work/open-data,aitrainer.work,https://aitrainer.work/open-data,AI Trainer Work,Jobs,No,Yes,Yes,public-apis,"Open AI training jobs (RLHF, data annotation, expert evaluation) from 20+ platforms, with pay"
+airatecard.com/docs,airatecard.com,https://airatecard.com/docs,AI Rate Card,Machine Learning,No,Yes,Yes,public-apis,"Daily-checked AI model API prices from 120+ providers, price history and cost estimates"
+listenbrainz.readthedocs.io/en/latest/users/api/index.html,listenbrainz.readthedocs.io,https://listenbrainz.readthedocs.io/en/latest/users/api/index.html,ListenBrainz,Music,No,Yes,Yes,public-apis,"Open music listening data: scrobble history, statistics and recommendations"
+corona.dnsforfamily.com/api.txt,corona.dnsforfamily.com,https://corona.dnsforfamily.com/api.txt,Graphs for Coronavirus,News,No,Yes,Yes,public-apis,Each Country separately and Worldwide Graphs for Coronavirus. Daily updates
+remo65588-boop.github.io/lottolens-ph-public-data/api,remo65588-boop.github.io,https://remo65588-boop.github.io/lottolens-ph-public-data/api/,LottoLens PH,Open Data,No,Yes,Yes,public-api-lists+public-apis,Fixed Philippine PCSO historical results and normal draw schedules
+github-contributions.vercel.app,github-contributions.vercel.app,https://github-contributions.vercel.app,GitHub Contribution Chart Generator,Open Source Projects,No,Yes,Yes,public-apis,Create an image of your GitHub contributions
+patentref.io/docs,patentref.io,https://patentref.io/docs/,PatentRef,Patent,`apiKey`,Yes,Yes,public-apis,"PatentsView-compatible API for US patent grants since 1976: claims, citations, CPC, fee status"
+astro-agent.dev/llms.txt,astro-agent.dev,https://astro-agent.dev/llms.txt,Astro Agents,Personality,No,Yes,Yes,public-apis,"Deterministic Western and Vedic astrology: natal charts, transits, kundli, dashas, panchang"
+isgenai.com/api,isgenai.com,https://isgenai.com/api,isGenAI,Photography,No,Yes,No,public-apis,"Check images, URLs and text for C2PA Content Credentials, AI labels and saved prompts"
+kontests.net/api,kontests.net,https://kontests.net/api,KONTESTS,Programming,No,Yes,Unknown,public-apis,For upcoming and ongoing competitive coding contests
+botlero.com/api/robots,botlero.com,https://botlero.com/api/robots,Botlero,Science & Math,No,Yes,Yes,public-apis,"Sourced, quoted specs for humanoid robots"
+classify-web.herokuapp.com,classify-web.herokuapp.com,https://classify-web.herokuapp.com/,Classify,Security,No,Yes,Yes,public-apis,Encrypting & decrypting text messages
+arcreport.ai/developers,arcreport.ai,https://www.arcreport.ai/developers,ARC,Shopping,No,Yes,Yes,public-apis,Open data on whether AI shopping agents can reach checkout at specific online stores
+docs.bsky.app,docs.bsky.app,https://docs.bsky.app/,Bluesky,Social,No,Yes,Yes,public-apis,Decentralized social networking via the AT protocol
+discgolfapi.com/docs,discgolfapi.com,https://discgolfapi.com/docs/,DiscGolf,Sports & Fitness,No,Yes,Yes,public-api-lists+public-apis,Structured disc golf course data
+dummyjson.com,dummyjson.com,https://dummyjson.com/,DummyJSON,Test Data,No,Yes,Yes,public-apis,"Fake REST API with products, users, posts, comments, todos and more"
+pixe.la,pixe.la,https://pixe.la,Pixela,Tracking,`X-Mashape-Key`,Yes,Yes,public-apis,"API for recording and tracking habits or effort, routines"
+apimetro.dev/swagger/index.html,apimetro.dev,https://apimetro.dev/swagger/index.html,Apimetro,Transportation,No,Yes,Yes,public-apis,"Geospatial data for Mexico City public transport system (Metro, Metrobús, Cablebús, RTP, etc.)"
+cleanuri.com/docs,cleanuri.com,https://cleanuri.com/docs,CleanURI,URL Shorteners,No,Yes,Yes,public-apis,URL shortener service
+bikereliability.co.uk/developers,bikereliability.co.uk,https://bikereliability.co.uk/developers,Bike Reliability,Vehicle,No,Yes,Yes,public-apis,UK motorcycle reliability ranked by first-time MOT pass rates
+bobs-burgers-api-ui.herokuapp.com,bobs-burgers-api-ui.herokuapp.com,https://bobs-burgers-api-ui.herokuapp.com,Bob's Burgers,Video,No,Yes,Yes,public-apis,Bob's Burgers API
+worldtimeweather.com/api.html,worldtimeweather.com,https://worldtimeweather.com/api.html,World Time & Weather,Weather,No,Yes,Yes,public-api-lists+public-apis,"Current weather, local time, UTC offset and DST rules for 400 cities as static JSON"
+http.dog,http.dog,https://http.dog/,HTTP Dog,Animals,No,Yes,Yes,public-api-lists+public-apis,Dogs for every HTTP response status code
+soruly.github.io/trace.moe-api,soruly.github.io,https://soruly.github.io/trace.moe-api/,Trace Moe,Anime,No,Yes,Yes,public-api-lists+public-apis,A useful tool to get the exact scene of an anime from a screenshot
+ipwhois.net/blacklist/docs,ipwhois.net,https://ipwhois.net/blacklist/docs,IPWhois.net Blacklist,Anti-Malware,No,Yes,Unknown,public-apis,Community IP blacklist to check and report abusive IP addresses
+colorid.org/api,colorid.org,https://colorid.org/api/,ColorID,Art & Design,No,Yes,Yes,public-apis,"Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code"
+mojoauth.com,mojoauth.com,https://mojoauth.com,MojoAuth,Authentication & Authorization,`apiKey`,Yes,Yes,public-apis,Secure and modern passwordless authentication platform
+heyresearch.xyz/developers,heyresearch.xyz,https://heyresearch.xyz/developers,HEY Research Lab,Blockchain,No,Yes,Yes,public-apis,"Builder activity for Robinhood Chain tokens and projects: who is shipping, each ship with its source"
+gita-api.vercel.app,gita-api.vercel.app,https://gita-api.vercel.app,Bhagavad Gita telugu,Books,No,Yes,Yes,public-apis,Bhagavad Gita API in telugu and odia languages
+legal.ge/api/openapi.json,legal.ge,https://legal.ge/api/openapi.json,Legal Sandbox Georgia,Business,No,Yes,Yes,public-apis,Find verified legal specialists in Georgia from natural-language queries
+the-calendar.net/api,the-calendar.net,https://the-calendar.net/api/,The Calendar,Calendar,No,Yes,Yes,public-api-lists+public-apis,Public holidays for US states and 30 countries plus sports and finance calendars as static JSON
+file.io,file.io,https://www.file.io,File.io,Cloud Storage & File Sharing,No,Yes,Unknown,public-api-lists+public-apis,"Super simple file sharing, convenient, anonymous and secure"
+api-docs.bitrise.io,api-docs.bitrise.io,https://api-docs.bitrise.io/,Bitrise,Continuous Integration,`apiKey`,Yes,Unknown,public-apis,Build tool and processes integrations to create efficient development pipelines
+api.coinpaprika.com,api.coinpaprika.com,https://api.coinpaprika.com,Coinpaprika,Cryptocurrency,No,Yes,Yes,public-api-lists+public-apis,"Cryptocurrencies prices, volume and more"
+crozax.com/press,crozax.com,https://crozax.com/press,CROZAX,Currency Exchange,No,Yes,Yes,public-apis,"Pakistan gold, silver, USD/PKR, open-market currency and petrol rates in PKR"
+rapidapi.com/sorobandataworks/eu-vat-number-format-checksum-checker,rapidapi.com,https://rapidapi.com/sorobandataworks/eu-vat-number-format-checksum-checker,EU VAT Format Check,Data Validation,`apiKey`,Yes,Yes,public-apis,"EU VAT format and check-digit checker for 11 countries (format only, not a registration check)"
+isitdownstatus.com,isitdownstatus.com,https://isitdownstatus.com,DownStatus,Development,No,Yes,Yes,public-api-lists+public-apis,"Real-time status for GitHub, AWS, Discord and 90+ services"
+en.wiktionary.org/w/api.php,en.wiktionary.org,https://en.wiktionary.org/w/api.php,Wiktionary,Dictionaries,No,Yes,Yes,public-apis,Collaborative dictionary data
+apidoc.rwlabs.org,apidoc.rwlabs.org,https://apidoc.rwlabs.org/,RWLabs,Disasters,`apiKey`,Yes,Unknown,public-api-lists,All types of disaster data
+docstruct.pages.dev,docstruct.pages.dev,https://docstruct.pages.dev,DocStruct,Documents & Productivity,No,Yes,Yes,public-apis,"AI extraction of invoices, receipts, bank statements & contracts into structured JSON/CSV"
+rapidapi.com/malaithiru370/api/current-affairs-of-india,rapidapi.com,https://rapidapi.com/malaithiru370/api/current-affairs-of-india,Current Affairs,Education,`apiKey`,Yes,No,public-api-lists,"Current International Affairs, quizzes and more"
+email-spam-tester.com/api-docs,email-spam-tester.com,https://email-spam-tester.com/api-docs/,Email Spam Tester,Email,No,Yes,Yes,public-apis,"Send a test message and get a spam score, 41 checks with RFC citations and a fix plan"
+cosmyday.com/api-docs,cosmyday.com,https://cosmyday.com/api-docs,CosmyDay Astrology,Entertainment,No,Yes,Yes,public-apis,Natal charts and sky events computed from Swiss Ephemeris
+calendrier-tempo.fr/api-tempo,calendrier-tempo.fr,https://www.calendrier-tempo.fr/api-tempo,Calendrier Tempo,Environment,No,Yes,Yes,public-apis,"French EDF Tempo tariff: today's and tomorrow's colour, kWh prices and 15-day colour forecasts"
+thingstodoapi.com/docs,thingstodoapi.com,https://thingstodoapi.com/docs/,Things To Do,Events,No,Yes,Yes,public-apis,"Local events in plain words: concerts, pop-ups, markets, classes, gallery nights"
+bluerate.ai/developers,bluerate.ai,https://www.bluerate.ai/developers,bluerate,Finance,No,Yes,Yes,public-apis,"Licensed US mortgage loan officers by state, city, ZIP, loan type or language, with NMLS IDs"
+dailyfoodrecalls.com/api,dailyfoodrecalls.com,https://dailyfoodrecalls.com/api/,Daily Food Recalls,Food & Drink,No,Yes,Yes,public-apis,"U.S. FDA and USDA food recalls, merged and normalized, updated daily"
+l2calendar.com/api/servers,l2calendar.com,https://l2calendar.com/api/servers,L2 Calendar,Games & Comics,No,Yes,Yes,public-api-lists+public-apis,"Lineage 2 private servers list with names, websites, chronicles, rates and opening dates"
+geojs.io,geojs.io,https://www.geojs.io/,GeoJS,Geocoding,No,Yes,Yes,public-api-lists+public-apis,IP geolocation with ChatOps integration
+ayesandnoes.co.uk/developers,ayesandnoes.co.uk,https://ayesandnoes.co.uk/developers,Ayes and Noes,Government,No,Yes,Yes,public-apis,"UK House of Commons MPs, parties and recorded votes"
+covid19api.com,covid19api.com,https://covid19api.com/,Covid-19,Health,No,Yes,Yes,public-apis,"Covid 19 spread, infection and recovery"
+documenter.getpostman.com/view/18545278/UVJbJdKh,documenter.getpostman.com,https://documenter.getpostman.com/view/18545278/UVJbJdKh,Arbeitnow,Jobs,No,Yes,Yes,public-apis,API for Job board aggregator in Europe / Remote
+mydreamthreads.xyz/dream-interpretation-api,mydreamthreads.xyz,https://mydreamthreads.xyz/dream-interpretation-api,DreamThreads,Machine Learning,No,Yes,Yes,public-apis,"Parse dreams into structured entities, emotions, agency, threat, and outcomes"
+lyricsfeast.com/charts-api.html,lyricsfeast.com,https://lyricsfeast.com/charts-api.html,LyricsFeast Charts,Music,No,Yes,Yes,public-apis,Trending songs and Apple Music charts with links to lyrics in 8 languages
+noozra.com/api,noozra.com,https://noozra.com/api,Noozra,News,No,Yes,Yes,public-apis,Free news headlines from 200+ curated RSS sources
+microlink.io,microlink.io,https://microlink.io,Microlink.io,Open Data,No,Yes,Yes,public-api-lists+public-apis,Extract structured data from any website
+patentsview.org/apis/purpose,patentsview.org,https://patentsview.org/apis/purpose,PatentsView,Patent,No,Yes,Unknown,public-apis,API is intended to explore and visualize trends/patterns across the US innovation landscape
+inspiration.goprogram.ai/docs,inspiration.goprogram.ai,https://inspiration.goprogram.ai/docs/,Inspiration,Personality,No,Yes,Yes,public-apis,Motivational and Inspirational quotes
+veriphone.io,veriphone.io,https://veriphone.io,Veriphone,Phone,`apiKey`,Yes,Yes,public-api-lists+public-apis,Phone number validation & carrier lookup
+kavel.readthedocs.io,kavel.readthedocs.io,https://kavel.readthedocs.io/,Kavel,Photography,No,Yes,No,public-apis,"Generate and edit images with AI, no key or account required"
+docs.mintlify.com,docs.mintlify.com,https://docs.mintlify.com,Mintlify,Programming,`apiKey`,Yes,Yes,public-apis,For programmatically generating documentation for code
+cazimi.live/methodology,cazimi.live,https://cazimi.live/methodology,Cazimi,Science & Math,No,Yes,Yes,public-apis,"Planetary retrograde stations, shadows and cazimi to the minute (JPL DE421)"
+csr.plus/docs/api,csr.plus,https://csr.plus/docs/api,CSR.plus,Security,No,Yes,Yes,public-apis,Generate certificate signing requests and private keys without OpenSSL
+birkinbagstock.com/.well-known/openapi.json,birkinbagstock.com,https://birkinbagstock.com/.well-known/openapi.json,BirkinBagStock,Shopping,No,Yes,Yes,public-apis,"Independent Hermès resale index: inventory, market prices, auction calendar and results"
+disdex.io/api,disdex.io,https://disdex.io/api,disdex,Social,No,Yes,Yes,public-apis,"Search public Discord servers by name, language, guild tag and size, with member history"
+scorebat.com/video-api,scorebat.com,https://www.scorebat.com/video-api/,Football (Soccer) Videos,Sports & Fitness,No,Yes,Yes,public-api-lists+public-apis,"Embed codes for goals and highlights from Premier League, Bundesliga, Serie A and many more"
+fakerapi.it/en,fakerapi.it,https://fakerapi.it/en,FakerAPI,Test Data,No,Yes,Yes,public-apis,APIs collection to get fake data
+cloudmersive.com/nlp-api,cloudmersive.com,https://www.cloudmersive.com/nlp-api,Cloudmersive Natural Language Processing,Text Analysis,`apiKey`,Yes,Yes,public-api-lists+public-apis,Natural language processing and text analysis
+docs.wecantrack.com,docs.wecantrack.com,https://docs.wecantrack.com,WeCanTrack,Tracking,`apiKey`,Yes,Yes,public-apis,Automatically place subids in affiliate links to attribute affiliate conversions to click data
+arcnautical.com/developers,arcnautical.com,https://arcnautical.com/developers/,ArcNautical,Transportation,No,Yes,Yes,public-apis,"Screen any ship by IMO for OFAC/EU/UN/UK sanctions, ownership opacity and a vetting grade"
+boltpatternhq.com/mcp,boltpatternhq.com,https://boltpatternhq.com/mcp/,BoltPatternHQ,Vehicle,No,Yes,Yes,public-apis,"Vehicle wheel fitment, bolt pattern (PCD), offset, and center bore specifications"
+finalspaceapi.com/docs,finalspaceapi.com,https://finalspaceapi.com/docs/,Final Space,Video,No,Yes,Yes,public-apis,Final Space API
+en.ilmatieteenlaitos.fi/open-data,en.ilmatieteenlaitos.fi,https://en.ilmatieteenlaitos.fi/open-data,FMI Open Data,Weather,No,Yes,Yes,public-apis,"Finnish weather, sea, climate and radar observations via open WFS"
+chandan-02.github.io/anime-facts-rest-api,chandan-02.github.io,https://chandan-02.github.io/anime-facts-rest-api/,AnimeFacts,Anime,No,Yes,Yes,public-apis,Anime Facts (over 100+)
+dummyimg.in,dummyimg.in,https://www.dummyimg.in/,DummyImg,Art & Design,No,Yes,Yes,public-apis,"Generate placeholder images of any size with custom text, colors, fonts and formats"
+sawolabs.com,sawolabs.com,https://sawolabs.com,SAWO Labs,Authentication & Authorization,`apiKey`,Yes,Yes,public-apis,Simplify login and improve user experience by integrating passwordless authentication in your app
+witness.melek.salon/dev/melek,witness.melek.salon,https://witness.melek.salon/dev/melek,MELEK,Blockchain,No,Yes,Yes,public-apis,Graphene social blockchain (Steem family) with a keyless condenser_api JSON-RPC
+bible-api.com,bible-api.com,https://bible-api.com/,Bible-api,Books,No,Yes,Yes,public-apis,Free Bible API with multiple languages
+logoapi.sh/docs,logoapi.sh,https://logoapi.sh/docs,Logoapi,Business,No,Yes,Yes,public-apis,"SVG logos by domain, stock ticker or crypto symbol, plus favicons and search by name. No signup"
+amlichvietnam.vn/developers,amlichvietnam.vn,https://amlichvietnam.vn/developers,AmLichVietNam,Calendar,No,Yes,Yes,public-apis,"Vietnamese lunar calendar conversion, auspicious days, and Tử Vi / Bát Tự summaries"
+buddy.works/docs/api/getting-started/overview,buddy.works,https://buddy.works/docs/api/getting-started/overview,Buddy,Continuous Integration,`OAuth`,Yes,Unknown,public-apis,The fastest continuous integration and continuous delivery platform
+docs.0x.org,docs.0x.org,https://docs.0x.org/,0x,Cryptocurrency,No,Yes,Yes,public-apis,API for querying token and pool stats across various liquidity pools
+postman-echo.com,postman-echo.com,https://www.postman-echo.com,Postman Echo,Data Validation,No,Yes,Unknown,public-apis,Test api server to receive and return value from HTTP method
+extendsclass.com/json-storage.html,extendsclass.com,https://extendsclass.com/json-storage.html,ExtendsClass JSON Storage,Development,No,Yes,Yes,public-api-lists+public-apis,A simple JSON store API
+wordsohard.com/api,wordsohard.com,https://wordsohard.com/api,WordSoHard,Dictionaries,No,Yes,Yes,public-apis,"Word definitions with Scrabble validity and tile score in one call, built for word games"
+kaijuconverter.com/api-docs,kaijuconverter.com,https://kaijuconverter.com/api-docs,KaijuConverter,Documents & Productivity,No,Yes,Yes,public-apis,"Convert 201+ file formats, OCR, PDF/A & exact KB compression"
+secrets-api.appbrewery.com,secrets-api.appbrewery.com,https://secrets-api.appbrewery.com/,Secrets-APi,Education,`apiKey`,Yes,Unknown,public-api-lists,Used For Learning purpose Learn all security types with this api
+email.lifestep.io,email.lifestep.io,https://email.lifestep.io,Email Validator by LifeStep,Email,No,Yes,Yes,public-apis,"Validate email syntax and MX, detect disposable/role addresses, suggest typo fixes"
+api.aakhilv.me,api.aakhilv.me,https://api.aakhilv.me,Fun Fact,Entertainment,No,Yes,Yes,public-apis,A simple HTTPS api that can randomly select and return a fact from the FFA database
+gridvigil.com/developers,gridvigil.com,https://gridvigil.com/developers,GridVigil,Environment,No,Yes,Yes,public-apis,"Pressure scores, demand, generation mix and alerts for the 10 major U.S. power grids"
+lineupatlas.com/en/data-partners,lineupatlas.com,https://lineupatlas.com/en/data-partners,Lineup Atlas,Events,No,Yes,No,public-apis,"Club nights, festivals and artist tour dates worldwide"
+prices.brainy.ae/developers.html,prices.brainy.ae,https://prices.brainy.ae/developers.html,Brainy Prices,Finance,No,Yes,Yes,public-apis,"UAE living costs: KHDA fees, DLD rents, fuel, utilities, telecom and relocation, with dated sources"
+exactcup.github.io/api,exactcup.github.io,https://exactcup.github.io/api/,ExactCup,Food & Drink,No,Yes,Yes,public-apis,"Cooking ingredient densities: grams per US cup, tablespoon, teaspoon and mL"
+rickandmortyapi.com,rickandmortyapi.com,https://rickandmortyapi.com,Rick and Morty,Games & Comics,No,Yes,Yes,public-api-lists+public-apis,"All the Rick and Morty information, including images"
+geokeo.com,geokeo.com,https://geokeo.com,Geokeo,Geocoding,No,Yes,Yes,public-api-lists+public-apis,Geokeo geocoding service- with 2500 free api requests daily
+jaydemks.github.io/bidledger/api.html,jaydemks.github.io,https://jaydemks.github.io/bidledger/api.html,Bidledger,Government,No,Yes,Yes,public-apis,"Every open public tender in the European Union, rebuilt daily from the official TED data"
+artificialintelligencejobs.co/developers,artificialintelligencejobs.co,https://artificialintelligencejobs.co/developers,Artificial Intelligence Jobs,Jobs,No,Yes,Yes,public-apis,"Live AI/ML job listings from 260+ companies' own career pages, with salary, location, remote and seniority filters"
+inferindex.dev/en/api,inferindex.dev,https://inferindex.dev/en/api,InferIndex,Machine Learning,No,Yes,Yes,public-apis,"LLM API prices by provider with conditions, price history and cost estimates"
+openguitarchords.com/data,openguitarchords.com,https://openguitarchords.com/data,Open Guitar Chords,Music,No,Yes,Yes,public-apis,"Free JSON data for guitar chords, scales and fretboard positions"
+spaceflightnewsapi.net,spaceflightnewsapi.net,https://spaceflightnewsapi.net,Spaceflight News,News,No,Yes,Yes,public-apis,Spaceflight related news 🚀
+paycrunch.co/api.html,paycrunch.co,https://paycrunch.co/api.html,PayCrunch,Open Data,No,Yes,Yes,public-api-lists+public-apis,"US wages for 1,008 occupations and by state, from BLS OEWS May 2025, static JSON, CC BY 4.0"
+metabase.com,metabase.com,https://www.metabase.com/,Metabase,Open Source Projects,No,Yes,Yes,public-apis,An open source Business Intelligence server to share data and analytics inside your company
+developers.epo.org,developers.epo.org,https://developers.epo.org/,EPO,Patent,`OAuth`,Yes,Unknown,public-api-lists+public-apis,European patent search system api
+kimiquotes.herokuapp.com/doc,kimiquotes.herokuapp.com,https://kimiquotes.herokuapp.com/doc,kimiquotes,Personality,No,Yes,Yes,public-apis,Team radio and interview quotes by Finnish F1 legend Kimi Räikkönen
+cloudmersive.com/phone-number-validation-API,cloudmersive.com,https://cloudmersive.com/phone-number-validation-API,Cloudmersive Validate,Phone,`apiKey`,Yes,Yes,public-apis,Validate international phone numbers
+screenshot-studio.com/docs,screenshot-studio.com,https://www.screenshot-studio.com/docs,Screenshot Studio,Photography,No,Yes,No,public-apis,Capture web pages as images through a public HTTP API
+onlinecompiler.io/docs,onlinecompiler.io,https://onlinecompiler.io/docs,OnlineCompiler,Programming,`apiKey`,Yes,No,public-apis,"Compile and run code in 46 languages, with test-case judging and a Judge0-compatible endpoint"
+chempirical.com/api,chempirical.com,https://chempirical.com/api/,Chempirical,Science & Math,No,Yes,Yes,public-apis,"Chemical compounds with physical data, reactions and substructure search"
+api.dead-drop.xyz/api/v1/docs,api.dead-drop.xyz,https://api.dead-drop.xyz/api/v1/docs,dead-drop,Security,No,Yes,Yes,public-apis,Ephemeral zero-knowledge encrypted data sharing
+sellerscalc.com/data,sellerscalc.com,https://www.sellerscalc.com/data,Marketplace Fee Data,Shopping,No,Yes,Yes,public-apis,Seller fee schedules for 21 e-commerce marketplaces and payment processors as JSON
+api.doge-meme.lol/docs,api.doge-meme.lol,https://api.doge-meme.lol/docs,Doge-Meme,Social,No,Yes,Yes,public-apis,Top meme posts from r/dogecoin which include 'Meme' flair
+ballranks.com/developers,ballranks.com,https://ballranks.com/developers,Ball Ranks,Sports & Fitness,No,Yes,Yes,public-apis,NFL and NBA fantasy rankings and player projections
+flakyapi.dev,flakyapi.dev,https://flakyapi.dev,flaky,Test Data,No,Yes,Yes,public-apis,"Fake REST API with chaos controls: force any status code, add latency, or a failure rate"
+eidosspeech.xyz,eidosspeech.xyz,https://eidosspeech.xyz,eidosSpeech,Text Analysis,`apiKey`,Yes,Yes,public-apis,"Free text-to-speech API with 1,200+ neural voices in 75+ languages"
+developer.whatpulse.org,developer.whatpulse.org,https://developer.whatpulse.org/,WhatPulse,Tracking,No,Yes,Unknown,public-apis,Small application that measures your keyboard/mouse usage
+himaxym.com/developers,himaxym.com,https://himaxym.com/developers,Aviation Safety Data,Transportation,No,Yes,Yes,public-apis,"164,068 aircraft accident narratives from 128 official investigation authorities, plus FAA data"
+shrtco.de/docs,shrtco.de,https://shrtco.de/docs,Shrtcode,URL Shorteners,No,Yes,Yes,public-apis,URl Shortener with multiple Domains
+censusev.com/api/v1,censusev.com,https://censusev.com/api/v1,Census EV,Vehicle,No,Yes,Yes,public-apis,"Electric and plug-in hybrid cars for sale in the US, with price, mileage, range and price history"
+galaxymovies.app/api/streaming-changes?provider=netflix,galaxymovies.app,https://galaxymovies.app/api/streaming-changes?provider=netflix,Galaxy Movies,Video,No,Yes,Yes,public-apis,Daily arrivals and departures per US streaming service
+hail-history-noaa.netlify.app/api-docs.html,hail-history-noaa.netlify.app,https://hail-history-noaa.netlify.app/api-docs.html,Hail History,Weather,No,Yes,Yes,public-apis,"Radar-detected hail history for any US address from NOAA NEXRAD Level-III hail detections, by year"
+random.dog/woof.json,random.dog,https://random.dog/woof.json,RandomDog,Animals,No,Yes,Yes,public-api-lists+public-apis,Random pictures of dogs
+catboys.com/api,catboys.com,https://catboys.com/api,Catboy,Anime,No,Yes,Yes,public-apis,"Neko images, funny GIFs & more"
+docs.scanii.com,docs.scanii.com,https://docs.scanii.com/,Scanii,Anti-Malware,`apiKey`,Yes,Yes,public-apis,Simple REST API that can scan submitted documents/files for the presence of threats
+signops.dev/docs,signops.dev,https://signops.dev/docs/,SignOps,Authentication & Authorization,`apiKey`,Yes,Yes,public-apis,"Push notifications, login approval, passkeys, authenticator codes and email OTP on one API key"
+intel.twzrd.xyz,intel.twzrd.xyz,https://intel.twzrd.xyz,TWZRD Agent Intel,Blockchain,No,Yes,Yes,public-apis,"Solana on-chain agent trust scoring via MCP; 4 free tools to score, resolve and verify AI agent wallets"
+openbookrank.com/en/open-data,openbookrank.com,https://openbookrank.com/en/open-data,BookRank,Books,No,Yes,Yes,public-apis,"Book rankings from open reader ratings: books, series, reading orders and authors"
+pickanagency.com/developers,pickanagency.com,https://www.pickanagency.com/developers,Pick an Agency,Business,No,Yes,Yes,public-apis,"Search 47,000+ marketing agencies by service, location and rating"
+countdownshq.com/developers,countdownshq.com,https://countdownshq.com/developers,CountdownsHQ,Calendar,No,Yes,Yes,public-apis,Dates and timezone-correct countdowns for 150+ holidays and observances in 18 countries
+quip.com/dev/automation/documentation,quip.com,https://quip.com/dev/automation/documentation,Quip,Cloud Storage & File Sharing,`apiKey`,Yes,Yes,public-apis,File Sharing and Storage for groups
+circleci.com/docs/api,circleci.com,https://circleci.com/docs/api/,CircleCI,Continuous Integration,`apiKey`,Yes,Unknown,public-apis,Automate the software development process using continuous integration and continuous delivery
+alpha.moss.land/developers,alpha.moss.land,https://alpha.moss.land/developers,Alpha (Mossland),Cryptocurrency,No,Yes,Yes,public-apis,Korean crypto channel stance + RAG Q&A + canonical entity/topic/event store
+getdaleelak.com/en/api,getdaleelak.com,https://getdaleelak.com/en/api,Daleelak,Currency Exchange,No,Yes,Yes,public-apis,"Egyptian bank and dealer exchange rates, gold and silver prices"
+api.temsor.com/docs,api.temsor.com,https://api.temsor.com/docs,Temsor,Data Validation,`apiKey`,Yes,Yes,public-apis,"Validates Turkish national ID, tax number, IBAN, phone, plate and parses addresses"
+bettip.co.za/fair-draw/api,bettip.co.za,https://bettip.co.za/fair-draw/api/,Fair Draw,Development,No,Yes,Yes,public-api-lists+public-apis,Verifiable random draws bound to the drand public randomness beacon
+linguarobot.io,linguarobot.io,https://www.linguarobot.io,Lingua Robot,Dictionaries,`apiKey`,Yes,Yes,public-api-lists+public-apis,"Word definitions, pronunciations, synonyms, antonyms and others"
+teamsort.world/developers,teamsort.world,https://teamsort.world/developers,TeamSort,Documents & Productivity,No,Yes,Yes,public-apis,Create a ranked-choice poll from a text prompt and get a shareable link
+eva.pingutil.com,eva.pingutil.com,https://eva.pingutil.com/,EVA,Email,No,Yes,Yes,public-apis,Validate email addresses
+v2.jokeapi.dev,v2.jokeapi.dev,https://v2.jokeapi.dev/,JokeAPI,Entertainment,No,Yes,Yes,public-apis,Programmable jokes in multiple languages with filtering options
+gruenstromindex.de,gruenstromindex.de,https://gruenstromindex.de/,GrünstromIndex,Environment,No,No,Yes,public-apis,Green Power Index for Germany (Grünstromindex/GSI)
+findlocal.community/docs,findlocal.community,https://findlocal.community/docs,FindLocal,Events,`apiKey`,Yes,Yes,public-apis,"Hyper-local US events: concerts, trivia, open mics, readings, storytimes"
+cardbincheck.com/bin-lookup-api,cardbincheck.com,https://cardbincheck.com/bin-lookup-api,CardBinCheck,Finance,No,Yes,Yes,public-apis,"Card BIN/IIN lookup: network, issuer, country and card type for the first 6-8 digits"
+fiberup.app/data,fiberup.app,https://fiberup.app/data/,FiberUp Fiber Database,Food & Drink,No,Yes,Yes,public-apis,"Dietary fiber per serving and per 100 g, split into soluble and insoluble, for ~200 common foods"
+scryfall.com/docs/api,scryfall.com,https://scryfall.com/docs/api,Scryfall,Games & Comics,No,Yes,Yes,public-api-lists+public-apis,Magic: The Gathering database
+geoplugin.com,geoplugin.com,https://www.geoplugin.com,geoPlugin,Geocoding,No,Yes,Yes,public-api-lists+public-apis,IP geolocation and currency conversion
+brasilapi.com.br,brasilapi.com.br,https://brasilapi.com.br/,Brazil,Government,No,Yes,Yes,public-apis,Community driven API for Brazil Public Data
+covidtracker.bsg.ox.ac.uk,covidtracker.bsg.ox.ac.uk,https://covidtracker.bsg.ox.ac.uk,Covid-19 Government Response,Health,No,Yes,Yes,public-apis,Government measures tracker to fight against the Covid-19 pandemic
+curatorsearch.com/developers,curatorsearch.com,https://curatorsearch.com/developers,CuratorSearch,Jobs,No,Yes,Yes,public-apis,"Museum and gallery jobs from 400+ institutions' own careers pages, with advertised salaries"
+bytebrujo.github.io/modelfax,bytebrujo.github.io,https://bytebrujo.github.io/modelfax/,Modelfax,Machine Learning,No,Yes,Yes,public-apis,"LLM pricing, context windows and deprecation dates, schema-validated and updated daily"
+api.radio-browser.info,api.radio-browser.info,https://api.radio-browser.info/,Radio Browser,Music,No,Yes,Yes,public-apis,List of internet radio stations
+ok.surf,ok.surf,https://ok.surf/,OkSurf,News,No,Yes,Yes,public-api-lists,Free Google News with OG Images
+statisticsoftheworld.com/api-docs,statisticsoftheworld.com,https://statisticsoftheworld.com/api-docs,Statistics of the World,Open Data,No,Yes,Yes,public-api-lists+public-apis,"Economic data for 218 countries — GDP, population, inflation, and 440+ indicators from IMF and World Bank"
+neuronto.com/api-docs,neuronto.com,https://neuronto.com/api-docs,Neuronto ARD Registry,Open Source Projects,No,Yes,Yes,public-apis,"Search index of MCP servers, agents and APIs, with the tools each server actually exposes"
+tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00,tiponet.tipo.gov.tw,https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00,TIPO,Patent,`apiKey`,Yes,Unknown,public-api-lists+public-apis,Taiwan patent search system api
+personality.fyi/api,personality.fyi,https://personality.fyi/api,Personality.fyi,Personality,No,Yes,Yes,public-apis,Free MBTI personality types and OEJTS test scoring
+abstractapi.com/phone-validation-api,abstractapi.com,https://www.abstractapi.com/phone-validation-api,Phone Validation,Phone,`apiKey`,Yes,Yes,public-apis,Validate phone numbers globally
+screenshotlayer.com,screenshotlayer.com,https://screenshotlayer.com,Screenshotlayer,Photography,No,Yes,Unknown,public-api-lists+public-apis,URL to screenshot
+codeforces.com/apiHelp,codeforces.com,https://codeforces.com/apiHelp,Codeforces,Programming,`apiKey`,Yes,Unknown,public-apis,Get access to Codeforces data
+cyclecalcs.com/api.html,cyclecalcs.com,https://www.cyclecalcs.com/api.html,CycleCalcs,Science & Math,No,Yes,Yes,public-apis,"Interpreted astronomy: sun and moon times, moon phases, planets, eclipses, seasons"
+defencelevel.com/index/api,defencelevel.com,https://defencelevel.com/index/api,DefenceLevel Index,Security,No,Yes,Yes,public-apis,"Daily cyber threat level (DEFCON 5 to 1) with open method, history in JSON/CSV and a badge"
+nuvinty.com/api-docs,nuvinty.com,https://nuvinty.com/api-docs,Nuvinty,Shopping,No,Yes,Yes,public-apis,"UK luxury list prices, price history, increases and partner pre-owned asking prices"
+egctracker.com/docs,egctracker.com,https://egctracker.com/docs,EGC Tracker,Social,No,Yes,Yes,public-apis,"Winning posts, hooks and team playbooks from tech company founders and employees on X"
+betbetter.world/api,betbetter.world,https://betbetter.world/api/,Bet Better,Sports & Fitness,No,Yes,Yes,public-apis,Sports model win probabilities and fair odds across 13 leagues
+loremfile.dev/docs/manifest,loremfile.dev,https://loremfile.dev/docs/manifest,loremfile,Test Data,No,Yes,Yes,public-apis,"Hotlinkable CC0 sample files in 78 formats, each with a SHA-256 in a JSON manifest"
+geoscoreapi.com,geoscoreapi.com,https://geoscoreapi.com,GeoScore,Text Analysis,`apiKey`,Yes,Yes,public-apis,Score content for AI search citation readiness with a 0-100 GEO score and 8 structural metrics
+whereparcel.com/docs,whereparcel.com,https://whereparcel.com/docs,WhereParcel,Tracking,`apiKey`,Yes,Yes,public-apis,"Unified parcel tracking API across 60+ carriers worldwide (USPS, FedEx, UPS, DHL, etc.)"
+bcferriesapi.ca,bcferriesapi.ca,https://www.bcferriesapi.ca,BC Ferries,Transportation,No,Yes,Yes,public-apis,Sailing times and capacities for BC Ferries
+urlfy.org/api-doc,urlfy.org,https://urlfy.org/api-doc,urlfy,URL Shorteners,No,Yes,Yes,public-api-lists,A simple and fast URL shortening service
+data.ai-kit.net,data.ai-kit.net,https://data.ai-kit.net,NHTSA Edge VIN Decoder,Vehicle,No,Yes,Yes,public-apis,"Decode US VINs offline from the NHTSA vPIC dataset, served from edge locations"
+power.larc.nasa.gov/docs,power.larc.nasa.gov,https://power.larc.nasa.gov/docs/,NASA POWER,Weather,No,Yes,Yes,public-apis,Global solar and weather data for energy and agriculture
+catfact.ninja,catfact.ninja,https://catfact.ninja/,Cat Facts,Animals,No,Yes,Yes,public-apis,Random cat facts
+fillerlists.com/data,fillerlists.com,https://fillerlists.com/data,FillerLists,Anime,No,Yes,Yes,public-apis,"Filler, mixed and canon labels for every episode of 13 long anime (JSON and CSV)"
+dymo.tpeoficial.com,dymo.tpeoficial.com,https://dymo.tpeoficial.com/,Dymo API,Anti-Malware,`apiKey`,Yes,Yes,public-api-lists,Multi-account and fraud detection. Sending emails without ending up in SPAM
+myfaceshapechart.com/openapi.json,myfaceshapechart.com,https://myfaceshapechart.com/openapi.json,Face Shape Guide Lookup,Art & Design,No,Yes,Yes,public-apis,Read-only lookup for published face-shape guide records
+warrant.dev,warrant.dev,https://warrant.dev/,Warrant,Authentication & Authorization,`apiKey`,Yes,Yes,public-apis,APIs for authorization and access control
+developers.steem.io,developers.steem.io,https://developers.steem.io/,Steem,Blockchain,No,No,No,public-apis,Blockchain-based blogging and social media website
+seller-fee-api.narwhalapis.workers.dev,seller-fee-api.narwhalapis.workers.dev,https://seller-fee-api.narwhalapis.workers.dev,Seller Fee,Business,No,Yes,Yes,public-apis,"Marketplace and payment fees for Gumroad, Etsy, Stripe and PayPal with net payout breakdowns"
+holidayexplore.com/api-docs,holidayexplore.com,https://holidayexplore.com/api-docs/,HolidayExplore,Calendar,No,Yes,Yes,public-apis,Global public holidays and bank closures
+0x0.st,0x0.st,https://0x0.st,The Null Pointer,Cloud Storage & File Sharing,No,Yes,Unknown,public-apis,No-bullshit file hosting and URL shortening service
+docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview,docs.cloudbees.com,https://docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview/,Codeship,Continuous Integration,`apiKey`,Yes,Unknown,public-apis,Codeship is a Continuous Integration Platform in the cloud
+bitcoinyield.co/docs,bitcoinyield.co,https://bitcoinyield.co/docs,BitcoinYield,Cryptocurrency,No,Yes,Yes,public-apis,"Live yields on BTC, ETH and stablecoins across DeFi and CeFi, with an A-D risk grade per offer"
+dolarkac.com/gelistirici-api,dolarkac.com,https://dolarkac.com/gelistirici-api,DolarKaç,Currency Exchange,No,Yes,Yes,public-apis,"Turkish lira exchange rates, gold and crypto prices from the Istanbul free market"
+smarty.com/docs/cloud/us-autocomplete-pro-api,smarty.com,https://www.smarty.com/docs/cloud/us-autocomplete-pro-api,US Autocomplete,Data Validation,`apiKey`,Yes,Yes,public-apis,Enter address data quickly with real-time address suggestions
+genderize.io,genderize.io,https://genderize.io,Genderize.io,Development,No,Yes,Yes,public-api-lists+public-apis,Estimates a gender from a first name
+ctext.org/tools/api,ctext.org,https://ctext.org/tools/api,Chinese Text Project,Dictionaries,No,Yes,Unknown,public-apis,Online open-access digital library for pre-modern Chinese texts
+idphotosnap.com/api/specs,idphotosnap.com,https://idphotosnap.com/api/specs,IDPhotoSnap Passport Photo Specs,Documents & Productivity,No,Yes,Yes,public-api-lists,"Passport, visa, and ID photo specifications for 100+ countries with government source citations"
+open.kickbox.com,open.kickbox.com,https://open.kickbox.com/,Kickbox,Email,No,Yes,Yes,public-apis,Email verification API
+justmeme.wtf/api-docs,justmeme.wtf,https://justmeme.wtf/api-docs,justmeme.wtf,Entertainment,No,Yes,Yes,public-apis,"Free meme API with 2400+ templates, search, trending, and AI generation"
+kanari.io/en/api,kanari.io,https://kanari.io/en/api,kanari,Environment,No,Yes,Yes,public-apis,"Real-time worldwide wildfire detections, water bomber tracking and open fire archive"
+platform.seatgeek.com,platform.seatgeek.com,https://platform.seatgeek.com/,SeatGeek,Events,`apiKey`,Yes,Unknown,public-api-lists+public-apis,"Search events, venues and performers"
+contix.es/api,contix.es,https://contix.es/api/,contix,Finance,No,Yes,Yes,public-apis,"Spain: IBAN validation with bank and BIC, EU VAT number check (VIES), Modelo 303 VAT sums"
+tcgdex.dev,tcgdex.dev,https://tcgdex.dev/,TCGdex,Games & Comics,No,Yes,Yes,public-api-lists+public-apis,Multi languages Pokémon TCG Information
+hackmyip.com/api,hackmyip.com,https://hackmyip.com/api,HackMyIP,Geocoding,No,Yes,Yes,public-api-lists+public-apis,"IP geolocation, ISP and privacy/VPN scoring, email breach checks, DNS and WHOIS lookups"
+canadaservicemap.ca/developers,canadaservicemap.ca,https://canadaservicemap.ca/developers,Canada Service Map,Government,No,Yes,Yes,public-apis,"Canadian public services, who handles them, official links and offices"
+nuttaphat.com/covid19-api,nuttaphat.com,https://nuttaphat.com/covid19-api/,Covid-19 JHU CSSE,Health,No,Yes,Yes,public-apis,Open-source API for exploring Covid19 cases based on JHU CSSE
+devitjobs.uk/job_feed.xml,devitjobs.uk,https://devitjobs.uk/job_feed.xml,DevITjobs UK,Jobs,No,Yes,Yes,public-apis,Jobs with GraphQL
+nonobench.com/how-it-works,nonobench.com,https://www.nonobench.com/how-it-works,Nonobench,Machine Learning,No,Yes,Yes,public-apis,Open-source benchmark of how well LLMs solve nonogram puzzles
+staticradio.app/developers,staticradio.app,https://staticradio.app/developers,Static Radio,Music,No,Yes,Yes,public-apis,Live schedule and listener counts for nine radio stations of independent podcasts
+datacubeai.space/en/tools/ai-news-api,datacubeai.space,https://www.datacubeai.space/en/tools/ai-news-api,DataCube AI,News,No,Yes,No,public-apis,"Daily curated AI industry news, funding rounds and trends in 8 languages"
+mcp.10ml.com/openapi.json,mcp.10ml.com,https://mcp.10ml.com/openapi.json,10ML Fragrance Index,Open Data,No,Yes,Yes,public-apis,"Perfume knowledge: notes, accords, families, similar scents, houses, guides. By 10ML"
+positivequotation.com/developers/public-domain-quotes-api,positivequotation.com,https://positivequotation.com/developers/public-domain-quotes-api,PositiveQuotation,Personality,No,Yes,Yes,public-apis,Source-verified public-domain English proverbs with provenance
+docs.proweblook.com/api-reference/phone-validation,docs.proweblook.com,https://docs.proweblook.com/api-reference/phone-validation,ProWebLook,Phone,`apiKey`,Yes,Yes,public-apis,"Phone, WhatsApp, email, caller ID & IP verification APIs with free starter tier"
+picsum.photos,picsum.photos,https://picsum.photos/,Lorem Picsum,Photography,No,Yes,Unknown,public-api-lists+public-apis,Images from Unsplash
+hackerearth.com/docs/wiki/developers/v4,hackerearth.com,https://www.hackerearth.com/docs/wiki/developers/v4/,Hackerearth,Programming,`apiKey`,Yes,Unknown,public-apis,For compiling and running code in several languages
+support.datacite.org/docs/rest-api,support.datacite.org,https://support.datacite.org/docs/rest-api,DataCite,Science & Math,No,Yes,Yes,public-apis,Search and retrieve DOI metadata for research datasets and publications
+api.first.org/epss,api.first.org,https://api.first.org/epss/,EPSS,Security,No,Yes,Yes,public-apis,"Exploit Prediction Scoring System scores for CVEs, published daily by FIRST"
+onefindme.com/mcp,onefindme.com,https://onefindme.com/mcp,OneFindMe,Shopping,No,Yes,Yes,public-apis,"Search AliExpress in any language: price, rating and orders for the delivery country"
+clutchledger.com/data,clutchledger.com,https://clutchledger.com/data/,Clutch,Sports & Fitness,No,Yes,Yes,public-apis,"Pregame NBA win probabilities for every game, graded after the final, as JSON and CSV"
+public-dev-apis.surge.sh,public-dev-apis.surge.sh,https://public-dev-apis.surge.sh,NovaFortix Dev,Test Data,No,Yes,Yes,public-apis,"Zero-auth REST endpoints for mock user profiles, UUIDs and HTTP status codes"
+kiprio.com/v1/translate,kiprio.com,https://kiprio.com/v1/translate,Kiprio Translate,Text Analysis,`apiKey`,Yes,Yes,public-apis,"Free text translation with language detection, supports 50+ languages"
+letscountapi.com,letscountapi.com,https://letscountapi.com,Let's Count,Tracking,No,Yes,Unknown,public-api-lists,"Create, retrieve, update, increment, and decrement counters"
+canienter.com,canienter.com,https://canienter.com,Can I enter,Transportation,No,Yes,Yes,public-apis,"Visa and entry requirements for 199 passports, cited to official sources, verified daily"
+wiki.drivet.xyz/en/url-shortener/add-links,wiki.drivet.xyz,https://wiki.drivet.xyz/en/url-shortener/add-links,Drivet URL Shortener,URL Shorteners,No,Yes,Unknown,public-apis,Shorten a long URL easily and fast
+oilandmiles.com/developers,oilandmiles.com,https://oilandmiles.com/developers,Oil & Miles,Vehicle,No,Yes,Yes,public-apis,"US OBD-II code meanings, owner's-manual coolant specs, repair-cost ranges and warranty extensions"
+open-meteo.com/en/docs/ensemble-api,open-meteo.com,https://open-meteo.com/en/docs/ensemble-api,Open-Meteo Ensemble,Weather,No,Yes,Yes,public-apis,Weather ensemble forecasts from multiple models
+dukengn.github.io/Dog-facts-API,dukengn.github.io,https://dukengn.github.io/Dog-facts-API/,Dog Facts,Animals,No,Yes,Yes,public-apis,Random dog facts
+docs.nekos.best,docs.nekos.best,https://docs.nekos.best,NekosBest,Anime,No,Yes,Yes,public-apis,Neko Images & Anime roleplaying GIFs
+bewary.app/docs,bewary.app,https://bewary.app/docs,Bewary,Anti-Malware,`apiKey`,Yes,No,public-apis,"Scam checks for links, domains, phone numbers, emails, crypto wallets and IBANs"
+favicondl.com/documentation.html,favicondl.com,https://favicondl.com/documentation.html,Favicondl,Art & Design,No,Yes,Yes,public-apis,"Get any website's favicon by URL (SVG/PNG/ICO), with JSON metadata and fallbacks"
+otp.dev/en/docs,otp.dev,https://otp.dev/en/docs/,GetOTP,Authentication & Authorization,`apiKey`,Yes,No,public-apis,Implement OTP flow quickly
+verifyum.com/agents,verifyum.com,https://verifyum.com/agents,Verifyum,Blockchain,No,Yes,No,public-apis,"File timestamp proofs anchored on Solana from a locally computed commitment, no file upload"
+acenes-of-sparta.pages.dev/api,acenes-of-sparta.pages.dev,https://acenes-of-sparta.pages.dev/api/,Greek Mythology,Books,No,Yes,Yes,public-apis,"Greek gods, monsters, heroes, places and Spartan customs, with ancient source citations"
+softoteca.com.br/v1,softoteca.com.br,https://softoteca.com.br/v1,Softoteca,Business,No,Yes,Yes,public-apis,Catalog of Brazilian software with the source of each data point and prices in BRL
+calendar-api-web.vercel.app/docs,calendar-api-web.vercel.app,https://calendar-api-web.vercel.app/docs,India Public Holidays,Calendar,No,Yes,Yes,public-apis,Official Indian public holidays for the Central government and 36 states/UTs
